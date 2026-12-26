@@ -27,7 +27,7 @@ A collection of professional and humorous infographic cards to help you understa
 
 > [!TIP]
 > ### View the full gallery
-> **[nelsambrose.github.io/ISO-42001-Visual-Library](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** lets you browse all cards in a clean, searchable page optimised for sharing.
+> Search the **[online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** by topic, subclause or control. Try `risk assessment`, `9.2` or `A.5.2`. Select **Clear filters** to see all topics again.
 
 > [!NOTE]
 > #### 🔓 Project Access
@@ -107,7 +107,7 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
 
 ### 🧭 Start here
 
-1. **[ISO 42001 Overview](#iso-42001-overview)**: the whole standard on one card: the Plan–Do–Check–Act structure, the clause map, and where Annex A fits.
+1. **[ISO 42001 Overview](#iso-42001-overview)**: start with the main ideas, then read the [overview note](cards/reference/overview.md) for the Plan–Do–Check–Act cycle, Clauses 4 to 10 and Annex A.
 2. **[Clause memory cards](#iso-42001-clause-memory-cards)**: lock in the clause numbers and their keywords before going deeper. Five minutes here saves a lot of confusion later.
 
 ### 📋 The mandatory clauses (4–10)
@@ -166,7 +166,7 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
 ## Card gallery
 
 > [!TIP]
-> Click any card to open the full-size PNG. This is the easiest way to read the detail. The README shows the professional cards; each topic links to its humorous version, and the [online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/) shows every card side by side.
+> Select a card to open the full-size PNG. In the [online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/), compare styles side by side on larger screens or switch between them on a phone. Each topic links to its reference note on GitHub.
 
 ### ISO 42001 Overview
 
@@ -175,7 +175,7 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
   <sub><a href="cards/funny/iso-42001-ai-management-system-overview-humorous-infographic.png">Humorous version ↗</a></sub>
 </p>
 
-These overview cards show the complete ISO/IEC 42001:2023 AI Management System structure, covering mandatory clauses 4 to 10 and Annex A. Annex A is normative. Organisations must consider its controls, select those needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability.
+These cards introduce the AI management system. The [overview note](cards/reference/overview.md) explains how Clauses 4 to 10 and Annex A fit together. Annex A is normative. Organisations must consider its controls, select those needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability.
 
 ### ISO 42001 Clause Memory Cards
 
@@ -432,7 +432,7 @@ AI principles cards covering the core responsible AI concepts that underpin ISO/
 
 The [7 expanded humorous cards](cards/funny/expanded/) cover Clauses 4 to 10. For training and reference, use the [current clause cards](#iso-42001-clause-cards) and their written notes.
 
-The [14 archive variants](cards/archive/) preserve earlier designs. Some explanations may be out of date. You can [browse the archive separately](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive).
+The [14 archive variants](cards/archive/) preserve earlier designs. Some explanations may be out of date. See the [archive note](cards/archive/README.md) for retired versions or [browse the archive separately](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive).
 
 ## Community Recognition
 
