@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-actively%20maintained-brightgreen)
 ![Last commit](https://img.shields.io/github/last-commit/nelsambrose/ISO-42001-Visual-Library)
 
-![ISO 42001 Visual Library Banner](cards/banner/iso-42001-visual-library-banner.jpg)
+![ISO/IEC 42001 Visual Library by Nelson Ambrose, featuring the Clause 5 and Clause 8 cards](cards/banner/iso-42001-visual-library-banner.jpg)
 
 **Understand ISO/IEC 42001 in visual cards: free, MIT-licensed, ready for slides and training.**
 
@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://nelsambrose.github.io/ISO-42001-Visual-Library/"><b>🖼️ View gallery</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/archive/refs/heads/main.zip"><b>⬇️ Download all cards (ZIP)</b></a> <sub>(~220 MB)</sub>
+  <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/archive/refs/heads/main.zip"><b>⬇️ Download the library, including the archive (ZIP)</b></a> <sub>(~220 MB)</sub>
 </p>
 
 A collection of professional and humorous infographic cards to help you understand, remember, and explain **ISO/IEC 42001.**
@@ -36,7 +36,7 @@ A collection of professional and humorous infographic cards to help you understa
 >
 > If you find them useful, consider leaving a ⭐. It helps others find the library too.
 >
-> **80 current cards and 32 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, and the six AI Principles. The repository also holds 16 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 104 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
+> **80 current cards and 32 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, and the six AI Principles. The repository also holds 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 102 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
 <br>
 
 <details>
@@ -157,9 +157,9 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
 | AI principles cards | 12 | [View ↗](#iso-42001-ai-principles-cards) |
 | Current cards subtotal | 80 | |
 | Expanded humorous clause cards | 7 | [View ↗](#iso-42001-additional-variants) |
-| Archive variants | 16 | [View ↗](#iso-42001-additional-variants) |
+| Archive variants | 14 | [View ↗](#iso-42001-additional-variants) |
 | Author overview | 1 | [View ↗](#about-the-author) |
-| All card images | 104 | |
+| All card images | 102 | |
 
 </details>
 
@@ -430,9 +430,9 @@ AI principles cards covering the core responsible AI concepts that underpin ISO/
 
 ### ISO 42001 Additional Variants
 
-These are earlier infographic cards that have since been superseded by the current card designs, but the content remains accurate. Feel free to use any of these if you prefer the format.
+The [7 expanded humorous cards](cards/funny/expanded/) cover Clauses 4 to 10. For training and reference, use the [current clause cards](#iso-42001-clause-cards) and their written notes.
 
-The repository holds 16 archive variants in [`cards/archive/`](cards/archive/), including three earlier audit card variants that were previously unlisted. There are also 7 expanded humorous clause cards in [`cards/funny/expanded/`](cards/funny/expanded/). Browse both sets in the [online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive).
+The [14 archive variants](cards/archive/) preserve earlier designs. Some explanations may be out of date. You can [browse the archive separately](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive).
 
 ## Community Recognition
 

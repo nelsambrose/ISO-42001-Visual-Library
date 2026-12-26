@@ -47,7 +47,7 @@ Operational control should apply across the AI lifecycle, not only at the point 
 
 ### 8.2 AI risk assessment
 
-The organisation must perform AI risk assessments at planned intervals and when significant changes occur.
+Use the risk assessment process in 6.1.2 at planned intervals, when a significant change is proposed or when one occurs. Keep a record of the results of each assessment.
 
 AI risk assessment identifies, analyses and evaluates risks associated with AI systems and the AIMS. It should consider the intended use of AI systems, reasonably foreseeable misuse, affected parties and potential consequences.
 
@@ -109,7 +109,7 @@ A treatment plan is not enough on its own. Auditors will look for evidence that 
 
 ### 8.4 AI system impact assessment
 
-The organisation must assess the potential consequences of AI systems for individuals, groups and society where relevant.
+Use the impact assessment process in 6.1.4 at planned intervals or when a significant change is proposed. Assess the potential effects on individuals, groups and society. Keep a record of the results of each assessment.
 
 AI system impact assessment is broader than organisational risk. It asks who may be affected, how they may be affected and whether the AI system could create or amplify harm.
 
@@ -133,7 +133,7 @@ AI system impact assessment is broader than organisational risk. It asks who may
 - Is there meaningful human oversight?
 - Are benefits and risks proportionate to the intended use?
 
-Impact assessment should be revisited when the system, context, data, users or intended use changes.
+For example, if a team proposes using an AI system with a new group of users, consider how the change could affect them before deciding whether to proceed.
 
 ---
 

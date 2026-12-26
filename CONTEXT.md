@@ -167,10 +167,10 @@ author overview card, and archive variants.
 
 Card counts:
 - 80 current cards
-- 16 archive variants
+- 14 archive variants
 - 7 expanded humorous clause cards
 - 1 author overview
-- 104 PNG card images in total
+- 102 PNG card images in total
 - 32 written reference notes
 
 The repo is actively maintained and growing.
