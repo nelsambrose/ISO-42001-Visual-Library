@@ -14,6 +14,9 @@ Cards in development:
 
 ### Changed
 
+- Separated control summaries from implementation suggestions and evidence examples across all nine Annex A control groups. Updated the four teaching domains to match.
+- Identified the six AI principles as the author’s teaching themes and added illustrative links to Annex C objectives and Annex A controls.
+- Clarified the definition of risk in 3.7 and the harmonised structure in the overview and gallery.
 - Replaced the banner with examples from the current Clause 5 and Clause 8 cards.
 - Retired two incorrectly numbered archive variants for Clauses 8 and 10. Their gallery links now open the current cards.
 - Clarified when to repeat AI risk and impact assessments in the Clause 8 reference note.
@@ -25,11 +28,13 @@ Cards in development:
 
 ### Added
 
+- Full-text search across the reference notes, with matching excerpts, exact control and subclause lookups, and suggestions when a search has no results.
 - WebP preview thumbnails for humorous, archive, expanded, and author cards in `cards/thumbnails/`.
 - The 38 individual Annex A control numbers and titles in the Annex A reference notes.
 
 ### Fixed
 
+- Enlarged cards can be scrolled to every edge in the viewer. Added Fit width and Fit card controls.
 - Gallery section links now clear filters when the destination is hidden. Added a Clear filters button.
 - Filtered results show each memory card once while keeping both browsing paths.
 - Gallery links now open formatted reference notes on GitHub.

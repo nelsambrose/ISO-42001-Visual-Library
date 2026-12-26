@@ -60,6 +60,10 @@ The four Annex A domains used in this library (Governance,
 Organisation, Operation and Relationships) are the author's
 own teaching groupings, not official ISO groupings.
 
+The six AI principles and their links to Annex C objectives and Annex A
+controls are also the author’s teaching choices. Distinguish control
+summaries from implementation examples and sample evidence.
+
 ---
 
 ## Folder structure
@@ -177,6 +181,14 @@ The repo is actively maintained and growing.
 See CHANGELOG.md for current contents and planned additions.
 
 ---
+
+## Gallery search
+
+The Markdown reference notes are the source for full-text search.
+After editing a note, run `python3 scripts/build_search_index.py` from the
+repository root and include the updated `search-index.js` with the note.
+Run `python3 scripts/build_search_index.py --check` to check for stale
+content or unlinked notes. The script uses the Python standard library.
 
 ## Working with this repo
 

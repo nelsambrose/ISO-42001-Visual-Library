@@ -84,7 +84,7 @@
         "name": "What are Clauses 4 to 10?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO High Level Structure also used by ISO 27001 and ISO 9001."
+          "text": "Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO harmonised structure also used by ISO 27001 and ISO 9001."
         }
       },
       {
@@ -100,7 +100,7 @@
         "name": "Can an organisation get certified against ISO 42001?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. Because it shares the ISO High Level Structure, it can be integrated with those existing management systems rather than run as a separate programme."
+          "text": "Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. The shared harmonised structure helps organisations integrate their existing management systems."
         }
       },
       {
@@ -283,6 +283,17 @@
       background: var(--card);
       color: var(--text);
     }
+    #extra-notes, #suggestions {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+    }
+    #extra-notes summary { cursor: pointer; color: var(--link); }
+    #extra-notes ul { list-style: none; max-height: 36vh; overflow: auto; }
+    #extra-notes li { margin-top: 0.6rem; }
+    #extra-notes p, .note-excerpt { font-size: 0.95rem; overflow-wrap: anywhere; }
+    #suggestions button { font: inherit; background: none; border: 0; color: var(--link); text-decoration: underline; cursor: pointer; padding: 0.25rem 0.7rem 0.25rem 0; }
     .filter-summary { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
     .clear-filters { background: none; border: 0; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
     .result-count { font-size: 0.88rem; color: var(--muted); }
@@ -430,7 +441,14 @@
       z-index: 200;
       padding: 1rem;
     }
-    .lightbox.open { display: grid; grid-template-rows: auto 1fr auto; }
+    .lightbox.open {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: 0.45rem;
+    }
+    .lightbox-bar > div, .lightbox-foot > div { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    #lightbox-title { color: #fff; margin: 0; font-size: 0.95rem; }
     .lightbox-bar, .lightbox-foot {
       display: flex;
       justify-content: space-between;
@@ -441,18 +459,19 @@
     }
     .lightbox-stage {
       overflow: auto;
-      display: grid;
-      place-items: center;
+      overscroll-behavior: contain;
+      min-width: 0;
       min-height: 0;
+      display: flex;
     }
     .lightbox-stage img {
-      max-width: min(96vw, 1100px);
-      max-height: 78vh;
-      width: auto;
+      /* Auto margins centre a small image but collapse when it overflows. */
+      flex: none;
+      margin: auto;
+      align-self: flex-start;
+      max-width: none;
       height: auto;
       background: #fff;
-      transform-origin: center center;
-      transition: transform 0.15s ease;
     }
     .lightbox button, .lightbox a.btn {
       background: #243656;
@@ -463,6 +482,17 @@
       font: inherit;
       cursor: pointer;
       text-decoration: none;
+    }
+    @media (max-width: 620px), (max-height: 520px) {
+      .lightbox { padding: 0.45rem; }
+      .lightbox-bar, .lightbox-foot, .lightbox-bar > div, .lightbox-foot > div {
+        gap: 0.3rem; justify-content: center;
+      }
+      .lightbox button, .lightbox a.btn { padding: 0.45rem 0.5rem; font-size: 0.84rem; }
+      #lightbox-title { font-size: 0.85rem; text-align: center; }
+    }
+    @media (max-height: 460px) {
+      #lightbox-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     }
     @media (max-width: 800px) {
       .toolbar-row { grid-template-columns: 1fr; }
@@ -534,8 +564,8 @@
 
   <form class="toolbar" id="gallery-filters" role="search" aria-label="Search and filter cards">
     <div class="toolbar-row">
-      <label>Search clauses, Annex A controls, and topics
-        <input type="search" id="search-input" name="q" placeholder="Try risk assessment, A.5.2 or SoA" autocomplete="off">
+      <label>Search cards and reference notes
+        <input type="search" id="search-input" name="q" placeholder="Try bias, drift, A.5.2 or SoA" autocomplete="off">
       </label>
       <label>Category
         <select id="category-filter">
@@ -566,6 +596,16 @@
     <div class="filter-summary">
       <p class="result-count" id="result-count" aria-live="polite">Showing all topics.</p>
       <button class="clear-filters hidden" type="button" id="clear-filters">Clear filters</button>
+    </div>
+    <details id="extra-notes" hidden>
+      <summary>More matches in reference notes</summary>
+      <ul></ul>
+    </details>
+    <div id="suggestions" hidden>
+      <p>No matching cards. Try a shorter phrase, clear the filters or choose a suggested search.</p>
+      <button type="button">Risk assessment</button>
+      <button type="button">Human oversight</button>
+      <button type="button">Certification</button>
     </div>
   </form>
 
@@ -1938,8 +1978,8 @@
     </section>
     <section id="ai-principles" class="gallery-section" data-category="principles">
       <h2>ISO 42001 AI Principles Cards</h2>
-      <p>Core responsible AI concepts that support practical AI governance and AIMS thinking: fairness, transparency, accountability, human oversight, privacy, and safety and reliability. These cards are learning aids. They do not add new ISO/IEC 42001 requirements.</p>
-      <p class="notice">These cards are learning aids. They do not add new ISO/IEC 42001 requirements and should not be treated as a replacement for the official standard.</p>
+      <p>The author selected six themes to illustrate responsible AI in practice. Each reference note connects a theme to related objectives in Annex C and examples of relevant Annex A controls.</p>
+      <p class="notice">These themes and mappings are teaching aids. ISO/IEC 42001 does not prescribe this set of six principles.</p>
       <div class="topic-list">
       <article class="topic" id="topic-principle-01" data-category="principles" data-search="principle-01 fairness principle-01: fairness responsible ai principle" data-active-style="professional">
         <header class="topic-head">
@@ -2531,18 +2571,18 @@
       <h3>Who is ISO 42001 for?</h3>
       <p>Any organisation that develops, deploys, or uses AI systems, of any size and in any sector. Proportionality is built into the standard's design: controls and obligations are calibrated to the nature, scale, and context of the organisation's AI activities, so a small team using third-party AI tools can apply it as meaningfully as a large AI developer.</p>
       <h3>What are Clauses 4 to 10?</h3>
-      <p>Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO High Level Structure also used by ISO 27001 and ISO 9001.</p>
+      <p>Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO harmonised structure also used by ISO 27001 and ISO 9001.</p>
       <h3>What is Annex A?</h3>
       <p>Annex A is normative. It contains 38 controls in nine groups, A.2 to A.10. Organisations must consider Annex A, select the controls needed to treat their AI risks, and justify inclusions and exclusions in a Statement of Applicability. Once selected, a control becomes mandatory for that organisation. The four domains used in this library are teaching groupings created by the author. They are not official ISO groupings.</p>
       <h3>Can an organisation get certified against ISO 42001?</h3>
-      <p>Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. Because it shares the ISO High Level Structure, it can be integrated with those existing management systems rather than run as a separate programme.</p>
+      <p>Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. The shared harmonised structure helps organisations integrate their existing management systems.</p>
       <h3>Are these cards free to use?</h3>
       <p>Yes. Every card in the ISO 42001 Visual Library is released under the MIT Licence, free to use, share, adapt, or include in commercial work, for study, training, presentations, or audit preparation. The MIT Licence asks you to keep the copyright notice and licence text with copies. A public credit is appreciated but not required beyond that. ISO/IEC 42001 text remains copyright of ISO. This is an independent learning resource and is not a replacement for the official ISO/IEC 42001 standard text.</p>
     </section>
 
     <section id="recent" class="gallery-section">
       <h2>Recent updates</h2>
-      <p>Search by subclause or Annex A control number, such as 9.2 or A.5.2. Filtered results now show each card once. Reference notes open as formatted pages on GitHub. See the <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/CHANGELOG.md" rel="noopener noreferrer">full changelog on GitHub</a>.</p>
+      <p>Search now includes the written notes. In the viewer, choose Fit width for larger text or zoom in and scroll to any corner of a card. See the <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/CHANGELOG.md" rel="noopener noreferrer">full changelog on GitHub</a>.</p>
     </section>
 
     <p class="closing-note">
@@ -2571,10 +2611,11 @@
       <div>
         <button type="button" id="zoom-out" aria-label="Zoom out">Zoom out</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">Zoom in</button>
+        <button type="button" id="fit-width">Fit width</button>
         <button type="button" id="lightbox-close" aria-label="Close image viewer">Close</button>
       </div>
     </div>
-    <div class="lightbox-stage">
+    <div class="lightbox-stage" tabindex="0" role="region" aria-label="Scroll enlarged card">
       <img id="lightbox-image" alt="">
     </div>
     <div class="lightbox-foot">
@@ -2587,6 +2628,7 @@
     </div>
   </div>
 
+  <script src="search-index.js"></script>
   <script>
     (function () {
       const cards = Array.from(document.querySelectorAll(".card"));
@@ -2599,6 +2641,8 @@
       const clearFilters = document.getElementById("clear-filters");
       const lightbox = document.getElementById("lightbox");
       const lightboxImage = document.getElementById("lightbox-image");
+      const stage = lightboxImage.parentElement;
+      const fitWidth = document.getElementById("fit-width");
       const lightboxTitle = document.getElementById("lightbox-title");
       const lightboxDownload = document.getElementById("lightbox-download");
       const lightboxShare = document.getElementById("lightbox-share");
@@ -2609,7 +2653,7 @@
       let lastFocus = null;
 
       function lightboxFocusable() {
-        return Array.from(lightbox.querySelectorAll("a[href], button:not([disabled])")).filter((el) => {
+        return Array.from(lightbox.querySelectorAll("a[href], button:not([disabled]), .lightbox-stage")).filter((el) => {
           return !el.hidden && el.getAttribute("aria-hidden") !== "true";
         });
       }
@@ -2646,33 +2690,104 @@
         });
       }
 
+      // Resolve the shared note once, even when several styles link to it.
+      const noteIndex = window.galleryNotes || {};
+      const topicNotes = new Map();
+      for (const topic of topics) {
+        const link = topic.querySelector(".topic-links a");
+        const path = link.href.split("/blob/main/")[1];
+        const text = noteIndex[path];
+        if (!text) continue;
+        const excerpt = document.createElement("p");
+        excerpt.className = "note-excerpt";
+        excerpt.hidden = true;
+        link.parentElement.before(excerpt);
+        topicNotes.set(topic, { text, lower: text.toLowerCase(), path, link, excerpt });
+      }
+      const extraNotes = document.getElementById("extra-notes");
+      const extraList = extraNotes.querySelector("ul");
+      const suggestions = document.getElementById("suggestions");
+
+      function showExcerpt(element, note, start, length) {
+        const left = Math.max(0, start - 65);
+        const right = Math.min(note.text.length, start + length + 90);
+        const mark = document.createElement("mark");
+        mark.textContent = note.text.slice(start, start + length);
+        element.replaceChildren((left ? "…" : "") + note.text.slice(left, start),
+          mark, note.text.slice(start + length, right) + (right < note.text.length ? "…" : ""));
+      }
+
       function applyFilters() {
         const q = searchInput.value.trim().toLowerCase().replace(/\s+/g, " ");
         const category = categoryFilter.value;
         const style = styleFilter.value;
         const archiveSelected = category === "archive" || style === "archive" || q === "archive";
-        // Keep clause numbers such as 9.2 distinct from Annex A control IDs such as A.9.2.
+        // Exact IDs only match their own topic, never cross-references in the text.
         const identifier = /^(?:a\.)?\d+(?:\.\d+)+$/.test(q);
         const matches = (text) => identifier ? text.split(/\s+/).includes(q) : text.includes(q);
-        // Memory cards also appear under their clauses. Keep both browsing paths,
-        // but only show the first matching copy of each PNG when filtering.
         const filtering = q !== "" || category !== "all" || style !== "all";
         clearFilters.classList.toggle("hidden", !filtering);
         const shownImages = new Set();
-        let shownTopics = 0;
-        topics.forEach((topic) => {
+        const directNotes = new Set();
+        const bodyHits = new Map();
+        const results = new Map();
+
+        for (const topic of topics) {
+          const note = topicNotes.get(topic);
+          if (note) note.excerpt.hidden = true;
           const archive = topic.dataset.category === "archive";
-          const categoryMatch = (category === "all" || topic.dataset.category === category)
-            && (!archive || !q || archiveSelected);
-          const topicMatch = !q || matches(topic.dataset.search);
-          const available = new Set();
+          if (category !== "all" && topic.dataset.category !== category) continue;
+          if (archive && q && !archiveSelected) continue;
           const items = Array.from(topic.querySelectorAll(".card"));
           const cardMatches = (card) => matches(card.dataset.search) || matches(card.dataset.alt.toLowerCase());
-          const showGroup = topicMatch || (!archive && items.some(cardMatches));
-          items.forEach((card) => {
-            const styleMatch = style === "all" || card.dataset.style === style || (style === "memory" && card.dataset.category === "memory");
-            const show = categoryMatch && styleMatch && (showGroup || cardMatches(card))
-              && !(filtering && shownImages.has(card.dataset.png));
+          const direct = !q || matches(topic.dataset.search) || (!archive && items.some(cardMatches));
+          const eligible = items.filter((card) =>
+            style === "all" || card.dataset.style === style || (style === "memory" && card.dataset.category === "memory"));
+          if (!eligible.length) continue;
+          const matched = direct ? eligible : archive ? eligible.filter(cardMatches) : [];
+          if (matched.length) {
+            results.set(topic, matched);
+            if (note) directNotes.add(note.path);
+          } else if (note && !identifier && q.length >= 3) {
+            const start = note.lower.indexOf(q);
+            // Prefer a main topic over a memory or expanded variant sharing its note.
+            const variant = ["memory", "expanded"].includes(topic.dataset.category);
+            if (start >= 0 && (!bodyHits.has(note.path) || !variant && bodyHits.get(note.path).variant)) {
+              bodyHits.set(note.path, { topic, note, eligible, start, variant });
+            }
+          }
+        }
+
+        // Direct matches keep their place. If there are none, show cards for note hits.
+        const directFound = results.size > 0;
+        extraList.replaceChildren();
+        for (const [path, hit] of bodyHits) {
+          if (directNotes.has(path)) continue;
+          const { topic, note, eligible, start } = hit;
+          if (!directFound) {
+            results.set(topic, eligible);
+            showExcerpt(note.excerpt, note, start, q.length);
+            note.excerpt.hidden = false;
+          } else {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = note.link.href;
+            link.textContent = topic.querySelector("h3").textContent;
+            const snippet = document.createElement("p");
+            showExcerpt(snippet, note, start, q.length);
+            item.append(link, snippet);
+            extraList.append(item);
+          }
+        }
+        extraNotes.hidden = !extraList.childElementCount;
+        extraNotes.querySelector("summary").textContent = "More matches in reference notes (" + extraList.childElementCount + ")";
+
+        let shownTopics = 0;
+        topics.forEach((topic) => {
+          const matched = results.get(topic) || [];
+          const available = new Set();
+          topic.querySelectorAll(".card").forEach((card) => {
+            const show = matched.includes(card) && !(filtering && shownImages.has(card.dataset.png));
             card.classList.toggle("hidden", !show);
             if (show) {
               shownImages.add(card.dataset.png);
@@ -2700,6 +2815,7 @@
           const any = section.querySelector(".topic:not(.hidden)");
           section.classList.toggle("hidden", !any);
         });
+        suggestions.hidden = shownTopics !== 0;
         resultCount.textContent = shownTopics === topics.length ? "Showing all topics." : "Showing " + shownTopics + (shownTopics === 1 ? " matching topic." : " matching topics.");
         if (archiveSelected) {
           const panel = document.querySelector(".archive-panel");
@@ -2721,10 +2837,43 @@
         return hidden;
       }
 
-      function setZoom(value) {
-        zoom = Math.min(3, Math.max(0.6, value));
-        lightboxImage.style.transform = "scale(" + zoom + ")";
+      // Resize the image itself so the scrollable area includes every enlarged pixel.
+      function sizeImage() {
+        const { naturalWidth, naturalHeight } = lightboxImage;
+        if (!naturalWidth || !stage.offsetHeight) return;
+        const base = Math.min(stage.offsetWidth, stage.offsetHeight * naturalWidth / naturalHeight);
+        const width = zoom === "width" ? stage.clientWidth : base * zoom;
+        lightboxImage.style.width = Math.floor(width) + "px";
+        // A vertical scrollbar may have appeared after sizing to the available width.
+        if (zoom === "width") lightboxImage.style.width = stage.clientWidth + "px";
       }
+
+      function setZoom(value) {
+        zoom = value;
+        fitWidth.textContent = zoom === "width" ? "Fit card" : "Fit width";
+        sizeImage();
+        stage.scrollTop = stage.scrollLeft = 0;
+      }
+
+      function zoomBy(step) {
+        if (!lightboxImage.naturalWidth || !lightboxImage.offsetWidth || !lightboxImage.offsetHeight) return;
+        const base = Math.min(stage.offsetWidth, stage.offsetHeight * lightboxImage.naturalWidth / lightboxImage.naturalHeight);
+        if (!base) return;
+        const current = zoom === "width" ? lightboxImage.offsetWidth / base : zoom;
+        const factor = Math.min(Math.max(3, stage.offsetWidth / base), Math.max(0.6, current + step));
+        const x = stage.scrollLeft / lightboxImage.offsetWidth;
+        const y = stage.scrollTop / lightboxImage.offsetHeight;
+        zoom = factor;
+        fitWidth.textContent = "Fit width";
+        sizeImage();
+        stage.scrollLeft = x * lightboxImage.offsetWidth;
+        stage.scrollTop = y * lightboxImage.offsetHeight;
+      }
+
+      lightboxImage.addEventListener("load", sizeImage);
+      fitWidth.addEventListener("click", () => setZoom(zoom === "width" ? 1 : "width"));
+      if ("ResizeObserver" in window) new ResizeObserver(sizeImage).observe(stage);
+      else window.addEventListener("resize", sizeImage);
 
       function openLightbox(card, updateHash) {
         const list = visibleCards();
@@ -2741,7 +2890,7 @@
         if (!card) return;
         lightboxImage.src = card.dataset.png;
         lightboxImage.alt = card.dataset.alt;
-        lightboxTitle.textContent = card.dataset.caption + ": " + card.dataset.alt;
+        lightboxTitle.textContent = card.dataset.alt;
         lightboxDownload.href = card.dataset.png;
         lightboxDownload.setAttribute("download", card.dataset.png.split("/").pop());
         lightboxShare.href = "#" + card.id;
@@ -2771,8 +2920,8 @@
       document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
       document.getElementById("lightbox-prev").addEventListener("click", () => move(-1));
       document.getElementById("lightbox-next").addEventListener("click", () => move(1));
-      document.getElementById("zoom-in").addEventListener("click", () => setZoom(zoom + 0.2));
-      document.getElementById("zoom-out").addEventListener("click", () => setZoom(zoom - 0.2));
+      document.getElementById("zoom-in").addEventListener("click", () => zoomBy(0.2));
+      document.getElementById("zoom-out").addEventListener("click", () => zoomBy(-0.2));
       lightbox.addEventListener("click", (event) => {
         if (event.target === lightbox) closeLightbox();
       });
@@ -2784,10 +2933,13 @@
           return;
         }
         trapLightboxFocus(event);
+        // Arrow keys pan a focused, enlarged image. Otherwise they change cards.
+        if (event.target === stage && stage.scrollWidth > stage.clientWidth &&
+            (event.key === "ArrowRight" || event.key === "ArrowLeft")) return;
         if (event.key === "ArrowRight") move(1);
         if (event.key === "ArrowLeft") move(-1);
-        if (event.key === "+" || event.key === "=") setZoom(zoom + 0.2);
-        if (event.key === "-") setZoom(zoom - 0.2);
+        if (event.key === "+" || event.key === "=") zoomBy(0.2);
+        if (event.key === "-") zoomBy(-0.2);
       });
 
       document.querySelectorAll(".style-toggle").forEach((group) => {
@@ -2812,6 +2964,14 @@
       clearFilters.addEventListener("click", () => {
         resetFilters();
         searchInput.focus();
+      });
+      suggestions.querySelectorAll("button").forEach((button) => {
+        button.addEventListener("click", () => {
+          categoryFilter.value = styleFilter.value = "all";
+          searchInput.value = button.textContent;
+          applyFilters();
+          searchInput.focus();
+        });
       });
       searchInput.addEventListener("input", applyFilters);
       categoryFilter.addEventListener("change", applyFilters);

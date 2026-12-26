@@ -27,7 +27,7 @@ Created and maintained by Nelson Ambrose. Independent learning resource. Not aff
 - [Annex A domain cards](https://nelsambrose.github.io/ISO-42001-Visual-Library/#annex-a-domains): Governance, Organisation, Operation, and Relationships teaching domains
 - [Annex A control cards](https://nelsambrose.github.io/ISO-42001-Visual-Library/#annex-a-controls): Control groups A.2 through A.10, covering 38 individual controls
 - [Audit readiness cards](https://nelsambrose.github.io/ISO-42001-Visual-Library/#audit-readiness): What auditors look for, evidence standards, and common failure modes
-- [AI principles cards](https://nelsambrose.github.io/ISO-42001-Visual-Library/#ai-principles): Fairness, transparency, accountability, human oversight, privacy, and safety and reliability
+- [AI principles cards](https://nelsambrose.github.io/ISO-42001-Visual-Library/#ai-principles): Six teaching themes selected by the author, with illustrative mappings to Annex C objectives and Annex A controls. Topics include fairness, transparency, accountability, human oversight, privacy, and safety and reliability.
 
 ## Optional
 

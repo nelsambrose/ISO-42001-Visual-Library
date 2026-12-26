@@ -27,7 +27,7 @@ A collection of professional and humorous infographic cards to help you understa
 
 > [!TIP]
 > ### View the full gallery
-> Search the **[online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** by topic, subclause or control. Try `risk assessment`, `9.2` or `A.5.2`. Select **Clear filters** to see all topics again.
+> Search the **[online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** by topic, subclause or control. Search also covers the written notes. Try `drift`, `9.2` or `A.5.2`. Select **Clear filters** to see all topics again.
 
 > [!NOTE]
 > #### 🔓 Project Access
@@ -135,7 +135,7 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
 17. [Evidence vs good intentions](cards/audit/reference/audit-02-evidence-vs-good-intentions.md): the single largest source of audit findings.
 18. [Common audit failure modes across Annex A](cards/audit/reference/audit-04-common-audit-failure-modes-across-annex-a.md): the patterns that repeat across organisations.
 
-### 🧠 The underlying principles
+### 🧠 Six teaching themes
 
 19. [AI principles cards](#iso-42001-ai-principles-cards): fairness, transparency, accountability, human oversight, privacy, and safety and reliability.
 
@@ -385,9 +385,9 @@ ISO 42001 audit readiness cards covering auditor expectations, evidence standard
 
 ### ISO 42001 AI Principles Cards
 
-The AI Principles Cards explain core responsible AI concepts that support practical AI governance and AI Management System thinking. They cover fairness, transparency, accountability, human oversight, privacy, and safety and reliability. Each principle is shown as a professional card for clear explanation and a funny card for memory and engagement.
+The author selected six themes to illustrate responsible AI in practice. Each reference note links the theme to related objectives in Annex C and examples of relevant Annex A controls.
 
-> These cards are learning aids. They do not add new ISO/IEC 42001 requirements and should not be treated as a replacement for the official standard.
+> The six themes and their mappings are teaching aids. ISO/IEC 42001 does not prescribe this set of principles.
 
 <table>
   <thead>
