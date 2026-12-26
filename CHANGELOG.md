@@ -24,6 +24,10 @@ Cards in development:
 - WebP preview thumbnails for humorous, archive, expanded, and author cards in `cards/thumbnails/`.
 - The 38 individual Annex A control numbers and titles in the Annex A reference notes.
 
+### Fixed
+
+- Replaced 12 clause infographics (professional cards for Clauses 4, 5, 6, 8, 9 and 10; humorous cards for Clauses 7, 8, 9 and 10; expanded humorous cards for Clauses 8 and 10) with versions whose subclause numbers and titles match the reference notes, and rebuilt their WebP previews in `cards/thumbnails/`.
+
 ### Removed
 
 - `CLAUDE.md` (internal AI-assistant workflow instructions, not intended as public project documentation). Project context for contributors and assistants remains in `CONTEXT.md`.
