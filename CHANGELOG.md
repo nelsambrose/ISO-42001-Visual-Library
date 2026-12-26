@@ -30,6 +30,9 @@ Cards in development:
 
 ### Fixed
 
+- Gallery section links now clear filters when the destination is hidden. Added a Clear filters button.
+- Filtered results show each memory card once while keeping both browsing paths.
+- Gallery links now open formatted reference notes on GitHub.
 - Replaced 12 clause infographics (professional cards for Clauses 4, 5, 6, 8, 9 and 10; humorous cards for Clauses 7, 8, 9 and 10; expanded humorous cards for Clauses 8 and 10) with versions whose subclause numbers and titles match the reference notes, and rebuilt their WebP previews in `cards/thumbnails/`.
 
 ### Removed
