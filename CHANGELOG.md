@@ -14,9 +14,13 @@ Cards in development:
 
 ### Changed
 
+- Replaced the banner with examples from the current Clause 5 and Clause 8 cards.
+- Retired two incorrectly numbered archive variants for Clauses 8 and 10. Their gallery links now open the current cards.
+- Clarified when to repeat AI risk and impact assessments in the Clause 8 reference note.
+- Added clause topics, control identifiers and common search terms to the gallery. Aligned mobile style buttons with the gallery filter.
 - Rebuilt the GitHub Pages gallery in `index.html` with clickable cards, an accessible lightbox, search and filters, a mobile layout, WebP previews, sticky-nav offsets, and links to the written reference notes.
 - Corrected Annex A, Annex B, Annex C, Annex D, Clause 6, and Statement of Applicability wording in the README, gallery, and reference notes.
-- Reconciled card counts: 80 current cards, 16 archive variants, 7 expanded humorous clause cards, 1 author overview, and 32 written reference notes.
+- Reconciled card counts: 80 current cards, 14 archive variants, 7 expanded humorous clause cards, 1 author overview, and 32 written reference notes.
 - Clarified MIT Licence wording and noted that ISO/IEC 42001 text remains ISO copyright.
 
 ### Added
