@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.3 requires the organisation to define and assign roles, responsibilities, and authorities for AI governance. It ensures that someone is accountable for every significant AI decision and that AI governance is not treated as a shared but unowned responsibility.
+A.3 covers assigning AI responsibilities and providing a way for people to report concerns. A named decision maker and a clear escalation route help staff act on those concerns.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -17,9 +19,9 @@ A.3 is one control group. It contains two individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must:
+Consider how a concern would reach someone with authority to act. For example, a team could take these steps.
 
 - Define roles and responsibilities for AI-related activities, including who is accountable for individual AI systems
 - Establish how AI governance decisions are made and escalated
@@ -33,7 +35,7 @@ The organisation must:
 - Who monitors AI systems in operation?
 - Who is accountable when things go wrong?
 
-Roles may be new or assigned to existing positions, but they must be explicitly defined, not assumed.
+Assign these responsibilities to existing positions where practical and make each decision owner explicit.
 
 ---
 
@@ -42,6 +44,13 @@ Roles may be new or assigned to existing positions, but they must be explicitly 
 In many organisations, responsibility for AI is diffuse. Technology teams build systems, procurement teams buy them, and business teams deploy them, with no single point of accountability. A.3 closes that gap.
 
 Without defined roles, controls cannot be consistently implemented, reviewed, or improved. Accountability is the prerequisite for everything else in the AIMS.
+
+---
+
+## Examples of evidence
+
+- A decision record identifying who approved a deployment
+- A concern raised through the reporting channel, with the response and outcome
 
 ---
 

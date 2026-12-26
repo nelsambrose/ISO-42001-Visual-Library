@@ -25,7 +25,7 @@ The standard is scalable. Proportionality is built into its design: controls and
 
 ## Structure
 
-The standard follows the **ISO High Level Structure (HLS)**, also used by ISO 27001 (information security) and ISO 9001 (quality management). This means it can be integrated with existing management systems.
+The standard follows the **ISO harmonised structure**, also used by ISO 27001 (information security) and ISO 9001 (quality management). This means it can be integrated with existing management systems.
 
 | Section | Content |
 |---|---|
@@ -67,8 +67,11 @@ An engineered system that generates outputs such as predictions, recommendations
 ### AI management system (AIMS)
 The policies, processes, roles and documented information an organisation uses to govern its AI activities.
 
-### AI risk
-Combination of the probability of an AI-related event and the severity of the consequences to individuals, groups or society.
+### Risk in an AI management system
+
+ISO/IEC 42001:2023 defines risk in 3.7 as the “effect of uncertainty”. An outcome can differ from what was expected in a positive or negative way.
+
+For example, a change in customer language could affect how reliably an AI assistant routes complaints. A team might assess how likely a misrouted complaint is and what a delay would mean for the customer. Likelihood and consequence are one way to assess risk.
 
 ### Interested parties
 Anyone who can affect or be affected by the organisation's AI activities: employees, customers, regulators, affected communities.

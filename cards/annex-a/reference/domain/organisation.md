@@ -14,9 +14,9 @@ In this library, the Organisation domain covers **A.4 Resources for AI systems**
 
 ### A.4 Resources for AI Systems
 
-The organisation must determine and provide the resources needed for the AI management system and for its AI systems. This includes people, data, tooling, and system and computing resources.
+A.4 covers identifying and documenting the resources an AI system relies on, including data, tools, computing infrastructure and people. Clause 7.1 addresses providing resources for the management system.
 
-Resources must be appropriate for the scale and risk profile of the organisation's AI activities. Claiming to manage AI responsibly while under-resourcing the people and tools required is a common audit gap.
+For example, check whether enough trained people are available to review incidents and maintain the system.
 
 **Individual controls in A.4:**
 - A.4.2 Resource documentation
@@ -33,7 +33,7 @@ Resources must be appropriate for the scale and risk profile of the organisation
 
 ### A.5 Assessing Impacts of AI Systems
 
-The organisation must assess the potential consequences of its AI systems for individuals, groups of individuals and societies. Impact assessment looks outward at those consequences. It is related to, but not the same as, the AI risk assessment in Clause 6.1.2.
+A.5 covers the impact assessment process, its documentation and effects on individuals, groups and society. Clauses 6.1.4 and 8.4 address how the organisation plans and performs these assessments.
 
 **Individual controls in A.5:**
 - A.5.2 AI system impact assessment process

@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.6 requires the organisation to manage AI systems across their full lifecycle, from initial concept and design through development, testing, deployment, operation, monitoring, and eventual decommissioning. Each stage carries distinct risks that require specific controls.
+A.6 covers development objectives and processes, system requirements, design, verification, validation, deployment, operation, monitoring, technical documentation and event logs.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -24,9 +26,9 @@ A.6 is one control group. It contains nine individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must apply appropriate governance at each stage of the AI system lifecycle:
+The examples below illustrate how a team could apply the selected controls across the life cycle.
 
 **Design and development:**
 - Define the intended purpose, scope, and boundaries of the AI system
@@ -48,7 +50,10 @@ The organisation must apply appropriate governance at each stage of the AI syste
 - Detect and respond to drift, degradation, or unexpected behaviour
 - Maintain records of operational performance
 
-**Decommissioning:**
+**Decommissioning example**
+
+A.4.6 addresses people and competences involved in decommissioning. The following retirement steps are practical suggestions. A.6 has no separate decommissioning control.
+
 - Define triggers for retiring an AI system (e.g. performance, regulation, use change)
 - Manage data retention, deletion, and handover obligations
 - Document the decommissioning decision and process
@@ -58,6 +63,13 @@ The organisation must apply appropriate governance at each stage of the AI syste
 ## Why it matters
 
 AI systems are not static. Their performance can change as data changes, as the world changes, or as usage patterns evolve. Lifecycle management ensures that risks are managed at every stage, not just at launch.
+
+---
+
+## Examples of evidence
+
+- Acceptance criteria, validation results and a deployment decision
+- A monitoring log linking a performance change to an investigation and follow-up
 
 ---
 

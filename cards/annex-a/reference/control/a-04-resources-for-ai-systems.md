@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.4 requires the organisation to ensure that sufficient and appropriate resources are provided to support the development, deployment, operation, and governance of AI systems. Responsible AI management cannot happen without the people, tools, and investment to make it real.
+A.4 covers identifying and documenting the resources an AI system relies on, including data, tools, computing infrastructure and people. Clause 7.1 addresses providing resources for the management system.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -20,14 +22,14 @@ A.4 is one control group. It contains five individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must identify and provide resources appropriate to its AI activities, including:
+Compare the resources available with the needs of the system. The following examples include budgeting decisions that can support implementation.
 
 **Human resources:**
 - Staff with the skills and competence to govern, develop, deploy, and monitor AI systems
 - Access to expertise in AI ethics, data management, cybersecurity, and legal compliance
-- Sufficient capacity, people cannot manage AI risk effectively if it is treated as a side task
+- Time allocated to monitoring, review and incident response
 
 **Technical resources:**
 - Infrastructure to develop and test AI systems safely
@@ -38,13 +40,20 @@ The organisation must identify and provide resources appropriate to its AI activ
 - Budget allocated for ongoing AI governance activities, not just development
 - Investment in training, tooling, and external expertise where internal capability is limited
 
-Resources must be proportionate to the scale and risk profile of the organisation's AI activities.
+Match resources to the scale and risk of the organisation’s AI activities.
 
 ---
 
 ## Why it matters
 
 Under-resourcing AI governance is one of the most common reasons AIMS controls fail in practice. Policies exist, roles are assigned, but without adequate time, tools, and budget, controls cannot be consistently operated or improved.
+
+---
+
+## Examples of evidence
+
+- An inventory linking each system to its datasets, tools and infrastructure
+- A record of the people and skills needed to operate or retire the system
 
 ---
 

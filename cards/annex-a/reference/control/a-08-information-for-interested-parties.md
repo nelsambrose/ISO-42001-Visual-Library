@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.8 requires the organisation to provide appropriate information about AI systems to relevant stakeholders. Transparency about how AI works, what decisions it influences, and what recourse exists is a key component of responsible AI governance.
+A.8 covers information for users, ways to report adverse impacts, plans for communicating incidents and reporting obligations to interested parties.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -19,9 +21,9 @@ A.8 is one control group. It contains four individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must determine what information to provide, to whom, and through what channels:
+Decide what each audience needs to know, how to reach them and where they can raise a concern.
 
 **What to communicate:**
 - The intended purpose and scope of AI systems
@@ -43,7 +45,14 @@ The level of disclosure should be proportionate to the impact of the AI system. 
 
 ## Why it matters
 
-Trust in AI depends on transparency. Stakeholders who are affected by AI decisions, but have no visibility into how those decisions are made, cannot exercise meaningful oversight or seek appropriate redress. A.8 makes transparency an organisational obligation, not a communications choice.
+People need to know how the AI system affects them and where to report a problem. For example, a clear explanation of how to request a review can help a customer challenge an incorrect outcome.
+
+---
+
+## Examples of evidence
+
+- A user guide explaining limitations and how to report a problem
+- An incident communication plan and an example notification or exercise record
 
 ---
 

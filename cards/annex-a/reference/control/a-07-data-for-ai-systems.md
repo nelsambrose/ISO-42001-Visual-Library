@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.7 requires the organisation to manage data used in AI systems responsibly. Data is the foundation of AI performance, poor quality, biased, or inappropriately sourced data leads directly to unreliable or harmful AI outputs.
+A.7 covers the data used to develop and operate AI systems. It addresses data acquisition, selection, quality, provenance and preparation.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -20,9 +22,9 @@ A.7 is one control group. It contains five individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must apply governance to data used for training, testing, and operating AI systems:
+For each dataset, consider the decisions made before and during use.
 
 **Data quality:**
 - Assess and document the quality of data used in AI systems
@@ -49,6 +51,13 @@ The organisation must apply governance to data used for training, testing, and o
 ## Why it matters
 
 An AI system is only as trustworthy as the data it was built on. Poor data governance is one of the leading causes of biased, inaccurate, or harmful AI outputs, and one of the hardest problems to fix after deployment.
+
+---
+
+## Examples of evidence
+
+- A dataset record showing source, selection criteria and preparation steps
+- Quality checks and the decision made when a dataset fell below an agreed threshold
 
 ---
 

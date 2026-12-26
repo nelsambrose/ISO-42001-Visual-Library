@@ -18,15 +18,15 @@ Relationships spans Annex A controls **A.8**, **A.9**, and **A.10**.
 
 ### A.8, Information for Interested Parties
 
-The organisation must provide appropriate information about AI systems to relevant stakeholders. This includes transparency about how AI is used, what decisions it influences, and what recourse is available. The level of disclosure should be proportionate to the impact of the system.
+A.8 covers information for users, ways to report adverse impacts, plans for communicating incidents and reporting obligations to interested parties.
 
 ### A.9, Use of AI Systems
 
-Where AI systems are used (rather than developed), the organisation must ensure that use is within the intended purpose, that appropriate controls are applied, and that human oversight is maintained where required. Organisations cannot transfer accountability simply by using a third-party AI system.
+A.9 covers processes and objectives for responsible use. It also addresses whether people use an AI system within its intended purpose and in line with its documentation.
 
 ### A.10, Third-party and Customer Relationships
 
-The organisation must manage AI-related obligations with third parties and customers. This includes supplier due diligence, contractual requirements, and ensuring that AI systems provided to customers are fit for purpose and responsibly governed.
+A.10 covers how organisations divide responsibilities with other parties, assess supplier alignment with their approach to responsible AI and consider customer needs and expectations.
 
 ---
 

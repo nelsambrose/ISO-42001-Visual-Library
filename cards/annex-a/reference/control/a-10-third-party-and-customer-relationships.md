@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.10 requires the organisation to manage AI-related obligations with third parties and customers. This includes supplier due diligence, contractual requirements, and ensuring that AI systems provided to customers are fit for purpose and responsibly governed.
+A.10 covers how organisations divide responsibilities with other parties, assess supplier alignment with their approach to responsible AI and consider customer needs and expectations.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -18,7 +20,9 @@ A.10 is one control group. It contains three individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
+
+For example, consider how a supplier incident would affect customers and who would take action.
 
 **Third-party (supplier) relationships:**
 - Identify third parties involved in the organisation's AI activities (e.g. AI model providers, data suppliers, cloud infrastructure providers)
@@ -43,6 +47,13 @@ A.10 is one control group. It contains three individual controls:
 AI systems increasingly depend on complex supply chains: third-party models, externally sourced data, and cloud-hosted infrastructure. Without governance of these relationships, the organisation cannot fully understand or manage the risks of its own AI systems.
 
 Auditors pay close attention to A.10 because supply chain failures and inadequate customer transparency are among the most common sources of real-world AI harm.
+
+---
+
+## Examples of evidence
+
+- A responsibility matrix agreed with the supplier
+- A supplier review and a record of how customer feedback changed the service
 
 ---
 

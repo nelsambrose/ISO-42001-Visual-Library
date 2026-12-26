@@ -18,11 +18,11 @@ Governance spans Annex A controls **A.2** and **A.3**.
 
 ### A.2, Policies Related to AI
 
-The organisation must establish AI-related policies covering intended use, ethics principles, risk appetite and acceptable behaviour of AI systems. Policies must be approved by appropriate authority, communicated to relevant parties, and reviewed regularly.
+A.2 covers documenting an AI policy, aligning it with other policies and reviewing it. Clause 5.2 sets the management system requirements for the AI policy. For example, a policy can explain the organisation’s ethical principles and risk appetite.
 
 ### A.3, Internal Organisation
 
-The organisation must define roles, responsibilities and authorities for AI governance. This includes who is accountable for AI decisions, who manages AI-related risks, and how AI governance connects to existing management structures.
+A.3 covers assigning AI responsibilities and providing a way for people to report concerns. A named decision maker and a clear escalation route help staff act on those concerns.
 
 ---
 

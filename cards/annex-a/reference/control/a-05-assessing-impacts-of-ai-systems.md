@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.5 requires the organisation to assess the potential impacts of AI systems, including intended benefits and unintended harms, before deployment and throughout the system's lifecycle. Impact assessment is the mechanism by which AI risk is made visible and manageable.
+A.5 covers the impact assessment process, its documentation and effects on individuals, groups and society. Clauses 6.1.4 and 8.4 address how the organisation plans and performs these assessments.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -19,9 +21,9 @@ A.5 is one control group. It contains four individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must carry out impact assessments for AI systems that consider:
+Consider who benefits, who could be harmed and how the team would respond.
 
 **Potential benefits:**
 - The intended purpose and value delivered by the system
@@ -39,16 +41,24 @@ The organisation must carry out impact assessments for AI systems that consider:
 - The breadth of impact (how many people affected)
 - The vulnerability of affected parties
 
-Impact assessments must be:
-- Proportionate to the risk profile of the AI system
-- Documented as documented information
-- Reviewed when the system, its context, or its use changes significantly
+**Assessment records**
+
+- Record the assumptions, evidence and people consulted.
+- Explain how the findings affected the decision to proceed.
+- Repeat the assessment at planned intervals or when a significant change is proposed, as described in Clause 8.4.
 
 ---
 
 ## Why it matters
 
-Without structured impact assessment, high-risk AI systems can be deployed based on performance alone, with harmful side effects discovered only after harm has occurred. A.5 makes impact assessment a prerequisite for deployment, not an afterthought.
+An AI system can meet its performance targets while causing harm to a group of users. Assessing impacts before a deployment decision gives the team time to change the design or put safeguards in place.
+
+---
+
+## Examples of evidence
+
+- An assessment identifying affected groups and potential consequences
+- A decision record showing how the team addressed a potential harm
 
 ---
 

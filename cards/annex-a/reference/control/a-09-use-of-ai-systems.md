@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.9 requires the organisation to ensure that AI systems are used within their intended purpose and that appropriate controls are applied when doing so. Organisations that use third-party AI systems, rather than build their own, cannot transfer accountability simply by pointing to the supplier.
+A.9 covers processes and objectives for responsible use. It also addresses whether people use an AI system within its intended purpose and in line with its documentation.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -18,9 +20,9 @@ A.9 is one control group. It contains three individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-When an organisation uses AI systems (whether built internally or acquired externally), it must:
+For an internally built or purchased system, agree how people can use the tool and what to do if it fails.
 
 **Use within intended purpose:**
 - Understand the intended purpose and limitations of the AI system
@@ -45,6 +47,13 @@ When an organisation uses AI systems (whether built internally or acquired exter
 ## Why it matters
 
 Many organisations deploy AI systems without fully understanding their intended scope, limitations, or failure modes. When AI is used outside its intended purpose, or without adequate human oversight, the risk of harm increases significantly, and the organisation remains accountable.
+
+---
+
+## Examples of evidence
+
+- An intended-use statement and a record of how staff apply it
+- A review log showing when a user challenged or overrode an output
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-## Purpose
+## What this control group covers
 
-A.2 requires the organisation to establish and maintain policies that define its approach to responsible AI. Policies are the written foundation for everything else. They define what the organisation stands for, what is permitted, and what is not.
+A.2 covers documenting an AI policy, aligning it with other policies and reviewing it. Clause 5.2 sets the management system requirements for the AI policy.
+
+Under Clause 6.1.3, the organisation determines which controls it needs and explains its choices in the Statement of Applicability. The examples below illustrate possible ways to put those controls into practice and show how they work.
 
 ---
 
@@ -18,9 +20,9 @@ A.2 is one control group. It contains three individual controls:
 
 ---
 
-## What the control requires
+## Practical implementation guidance
 
-The organisation must establish AI-related policies that address:
+Annex B.2.2 discusses guiding principles and the amount of risk an organisation is willing to take. For example, an AI policy could address the following areas.
 
 - The organisation's intended approach to developing, deploying, or using AI systems
 - AI ethics principles and values the organisation commits to
@@ -28,11 +30,11 @@ The organisation must establish AI-related policies that address:
 - Acceptable and unacceptable uses of AI within the organisation
 - Responsibilities for compliance with the policy
 
-Policies must be:
-- **Approved** by appropriate authority (typically senior leadership)
-- **Communicated** to staff and relevant stakeholders
-- **Available** as documented information
-- **Reviewed** at planned intervals or when significant changes occur
+**Policy management**
+
+- Identify the approver and retain the approved version.
+- Explain the policy to relevant staff and make it available to interested parties as appropriate.
+- Record review dates, changes and decisions about exceptions.
 
 ---
 
@@ -40,7 +42,14 @@ Policies must be:
 
 Without a documented AI policy, there is no shared definition of what responsible AI means for the organisation. Individual teams and systems operate without a common standard, making consistent governance impossible.
 
-An AI policy is not a once-written document. It must evolve as the organisation's AI activities, regulatory environment, and risk landscape change.
+Review the policy when the organisation’s AI activities, obligations or risk profile change.
+
+---
+
+## Examples of evidence
+
+- An approved policy showing its owner, scope and review date
+- A review record showing how a change in AI use affected the policy
 
 ---
 
@@ -49,7 +58,7 @@ An AI policy is not a once-written document. It must evolve as the organisation'
 - Does the organisation have a documented AI policy or set of policies?
 - Who approved the policy, and when was it last reviewed?
 - How is the policy communicated to staff with AI-related roles?
-- Does the policy address ethics, risk appetite, and acceptable use?
+- How did the organisation decide which principles and risk considerations to include?
 - Is the policy available to relevant external parties where appropriate?
 
 ---

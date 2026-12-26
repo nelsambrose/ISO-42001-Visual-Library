@@ -14,7 +14,7 @@ In this library, the Operation domain covers **A.6 AI system life cycle** and **
 
 ### A.6 AI System Life Cycle
 
-The organisation must manage AI systems across their life cycle: design, development, testing, deployment, monitoring, and eventual retirement. Each stage needs appropriate controls, documentation, and oversight.
+A.6 covers development objectives and processes, system requirements, design, verification, validation, deployment, operation, monitoring, technical documentation and event logs. Retirement planning is a practical extension. A.4.6 covers the people and competences involved in decommissioning.
 
 **Individual controls in A.6:**
 - A.6.1.2 Objectives for responsible development of AI system
@@ -29,7 +29,7 @@ The organisation must manage AI systems across their life cycle: design, develop
 
 ### A.7 Data for AI Systems
 
-The organisation must manage data used in AI systems responsibly. This includes data quality, provenance, acquisition, and preparation, and ensuring that data is appropriate for its intended use. Poor data quality is one of the most common sources of harmful or biased AI outputs.
+A.7 covers the data used to develop and operate AI systems. It addresses data acquisition, selection, quality, provenance and preparation. For example, a dataset that underrepresents some users can introduce bias into decisions.
 
 **Individual controls in A.7:**
 - A.7.2 Data for development and enhancement of AI system
