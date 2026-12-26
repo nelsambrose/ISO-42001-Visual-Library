@@ -1,4 +1,4 @@
-# ISO 42001 Reference Card: Clause 6 — Planning
+# ISO 42001 Reference Card: Clause 6, Planning
 
 ---
 
@@ -17,6 +17,12 @@ The clause connects the organisation's context from Clause 4 and leadership dire
 The organisation must plan actions to address risks and opportunities relevant to the AIMS.
 
 This includes risks and opportunities arising from the organisation's context, interested party requirements, AI policy and intended outcomes of the AIMS.
+
+Clause 6.1 has four closely linked parts:
+- **6.1.1 General.** Plan actions to address risks and opportunities, and plan how to evaluate whether those actions work.
+- **6.1.2 AI risk assessment.** Define and apply an AI risk assessment process.
+- **6.1.3 AI risk treatment.** Define and apply an AI risk treatment process, including Annex A control selection and the Statement of Applicability.
+- **6.1.4 AI system impact assessment.** Define and apply a process for assessing the consequences of AI systems for individuals, groups and societies.
 
 **The organisation should plan how to:**
 - Identify AI-related risks and opportunities
@@ -48,11 +54,39 @@ Risk planning should be proportionate. A low-impact internal productivity tool d
 
 ---
 
+### 6.1.2 AI risk assessment
+
+The organisation must define and establish an AI risk assessment process.
+
+The process should set out how AI risks are identified, analysed and evaluated, and how the results are used. It should be consistent with the organisation's context, interested parties, and the intended use of in-scope AI systems. Assessment criteria and the method for deciding which risks need treatment should be documented. Results should be retained as documented information and repeated at planned intervals or when significant change occurs.
+
+AI risk assessment looks at risks related to the organisation's AI activities. It is related to, but not the same as, the AI system impact assessment in 6.1.4.
+
+---
+
+### 6.1.3 AI risk treatment
+
+The organisation must define and apply an AI risk treatment process.
+
+This includes selecting treatment options, determining the controls needed, comparing those controls with Annex A so that no necessary control is overlooked, considering Annex A controls that are relevant to the chosen treatment, and considering the implementation guidance in Annex B.
+
+The organisation must produce a **Statement of Applicability**. This is a required output of AI risk treatment, not an optional extra. The Statement of Applicability records the necessary controls, the justification for including them, and the justification for excluding any Annex A controls.
+
+---
+
+### 6.1.4 AI system impact assessment
+
+The organisation must define a process for assessing the potential consequences for individuals, groups of individuals and societies that can result from the development, provision or use of AI systems.
+
+The results of AI system impact assessments should be documented and used to inform the AI risk assessment. Impact assessment looks outward at consequences for people and society. Risk assessment looks at risks to the organisation's ability to achieve intended outcomes and to manage AI responsibly. Treating them as the same exercise is a common source of audit findings.
+
+---
+
 ### 6.1 and Annex A control selection
 
 Planning must include determining which controls are needed to treat risks and meet requirements.
 
-Annex A provides normative controls. The organisation must consider these controls and document whether each control is applicable or not, usually through a Statement of Applicability.
+Annex A provides normative controls. The organisation must consider these controls and document whether each control is applicable or not in the Statement of Applicability.
 
 **Good control selection explains:**
 - Which Annex A controls are applicable
@@ -61,7 +95,7 @@ Annex A provides normative controls. The organisation must consider these contro
 - How selected controls are implemented
 - How implementation effectiveness is checked
 
-The Statement of Applicability should be traceable to the risk assessment, interested party requirements, legal obligations and operational AI use cases.
+The Statement of Applicability must be traceable to the risk assessment, interested party requirements, legal obligations and operational AI use cases.
 
 ---
 
@@ -122,6 +156,9 @@ AI governance changes can introduce new risks if they are rushed, unclear or poo
 ## Common audit questions
 
 - How does the organisation identify and assess AI-related risks and opportunities?
+- Where is the AI risk assessment process for 6.1.2, and when was it last applied?
+- How does AI risk treatment in 6.1.3 select and justify controls?
+- Where is the AI system impact assessment process for 6.1.4, and how do its results feed risk assessment?
 - How are Annex A controls selected, justified and documented?
 - Where is the Statement of Applicability, and how is it kept current?
 - What AI objectives have been set, and how are they measured?
@@ -135,8 +172,10 @@ AI governance changes can introduce new risks if they are rushed, unclear or poo
 | Clause 6 output | Used by |
 |---|---|
 | Risks and opportunities | Clause 8 (operation), Annex A control selection |
+| AI risk assessment results | Clause 6.1.3 (risk treatment), Clause 8 (operation) |
+| AI system impact assessment results | Clause 6.1.2 (risk assessment), Annex A.5 |
 | Risk treatment actions | Clause 8 (operational control), Clause 9 (monitoring and audit) |
-| Statement of Applicability | Certification audit evidence |
+| Statement of Applicability | Required certification audit evidence |
 | AI objectives | Clause 9 (performance evaluation), Clause 10 (improvement) |
 | Change plans | Clause 7 (support), Clause 8 (operation), Clause 10 (improvement) |
 
@@ -148,4 +187,4 @@ Clause 6 is the AIMS planning engine. It turns context, leadership direction and
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

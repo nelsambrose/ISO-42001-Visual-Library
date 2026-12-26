@@ -12,6 +12,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com).
 Cards in development:
 - Additional reference topics: certification, people impact, ISO 42001 vs ISO 27001, EU AI Act alignment, common failure modes, and AI policy templates
 
+### Changed
+
+- Rebuilt the GitHub Pages gallery in `index.html` with clickable cards, an accessible lightbox, search and filters, a mobile layout, WebP previews, sticky-nav offsets, and links to the written reference notes.
+- Corrected Annex A, Annex B, Annex C, Annex D, Clause 6, and Statement of Applicability wording in the README, gallery, and reference notes.
+- Reconciled card counts: 80 current cards, 16 archive variants, 7 expanded humorous clause cards, 1 author overview, and 32 written reference notes.
+- Clarified MIT Licence wording and noted that ISO/IEC 42001 text remains ISO copyright.
+
+### Added
+
+- WebP preview thumbnails for humorous, archive, expanded, and author cards in `cards/thumbnails/`.
+- The 38 individual Annex A control numbers and titles in the Annex A reference notes.
+
 ### Removed
 
 - `CLAUDE.md` (internal AI-assistant workflow instructions, not intended as public project documentation). Project context for contributors and assistants remains in `CONTEXT.md`.
@@ -23,12 +35,12 @@ Cards in development:
 ### Changed
 
 - **Licence changed from CC BY 4.0 to MIT.** All cards are now free to use for any purpose, personal or commercial, with attribution appreciated but no longer required. `LICENSE.md` replaced with the standard MIT text; licence references updated across `README.md`, `index.html` (badge, footer, FAQ answer, and `ImageGallery` JSON-LD), all 80 `sitemap.xml` image entries, `llms.txt`, and `CONTEXT.md`. This resolves a contradiction where the README claimed MIT while the badge, licence section, and `LICENSE.md` all stated CC BY 4.0.
-- `README.md` per-card descriptions added to all 31 card topics — Clauses 4–10, the four Annex A domains, controls A.2–A.10, the five audit readiness cards, and the six AI principles — adding roughly 1,065 words of descriptive text to what were previously bare image tables.
+- `README.md` per-card descriptions added to all 31 card topics, Clauses 4–10, the four Annex A domains, controls A.2–A.10, the five audit readiness cards, and the six AI principles, adding roughly 1,065 words of descriptive text to what were previously bare image tables.
 
 ### Added
 
-- `README.md` "Recommended learning path" — a 19-step ordered route through the library, grouped from foundations through the mandatory clauses, Annex A, audit readiness, and the underlying AI principles.
-- `README.md` "Browse by category" — a table of all eight card groups with verified card counts.
+- `README.md` "Recommended learning path", a 19-step ordered route through the library, grouped from foundations through the mandatory clauses, Annex A, audit readiness, and the underlying AI principles.
+- `README.md` "Browse by category", a table of all eight card groups with verified card counts.
 
 ### Fixed
 
@@ -40,7 +52,7 @@ Cards in development:
 
 ### Added
 
-- `404.html` — custom GitHub Pages error page matching site colour scheme, with a CTA back to the gallery and `noindex` tag to keep it out of search results.
+- `404.html`, custom GitHub Pages error page matching site colour scheme, with a CTA back to the gallery and `noindex` tag to keep it out of search results.
 - `og:locale` meta tag (`en_GB`) added to `index.html` for explicit language/region signalling to social media scrapers.
 - `BreadcrumbList` Schema.org JSON-LD block added to `index.html` alongside the existing `ImageGallery` block, enabling breadcrumb display in Google search results.
 
@@ -50,17 +62,17 @@ Cards in development:
 
 ### Added
 
-- GitHub Pages site (`index.html` at repo root) — full card gallery with semantic `<figure>`/`<figcaption>` markup, sticky navigation, responsive layout, Open Graph tags, Twitter Card tags, and Schema.org `ImageGallery` structured data.
+- GitHub Pages site (`index.html` at repo root), full card gallery with semantic `<figure>`/`<figcaption>` markup, sticky navigation, responsive layout, Open Graph tags, Twitter Card tags, and Schema.org `ImageGallery` structured data.
 - Image sitemap (`sitemap.xml`) listing all 80 current cards with titles, captions, and CC BY 4.0 licence URLs (since updated to MIT in 0.3.0; the library is now MIT-licensed), served from the GitHub Pages domain for proper search engine attribution.
-- `robots.txt` — allows all crawlers and explicitly declares the sitemap URL.
-- SVG favicon (`favicon.svg`) — dark navy rounded square with white "ISO" text, consistent with the site colour scheme.
-- `.nojekyll` — disables Jekyll processing so the static HTML is served as-is.
+- `robots.txt`, allows all crawlers and explicitly declares the sitemap URL.
+- SVG favicon (`favicon.svg`), dark navy rounded square with white "ISO" text, consistent with the site colour scheme.
+- `.nojekyll`, disables Jekyll processing so the static HTML is served as-is.
 - AI Principles cards (professional and humorous) for Principle-01 through Principle-06: Fairness, Transparency, Accountability, Human Oversight, Privacy, and Safety and Reliability.
 - Reference entries for all six AI Principles cards.
 
 ### Changed
 
-- All 80+ image filenames renamed following SEO best practices — keyword-rich, hyphenated, prefixed with `iso-42001-`, and suffixed with content type (e.g. `-professional-infographic.png`, `-humorous-simple-memory-card.png`, `-archive-variant.png`). Renamed across 21 batches covering professional, funny, simple, Annex A, audit, AI principles, and archive cards.
+- All 80+ image filenames renamed following SEO best practices, keyword-rich, hyphenated, prefixed with `iso-42001-`, and suffixed with content type (e.g. `-professional-infographic.png`, `-humorous-simple-memory-card.png`, `-archive-variant.png`). Renamed across 21 batches covering professional, funny, simple, Annex A, audit, AI principles, and archive cards.
 - `README.md` alt tags standardised across all sections to descriptive `ISO 42001 [Topic] - [Style] [Type]` format.
 - `README.md` section headings prefixed with "ISO 42001" throughout.
 - `README.md` captions added below each image group for context and SEO signal.

@@ -1,6 +1,6 @@
 # ISO 42001 Reference Card: Overview
 
-**ISO/IEC 42001:2023 — AI Management Systems**
+**ISO/IEC 42001:2023, AI Management Systems**
 
 ---
 
@@ -29,7 +29,7 @@ The standard follows the **ISO High Level Structure (HLS)**, also used by ISO 27
 
 | Section | Content |
 |---|---|
-| Clauses 1–3 | Scope, normative references, terms and definitions |
+| Clauses 1 to 3 | Scope, normative references, terms and definitions |
 | Clause 4 | Context of the Organisation |
 | Clause 5 | Leadership |
 | Clause 6 | Planning |
@@ -37,22 +37,22 @@ The standard follows the **ISO High Level Structure (HLS)**, also used by ISO 27
 | Clause 8 | Operation |
 | Clause 9 | Performance Evaluation |
 | Clause 10 | Improvement |
-| Annex A | Normative controls (38 controls across 9 categories) |
-| Annex B | AI objectives and guidance |
-| Annex C | Guidance on AI risk assessment |
-| Annex D | Use of ISO 42001 for AI system providers and customers |
+| Annex A | Normative reference control objectives and controls (38 controls in 9 groups) |
+| Annex B | Normative implementation guidance for AI controls |
+| Annex C | Informative: potential AI-related organisational objectives and risk sources |
+| Annex D | Informative: use of the AI management system across domains or sectors |
 
 ---
 
 ## The PDCA cycle
 
-ISO 42001 is structured around the **Plan–Do–Check–Act** cycle:
+ISO 42001 is structured around the **Plan-Do-Check-Act** cycle:
 
 ```
-PLAN  →  Understand context, set objectives, assess risks
-  DO  →  Implement controls, operate the AIMS
-CHECK →  Monitor, measure, audit, review
-  ACT →  Improve, correct nonconformities
+PLAN  ->  Understand context, set objectives, assess risks
+  DO  ->  Implement controls, operate the AIMS
+CHECK ->  Monitor, measure, audit, review
+  ACT ->  Improve, correct nonconformities
 ```
 
 This is not a linear process. It is a continual loop that drives ongoing improvement.
@@ -75,21 +75,25 @@ Anyone who can affect or be affected by the organisation's AI activities: employ
 
 ---
 
-## The 38 Annex A controls
+## Annex A: nine control groups and 38 individual controls
 
-Annex A is normative, meaning selected controls become mandatory as part of the Statement of Applicability. Controls are grouped into 9 categories:
+Annex A is normative. That does not make every Annex A control automatically mandatory. Under Clause 6.1.3, the organisation must consider Annex A, determine the controls needed to treat its AI risks, and produce a Statement of Applicability that justifies inclusions and exclusions. A selected control then becomes mandatory for that organisation.
 
-| # | Category |
+A.2 to A.10 are nine control groups. Together they contain 38 individual controls:
+
+| Group | Individual controls |
 |---|---|
-| A.2 | Policies related to AI |
-| A.3 | Internal organisation |
-| A.4 | Resources for AI systems |
-| A.5 | Assessing AI system impacts |
-| A.6 | AI system life cycle |
-| A.7 | Data for AI systems |
-| A.8 | Information for interested parties of AI systems |
-| A.9 | Use of AI systems |
-| A.10 | Third-party and customer relationships |
+| A.2 Policies related to AI | A.2.2 AI policy; A.2.3 Alignment with other organisational policies; A.2.4 Review of the AI policy |
+| A.3 Internal organisation | A.3.2 AI roles and responsibilities; A.3.3 Reporting of concerns |
+| A.4 Resources for AI systems | A.4.2 Resource documentation; A.4.3 Data resources; A.4.4 Tooling resources; A.4.5 System and computing resources; A.4.6 Human resources |
+| A.5 Assessing impacts of AI systems | A.5.2 AI system impact assessment process; A.5.3 Documentation of AI system impact assessments; A.5.4 Assessing AI system impact on individuals or groups of individuals; A.5.5 Assessing societal impacts of AI systems |
+| A.6 AI system life cycle | A.6.1.2 Objectives for responsible development of AI system; A.6.1.3 Processes for responsible AI system design and development; A.6.2.2 AI system requirements and specification; A.6.2.3 Documentation of AI system design and development; A.6.2.4 AI system verification and validation; A.6.2.5 AI system deployment; A.6.2.6 AI system operation and monitoring; A.6.2.7 AI system technical documentation; A.6.2.8 AI system recording of event logs |
+| A.7 Data for AI systems | A.7.2 Data for development and enhancement of AI system; A.7.3 Acquisition of data; A.7.4 Quality of data for AI systems; A.7.5 Data provenance; A.7.6 Data preparation |
+| A.8 Information for interested parties of AI systems | A.8.2 System documentation and information for users; A.8.3 External reporting; A.8.4 Communication of incidents; A.8.5 Information for interested parties |
+| A.9 Use of AI systems | A.9.2 Processes for responsible use of AI systems; A.9.3 Objectives for responsible use of AI system; A.9.4 Intended use of the AI system |
+| A.10 Third-party and customer relationships | A.10.2 Allocating responsibilities; A.10.3 Suppliers; A.10.4 Customers |
+
+This library also groups those controls into four teaching domains: Governance (A.2 and A.3), Organisation (A.4 and A.5), Operation (A.6 and A.7), and Relationships (A.8, A.9 and A.10). Those four domains are the author's own teaching groupings, not official ISO groupings.
 
 ---
 
@@ -121,9 +125,9 @@ Annex A is normative, meaning selected controls become mandatory as part of the 
 
 - How to build or train AI models (that is for technical standards)
 - Product safety certification for AI systems
-- Specific sectoral requirements (healthcare, finance, etc.)
+- Specific sectoral requirements (healthcare, finance, and so on), though Annex D explains how an AIMS can be used across domains or sectors
 - Compliance with specific laws (though it supports regulatory alignment)
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*
