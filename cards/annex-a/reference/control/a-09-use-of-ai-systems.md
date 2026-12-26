@@ -1,10 +1,20 @@
-# ISO 42001 Reference Card: Annex A Control A.9 — Use of AI Systems
+# ISO 42001 Reference Card: Annex A Control A.9, Use of AI Systems
 
 ---
 
 ## Purpose
 
-A.9 requires the organisation to ensure that AI systems are used within their intended purpose and that appropriate controls are applied when doing so. Organisations that use third-party AI systems — rather than build their own — cannot transfer accountability simply by pointing to the supplier.
+A.9 requires the organisation to ensure that AI systems are used within their intended purpose and that appropriate controls are applied when doing so. Organisations that use third-party AI systems, rather than build their own, cannot transfer accountability simply by pointing to the supplier.
+
+---
+
+## Individual controls in this group
+
+A.9 is one control group. It contains three individual controls:
+
+- A.9.2 Processes for responsible use of AI systems
+- A.9.3 Objectives for responsible use of AI system
+- A.9.4 Intended use of the AI system
 
 ---
 
@@ -20,7 +30,7 @@ When an organisation uses AI systems (whether built internally or acquired exter
 **Human oversight:**
 - Determine where human review of AI outputs is required
 - Implement mechanisms for humans to review, question, or override AI decisions
-- Ensure that automation bias — over-reliance on AI outputs — is actively managed
+- Ensure that automation bias, over-reliance on AI outputs, is actively managed
 
 **Controls for use:**
 - Define acceptable use conditions for the AI system
@@ -34,7 +44,7 @@ When an organisation uses AI systems (whether built internally or acquired exter
 
 ## Why it matters
 
-Many organisations deploy AI systems without fully understanding their intended scope, limitations, or failure modes. When AI is used outside its intended purpose, or without adequate human oversight, the risk of harm increases significantly — and the organisation remains accountable.
+Many organisations deploy AI systems without fully understanding their intended scope, limitations, or failure modes. When AI is used outside its intended purpose, or without adequate human oversight, the risk of harm increases significantly, and the organisation remains accountable.
 
 ---
 
@@ -57,4 +67,4 @@ Many organisations deploy AI systems without fully understanding their intended 
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

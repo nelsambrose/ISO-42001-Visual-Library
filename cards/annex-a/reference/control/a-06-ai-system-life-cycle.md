@@ -1,10 +1,26 @@
-# ISO 42001 Reference Card: Annex A Control A.6 — AI System Life Cycle
+# ISO 42001 Reference Card: Annex A Control A.6, AI System Life Cycle
 
 ---
 
 ## Purpose
 
-A.6 requires the organisation to manage AI systems across their full lifecycle — from initial concept and design through development, testing, deployment, operation, monitoring, and eventual decommissioning. Each stage carries distinct risks that require specific controls.
+A.6 requires the organisation to manage AI systems across their full lifecycle, from initial concept and design through development, testing, deployment, operation, monitoring, and eventual decommissioning. Each stage carries distinct risks that require specific controls.
+
+---
+
+## Individual controls in this group
+
+A.6 is one control group. It contains nine individual controls:
+
+- A.6.1.2 Objectives for responsible development of AI system
+- A.6.1.3 Processes for responsible AI system design and development
+- A.6.2.2 AI system requirements and specification
+- A.6.2.3 Documentation of AI system design and development
+- A.6.2.4 AI system verification and validation
+- A.6.2.5 AI system deployment
+- A.6.2.6 AI system operation and monitoring
+- A.6.2.7 AI system technical documentation
+- A.6.2.8 AI system recording of event logs
 
 ---
 
@@ -66,4 +82,4 @@ AI systems are not static. Their performance can change as data changes, as the 
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

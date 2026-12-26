@@ -1,32 +1,31 @@
 # Project Context
 
-This file provides context for AI assistants and contributors 
+This file provides context for AI assistants and contributors
 working with this repository.
 
 ---
 
 ## What this project is
 
-This is a visual learning library for ISO/IEC 42001:2023, 
-the international standard for AI Management Systems (AIMS). 
+This is a visual learning library for ISO/IEC 42001:2023,
+the international standard for AI Management Systems (AIMS).
 It contains reference material and infographic cards created
 to help people learn, understand and retain the standard.
 
-It is not a code project. It is an image library with 
+It is not a code project. It is an image library with
 supporting documentation.
 
 ---
 
 ## Who built it and why
 
-Built by Nelson Ambrose, Head of Software Development and 
-AI Governance Lead at Pepper Ireland. Nelson is building 
-deep expertise in AI governance frameworks as part of a 
-career trajectory toward Chief AI Officer roles.
+Built by Nelson Ambrose, who is building deep expertise in
+AI governance frameworks as part of a career trajectory
+toward Chief AI Officer roles.
 
-The library was built because high quality visual resources 
-for ISO 42001 do not exist publicly. Most available materials 
-are either too dense, too shallow, or designed for people 
+The library was built because high quality visual resources
+for ISO 42001 do not exist publicly. Most available materials
+are either too dense, too shallow, or designed for people
 who already know the standard.
 
 ---
@@ -48,14 +47,18 @@ visual versions based on the matching reference topic.
 They should be suitable for briefings, audit preparation and
 professional sharing.
 
-**Simple memory cards (Professional + Funny):** Minimal cards 
-that use one strong visual hook to help people remember the 
-clause number and core keyword. Stored in `cards/professional/simple/` 
+**Simple memory cards (Professional + Funny):** Minimal cards
+that use one strong visual hook to help people remember the
+clause number and core keyword. Stored in `cards/professional/simple/`
 and `cards/funny/simple/`.
 
 The multi-layer approach is deliberate. How you learn something,
 how you recall it quickly, and how you look it up later are
 different problems that need different solutions.
+
+The four Annex A domains used in this library (Governance,
+Organisation, Operation and Relationships) are the author's
+own teaching groupings, not official ISO groupings.
 
 ---
 
@@ -65,25 +68,31 @@ ISO-42001-Visual-Library/
 ├── README.md
 ├── CHANGELOG.md
 ├── CONTEXT.md
+├── index.html
+├── sitemap.xml
 │
 └── cards/
-├── annex-a/
-│   ├── overview/
-│   ├── domain/ (professional/ + funny/)
-│   └── control/ (professional/ + funny/)
-├── audit/ (reference/ + professional/ + funny/)
-├── ai-principles/ (reference/ + professional/ + funny/)
-├── about/
-├── reference/
-├── professional/
-│   ├── *.png (main infographic cards)
-│   └── simple/ (clause-04-....png etc.)
-├── funny/
-│   ├── *.png (main infographic cards)
-│   ├── simple/ (clause-04-....png etc.)
-│   └── expanded/
-├── archive/
-└── thumbnails/ (600px WebP previews used by README.md; generated from the PNGs)
+    ├── annex-a/
+    │   ├── overview/
+    │   ├── domain/ (professional/ + funny/)
+    │   ├── control/ (professional/ + funny/)
+    │   └── reference/
+    │       ├── domain/
+    │       └── control/
+    ├── audit/ (reference/ + professional/ + funny/)
+    ├── ai-principles/ (reference/ + professional/ + funny/)
+    ├── about/
+    ├── banner/
+    ├── reference/
+    ├── professional/
+    │   ├── *.png (main infographic cards)
+    │   └── simple/ (clause-04-....png etc.)
+    ├── funny/
+    │   ├── *.png (main infographic cards)
+    │   ├── simple/ (clause-04-....png etc.)
+    │   └── expanded/
+    ├── archive/
+    └── thumbnails/ (600px WebP previews used by README.md and the gallery; generated from the PNGs)
 
 ---
 
@@ -102,8 +111,8 @@ cards/funny/iso-42001-clause-04-context-of-the-organisation-humorous-infographic
 
 ## Image standards
 
-All images are PNG format, portrait orientation unless 
-otherwise specified. Landscape images are used only for 
+All images are PNG format, portrait orientation unless
+otherwise specified. Landscape images are used only for
 GitHub banner or header purposes.
 
 Reference catalogue entries: neutral, factual and reusable.
@@ -122,7 +131,7 @@ for sharing with colleagues, auditors and senior stakeholders.
 ## Content accuracy
 
 Published cards must be verified for accuracy against
-ISO/IEC 42001:2023. If adding new cards, accuracy 
+ISO/IEC 42001:2023. If adding new cards, accuracy
 must be verified before committing.
 
 Key accuracy principles:
@@ -130,6 +139,8 @@ Key accuracy principles:
 - Bullet point content must reflect the actual standard
 - No invented requirements or controls
 - Humorous framing is acceptable, inaccurate content is not
+- Annex A is normative. Organisations must consider it, select controls needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability
+- A.2 to A.10 are nine control groups covering 38 individual controls
 
 ---
 
@@ -149,11 +160,20 @@ and sharing online.
 
 The repo currently contains project documentation, reference catalogue
 entries, funny and professional infographic cards for the overview and
-Clauses 4 to 10, Annex A overview and domain image sets, an Audit
-Readiness mini-deck (audit-01 to audit-05, professional and funny), an
-author overview card, and archive variants for additional card versions.
+Clauses 4 to 10, Annex A overview and domain image sets, Annex A control
+cards, an Audit Readiness mini-deck (audit-01 to audit-05, professional
+and funny), AI Principles cards, expanded humorous clause cards, an
+author overview card, and archive variants.
 
-The repo is actively maintained and growing. 
+Card counts:
+- 80 current cards
+- 16 archive variants
+- 7 expanded humorous clause cards
+- 1 author overview
+- 104 PNG card images in total
+- 32 written reference notes
+
+The repo is actively maintained and growing.
 See CHANGELOG.md for current contents and planned additions.
 
 ---
@@ -162,16 +182,18 @@ See CHANGELOG.md for current contents and planned additions.
 
 If you are an AI assistant helping with this project:
 
-- Do not modify image files
+- Do not modify or regenerate the existing flat PNG card artwork or banner image unless instructed
+- Generating WebP preview thumbnails from the existing PNGs is allowed
 - Do not rename existing files without instruction
-- When adding new entries to CHANGELOG.md, follow the 
+- When adding new entries to CHANGELOG.md, follow the
   existing format exactly
 - When updating README.md card tables, keep the formatting
   consistent: show professional cards as WebP thumbnails from
   `cards/thumbnails/` linking to the full-size PNG, and link to
   humorous versions as text (the GitHub Pages gallery shows all cards)
-- Keep the documented `cards/annex-a/`, `cards/audit/`, `cards/ai-principles/`,
-  `cards/about/`, `cards/archive/`, `cards/reference/`, `cards/funny/`,
+- Keep the documented `cards/annex-a/`, `cards/annex-a/reference/`,
+  `cards/audit/`, `cards/ai-principles/`, `cards/about/`, `cards/banner/`,
+  `cards/archive/`, `cards/reference/`, `cards/funny/`,
   `cards/professional/`, and `cards/thumbnails/` structure unless instructed otherwise
-- The content is ISO 42001 specific: do not introduce 
+- The content is ISO 42001 specific: do not introduce
   content from other frameworks without instruction

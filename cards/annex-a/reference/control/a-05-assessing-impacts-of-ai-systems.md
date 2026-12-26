@@ -1,10 +1,21 @@
-# ISO 42001 Reference Card: Annex A Control A.5 — Assessing Impacts of AI Systems
+# ISO 42001 Reference Card: Annex A Control A.5, Assessing Impacts of AI Systems
 
 ---
 
 ## Purpose
 
-A.5 requires the organisation to assess the potential impacts of AI systems — including intended benefits and unintended harms — before deployment and throughout the system's lifecycle. Impact assessment is the mechanism by which AI risk is made visible and manageable.
+A.5 requires the organisation to assess the potential impacts of AI systems, including intended benefits and unintended harms, before deployment and throughout the system's lifecycle. Impact assessment is the mechanism by which AI risk is made visible and manageable.
+
+---
+
+## Individual controls in this group
+
+A.5 is one control group. It contains four individual controls:
+
+- A.5.2 AI system impact assessment process
+- A.5.3 Documentation of AI system impact assessments
+- A.5.4 Assessing AI system impact on individuals or groups of individuals
+- A.5.5 Assessing societal impacts of AI systems
 
 ---
 
@@ -61,4 +72,4 @@ Without structured impact assessment, high-risk AI systems can be deployed based
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

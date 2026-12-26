@@ -1,10 +1,22 @@
-# ISO 42001 Reference Card: Annex A Control A.4 — Resources for AI Systems
+# ISO 42001 Reference Card: Annex A Control A.4, Resources for AI Systems
 
 ---
 
 ## Purpose
 
 A.4 requires the organisation to ensure that sufficient and appropriate resources are provided to support the development, deployment, operation, and governance of AI systems. Responsible AI management cannot happen without the people, tools, and investment to make it real.
+
+---
+
+## Individual controls in this group
+
+A.4 is one control group. It contains five individual controls:
+
+- A.4.2 Resource documentation
+- A.4.3 Data resources
+- A.4.4 Tooling resources
+- A.4.5 System and computing resources
+- A.4.6 Human resources
 
 ---
 
@@ -15,7 +27,7 @@ The organisation must identify and provide resources appropriate to its AI activ
 **Human resources:**
 - Staff with the skills and competence to govern, develop, deploy, and monitor AI systems
 - Access to expertise in AI ethics, data management, cybersecurity, and legal compliance
-- Sufficient capacity — people cannot manage AI risk effectively if it is treated as a side task
+- Sufficient capacity, people cannot manage AI risk effectively if it is treated as a side task
 
 **Technical resources:**
 - Infrastructure to develop and test AI systems safely
@@ -51,8 +63,8 @@ Under-resourcing AI governance is one of the most common reasons AIMS controls f
 |---|---|
 | Competent staff | All operational controls in Annex A |
 | Technical tooling | A.6 (lifecycle), A.7 (data), Clause 9 (monitoring) |
-| Governance budget | Clause 7 (Support — resource provision) |
+| Governance budget | Clause 7 (Support: resource provision) |
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

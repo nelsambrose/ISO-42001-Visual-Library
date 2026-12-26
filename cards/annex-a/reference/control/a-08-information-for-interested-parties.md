@@ -1,10 +1,21 @@
-# ISO 42001 Reference Card: Annex A Control A.8 — Information for Interested Parties
+# ISO 42001 Reference Card: Annex A Control A.8, Information for Interested Parties
 
 ---
 
 ## Purpose
 
 A.8 requires the organisation to provide appropriate information about AI systems to relevant stakeholders. Transparency about how AI works, what decisions it influences, and what recourse exists is a key component of responsible AI governance.
+
+---
+
+## Individual controls in this group
+
+A.8 is one control group. It contains four individual controls:
+
+- A.8.2 System documentation and information for users
+- A.8.3 External reporting
+- A.8.4 Communication of incidents
+- A.8.5 Information for interested parties
 
 ---
 
@@ -32,7 +43,7 @@ The level of disclosure should be proportionate to the impact of the AI system. 
 
 ## Why it matters
 
-Trust in AI depends on transparency. Stakeholders who are affected by AI decisions — but have no visibility into how those decisions are made — cannot exercise meaningful oversight or seek appropriate redress. A.8 makes transparency an organisational obligation, not a communications choice.
+Trust in AI depends on transparency. Stakeholders who are affected by AI decisions, but have no visibility into how those decisions are made, cannot exercise meaningful oversight or seek appropriate redress. A.8 makes transparency an organisational obligation, not a communications choice.
 
 ---
 
@@ -55,4 +66,4 @@ Trust in AI depends on transparency. Stakeholders who are affected by AI decisio
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

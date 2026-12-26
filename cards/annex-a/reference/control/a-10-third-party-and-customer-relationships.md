@@ -1,10 +1,20 @@
-# ISO 42001 Reference Card: Annex A Control A.10 — Third-party and Customer Relationships
+# ISO 42001 Reference Card: Annex A Control A.10, Third-party and Customer Relationships
 
 ---
 
 ## Purpose
 
 A.10 requires the organisation to manage AI-related obligations with third parties and customers. This includes supplier due diligence, contractual requirements, and ensuring that AI systems provided to customers are fit for purpose and responsibly governed.
+
+---
+
+## Individual controls in this group
+
+A.10 is one control group. It contains three individual controls:
+
+- A.10.2 Allocating responsibilities
+- A.10.3 Suppliers
+- A.10.4 Customers
 
 ---
 
@@ -30,7 +40,7 @@ A.10 requires the organisation to manage AI-related obligations with third parti
 
 ## Why it matters
 
-AI systems increasingly depend on complex supply chains — third-party models, externally sourced data, and cloud-hosted infrastructure. Without governance of these relationships, the organisation cannot fully understand or manage the risks of its own AI systems.
+AI systems increasingly depend on complex supply chains: third-party models, externally sourced data, and cloud-hosted infrastructure. Without governance of these relationships, the organisation cannot fully understand or manage the risks of its own AI systems.
 
 Auditors pay close attention to A.10 because supply chain failures and inadequate customer transparency are among the most common sources of real-world AI harm.
 
@@ -56,4 +66,4 @@ Auditors pay close attention to A.10 because supply chain failures and inadequat
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

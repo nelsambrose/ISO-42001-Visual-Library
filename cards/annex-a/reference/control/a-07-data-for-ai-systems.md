@@ -1,10 +1,22 @@
-# ISO 42001 Reference Card: Annex A Control A.7 — Data for AI Systems
+# ISO 42001 Reference Card: Annex A Control A.7, Data for AI Systems
 
 ---
 
 ## Purpose
 
-A.7 requires the organisation to manage data used in AI systems responsibly. Data is the foundation of AI performance — poor quality, biased, or inappropriately sourced data leads directly to unreliable or harmful AI outputs.
+A.7 requires the organisation to manage data used in AI systems responsibly. Data is the foundation of AI performance, poor quality, biased, or inappropriately sourced data leads directly to unreliable or harmful AI outputs.
+
+---
+
+## Individual controls in this group
+
+A.7 is one control group. It contains five individual controls:
+
+- A.7.2 Data for development and enhancement of AI system
+- A.7.3 Acquisition of data
+- A.7.4 Quality of data for AI systems
+- A.7.5 Data provenance
+- A.7.6 Data preparation
 
 ---
 
@@ -36,7 +48,7 @@ The organisation must apply governance to data used for training, testing, and o
 
 ## Why it matters
 
-An AI system is only as trustworthy as the data it was built on. Poor data governance is one of the leading causes of biased, inaccurate, or harmful AI outputs — and one of the hardest problems to fix after deployment.
+An AI system is only as trustworthy as the data it was built on. Poor data governance is one of the leading causes of biased, inaccurate, or harmful AI outputs, and one of the hardest problems to fix after deployment.
 
 ---
 
@@ -56,8 +68,8 @@ An AI system is only as trustworthy as the data it was built on. Poor data gover
 |---|---|
 | Data quality assessments | A.5 (impact assessment), A.6 (lifecycle testing) |
 | Provenance records | Clause 9 (monitoring and evaluation) |
-| Data governance | Clause 4 (context — regulatory obligations) |
+| Data governance | Clause 4 (context: regulatory obligations) |
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

@@ -1,10 +1,20 @@
-# ISO 42001 Reference Card: Annex A Control A.2 — Policies Related to AI
+# ISO 42001 Reference Card: Annex A Control A.2, Policies Related to AI
 
 ---
 
 ## Purpose
 
-A.2 requires the organisation to establish and maintain policies that define its approach to responsible AI. Policies are the written foundation for everything else — they define what the organisation stands for, what is permitted, and what is not.
+A.2 requires the organisation to establish and maintain policies that define its approach to responsible AI. Policies are the written foundation for everything else. They define what the organisation stands for, what is permitted, and what is not.
+
+---
+
+## Individual controls in this group
+
+A.2 is one control group. It contains three individual controls:
+
+- A.2.2 AI policy
+- A.2.3 Alignment with other organisational policies
+- A.2.4 Review of the AI policy
 
 ---
 
@@ -54,4 +64,4 @@ An AI policy is not a once-written document. It must evolve as the organisation'
 
 ---
 
-*Reference catalogue entry — use this as source material for matching funny and professional infographic cards.*
+*Reference catalogue entry. Use this as source material for matching funny and professional infographic cards.*

@@ -1,13 +1,13 @@
 # ISO 42001 Visual Library
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
-![Cards](https://img.shields.io/badge/cards-87-1565c0)
+![Cards](https://img.shields.io/badge/cards-80%20current-1565c0)
 ![Status](https://img.shields.io/badge/status-actively%20maintained-brightgreen)
 ![Last commit](https://img.shields.io/github/last-commit/nelsambrose/ISO-42001-Visual-Library)
 
 ![ISO 42001 Visual Library Banner](cards/banner/iso-42001-visual-library-banner.jpg)
 
-**Understand ISO/IEC 42001 in visual cards — free, MIT-licensed, ready for slides and training.**
+**Understand ISO/IEC 42001 in visual cards: free, MIT-licensed, ready for slides and training.**
 
 <table>
   <tr>
@@ -27,16 +27,16 @@ A collection of professional and humorous infographic cards to help you understa
 
 > [!TIP]
 > ### View the full gallery
-> **[nelsambrose.github.io/ISO-42001-Visual-Library](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** — browse all cards in a clean, searchable page optimised for sharing.
+> **[nelsambrose.github.io/ISO-42001-Visual-Library](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** lets you browse all cards in a clean, searchable page optimised for sharing.
 
 > [!NOTE]
 > #### 🔓 Project Access
 > <b>Free to use, share, or remix these cards in presentations, training, or anything else you wish to use them for.</b>
-> All cards in this repository were created by me and are released under the [MIT Licence](LICENSE.md) — free for any purpose, personal or commercial. Attribution is always appreciated but not required.
+> All cards in this repository were created by me and are released under the [MIT Licence](LICENSE.md), free for any purpose, personal or commercial. The MIT Licence asks you to keep the copyright notice and licence text with copies. A public credit is appreciated, but it is not required beyond that condition. ISO/IEC 42001 text remains copyright of ISO.
 >
-> If you find them useful, consider leaving a ⭐ — it helps others find the library too.
+> If you find them useful, consider leaving a ⭐. It helps others find the library too.
 >
-> **87 cards and 32 written reference notes**, covering Clauses 4–10 in full, all four Annex A domains, controls A.2 to A.10, the Audit Readiness mini-deck, and the six AI Principles. Actively maintained and still growing — see [planned additions](#planned-additions).
+> **80 current cards and 32 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, and the six AI Principles. The repository also holds 16 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 104 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
 <br>
 
 <details>
@@ -44,17 +44,25 @@ A collection of professional and humorous infographic cards to help you understa
   <br>
 
   - [What this repository is](#what-this-repository-is)
+  - [Why this exists](#why-this-exists)
   - [How the library works](#how-the-library-works)
+  - [Current coverage](#current-coverage)
+  - [Planned additions](#planned-additions)
   - [Recommended learning path](#recommended-learning-path)
   - [Browse by category](#browse-by-category)
-  - [ISO 42001 Overview](#iso-42001-overview)
-  - [ISO 42001 Clause Memory Cards](#iso-42001-clause-memory-cards)
-  - [ISO 42001 Clause Cards](#iso-42001-clause-cards)
-  - [ISO 42001 Annex A Domain Cards](#iso-42001-annex-a-domain-cards)
-  - [ISO 42001 Annex A Control Cards](#iso-42001-annex-a-control-cards)
-  - [ISO 42001 Audit Readiness Cards](#iso-42001-audit-readiness-cards)
-  - [ISO 42001 AI Principles Cards](#iso-42001-ai-principles-cards)
+  - [Card gallery](#card-gallery)
+    - [ISO 42001 Overview](#iso-42001-overview)
+    - [ISO 42001 Clause Memory Cards](#iso-42001-clause-memory-cards)
+    - [ISO 42001 Clause Cards](#iso-42001-clause-cards)
+    - [ISO 42001 Annex A Domain Cards](#iso-42001-annex-a-domain-cards)
+    - [ISO 42001 Annex A Control Cards](#iso-42001-annex-a-control-cards)
+    - [ISO 42001 Audit Readiness Cards](#iso-42001-audit-readiness-cards)
+    - [ISO 42001 AI Principles Cards](#iso-42001-ai-principles-cards)
+    - [ISO 42001 Additional Variants](#iso-42001-additional-variants)
+  - [Community Recognition](#community-recognition)
   - [Licence](#licence)
+  - [Disclaimer](#disclaimer)
+  - [About the Author](#about-the-author)
 </details>
 
 ## What this repository is
@@ -92,44 +100,44 @@ For Audit Readiness reference material, see the [Audit Readiness reference index
 
 ## Recommended learning path
 
-New to ISO 42001? Work through the library in this order — each step assumes the one before it.
+New to ISO 42001? Work through the library in this order. Each step assumes the one before it.
 
 <details>
 <summary>Click to expand</summary>
 
 ### 🧭 Start here
 
-1. **[ISO 42001 Overview](#iso-42001-overview)** — the whole standard on one card: the Plan–Do–Check–Act structure, the clause map, and where Annex A fits.
-2. **[Clause memory cards](#iso-42001-clause-memory-cards)** — lock in the clause numbers and their keywords before going deeper. Five minutes here saves a lot of confusion later.
+1. **[ISO 42001 Overview](#iso-42001-overview)**: the whole standard on one card: the Plan–Do–Check–Act structure, the clause map, and where Annex A fits.
+2. **[Clause memory cards](#iso-42001-clause-memory-cards)**: lock in the clause numbers and their keywords before going deeper. Five minutes here saves a lot of confusion later.
 
 ### 📋 The mandatory clauses (4–10)
 
-3. [Clause 4 — Context of the Organisation](cards/reference/clause-04-context-of-the-organisation.md) — who is affected by your AI, what pressures shape it, and where the AIMS boundary sits.
-4. [Clause 5 — Leadership](cards/reference/clause-05-leadership.md) — the AI policy, assigned accountability, and top management commitment.
-5. [Clause 6 — Planning](cards/reference/clause-06-planning.md) — AI risk assessment, AI system impact assessment, and measurable objectives.
-6. [Clause 7 — Support](cards/reference/clause-07-support.md) — competence, awareness, communication, and documented information.
-7. [Clause 8 — Operation](cards/reference/clause-08-operation.md) — running the processes and retaining the evidence that they ran.
-8. [Clause 9 — Performance Evaluation](cards/reference/clause-09-performance-evaluation.md) — monitoring, internal audit, and management review.
-9. [Clause 10 — Improvement](cards/reference/clause-10-improvement.md) — nonconformities, corrective action, and continual improvement.
+3. [Clause 4: Context of the Organisation](cards/reference/clause-04-context-of-the-organisation.md): who is affected by your AI, what pressures shape it, and where the AIMS boundary sits.
+4. [Clause 5: Leadership](cards/reference/clause-05-leadership.md): the AI policy, assigned accountability, and top management commitment.
+5. [Clause 6: Planning](cards/reference/clause-06-planning.md): AI risk assessment, AI system impact assessment, and measurable objectives.
+6. [Clause 7: Support](cards/reference/clause-07-support.md): competence, awareness, communication, and documented information.
+7. [Clause 8: Operation](cards/reference/clause-08-operation.md): running the processes and retaining the evidence that they ran.
+8. [Clause 9: Performance Evaluation](cards/reference/clause-09-performance-evaluation.md): monitoring, internal audit, and management review.
+9. [Clause 10: Improvement](cards/reference/clause-10-improvement.md): nonconformities, corrective action, and continual improvement.
 
 ### 🗂️ Annex A controls
 
-10. [Annex A domain overview](#iso-42001-annex-a-domain-cards) — how Governance, Organisation, Operation, and Relationships divide the control set.
-11. [A.2 Policies Related to AI](cards/annex-a/reference/control/a-02-policies-related-to-ai.md) — the anchor document auditors ask for first.
-12. [A.5 Assessing Impacts of AI Systems](cards/annex-a/reference/control/a-05-assessing-impacts-of-ai-systems.md) — impact assessment, and why it is not the same as risk assessment.
-13. [A.6 AI System Life Cycle](cards/annex-a/reference/control/a-06-ai-system-life-cycle.md) — governance built into how systems are made.
-14. [A.7 Data for AI Systems](cards/annex-a/reference/control/a-07-data-for-ai-systems.md) — quality and provenance, a frequent focus of audit attention.
-15. [All nine controls, A.2 to A.10](#iso-42001-annex-a-control-cards) — the full control set with cards and reference notes.
+10. [Annex A domain overview](#iso-42001-annex-a-domain-cards): how Governance, Organisation, Operation, and Relationships divide the control set.
+11. [A.2 Policies Related to AI](cards/annex-a/reference/control/a-02-policies-related-to-ai.md): the anchor document auditors ask for first.
+12. [A.5 Assessing Impacts of AI Systems](cards/annex-a/reference/control/a-05-assessing-impacts-of-ai-systems.md): impact assessment, and why it is not the same as risk assessment.
+13. [A.6 AI System Life Cycle](cards/annex-a/reference/control/a-06-ai-system-life-cycle.md): governance built into how systems are made.
+14. [A.7 Data for AI Systems](cards/annex-a/reference/control/a-07-data-for-ai-systems.md): quality and provenance, a frequent focus of audit attention.
+15. [The nine Annex A control groups, A.2 to A.10](#iso-42001-annex-a-control-cards), covering all 38 individual controls, with cards and reference notes.
 
 ### 🎓 Getting audit-ready
 
-16. [What an auditor actually looks for](cards/audit/reference/audit-01-what-an-auditor-actually-looks-for.md) — what gets verified, and how.
-17. [Evidence vs good intentions](cards/audit/reference/audit-02-evidence-vs-good-intentions.md) — the single largest source of audit findings.
-18. [Common audit failure modes across Annex A](cards/audit/reference/audit-04-common-audit-failure-modes-across-annex-a.md) — the patterns that repeat across organisations.
+16. [What an auditor actually looks for](cards/audit/reference/audit-01-what-an-auditor-actually-looks-for.md): what gets verified, and how.
+17. [Evidence vs good intentions](cards/audit/reference/audit-02-evidence-vs-good-intentions.md): the single largest source of audit findings.
+18. [Common audit failure modes across Annex A](cards/audit/reference/audit-04-common-audit-failure-modes-across-annex-a.md): the patterns that repeat across organisations.
 
 ### 🧠 The underlying principles
 
-19. [AI principles cards](#iso-42001-ai-principles-cards) — fairness, transparency, accountability, human oversight, privacy, and safety and reliability.
+19. [AI principles cards](#iso-42001-ai-principles-cards): fairness, transparency, accountability, human oversight, privacy, and safety and reliability.
 
 </details>
 
@@ -142,12 +150,16 @@ New to ISO 42001? Work through the library in this order — each step assumes t
 |---|---:|---|
 | ISO 42001 overview | 2 | [View ↗](#iso-42001-overview) |
 | Clause memory cards (quick recall) | 14 | [View ↗](#iso-42001-clause-memory-cards) |
-| Clause cards, Clauses 4–10 | 14 | [View ↗](#iso-42001-clause-cards) |
+| Clause cards, Clauses 4 to 10 | 14 | [View ↗](#iso-42001-clause-cards) |
 | Annex A domain cards | 10 | [View ↗](#iso-42001-annex-a-domain-cards) |
-| Annex A control cards, A.2–A.10 | 18 | [View ↗](#iso-42001-annex-a-control-cards) |
+| Annex A control cards, A.2 to A.10 | 18 | [View ↗](#iso-42001-annex-a-control-cards) |
 | Audit readiness cards | 10 | [View ↗](#iso-42001-audit-readiness-cards) |
 | AI principles cards | 12 | [View ↗](#iso-42001-ai-principles-cards) |
-| Archive variants | 13 | [View ↗](#iso-42001-additional-variants) |
+| Current cards subtotal | 80 | |
+| Expanded humorous clause cards | 7 | [View ↗](#iso-42001-additional-variants) |
+| Archive variants | 16 | [View ↗](#iso-42001-additional-variants) |
+| Author overview | 1 | [View ↗](#about-the-author) |
+| All card images | 104 | |
 
 </details>
 
@@ -163,7 +175,7 @@ New to ISO 42001? Work through the library in this order — each step assumes t
   <sub><a href="cards/funny/iso-42001-ai-management-system-overview-humorous-infographic.png">Humorous version ↗</a></sub>
 </p>
 
-These overview cards show the complete ISO/IEC 42001:2023 AI Management System structure, covering mandatory clauses 4 to 10 and the optional Annex A controls.
+These overview cards show the complete ISO/IEC 42001:2023 AI Management System structure, covering mandatory clauses 4 to 10 and Annex A. Annex A is normative. Organisations must consider its controls, select those needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability.
 
 ### ISO 42001 Clause Memory Cards
 
@@ -230,17 +242,17 @@ Clauses 4–10 are the mandatory requirements of ISO 42001 - the standards that 
   </tbody>
 </table>
 
-Full infographic cards for ISO 42001 Clauses 4 to 10 — the mandatory requirements every organisation must implement to achieve ISO/IEC 42001:2023 certification.
+Full infographic cards for ISO 42001 Clauses 4 to 10, the mandatory requirements every organisation must implement to achieve ISO/IEC 42001:2023 certification.
 
-Annex A is the operational core of ISO 42001. It contains controls across nine areas (A.2–A.10) that define what responsible AI management looks like in practice.
+Annex A is the operational core of ISO 42001. A.2 to A.10 are nine control groups covering 38 individual controls that define what responsible AI management looks like in practice.
 
 ### ISO 42001 Annex A Domain Cards
 
-These controls are grouped into four non-compulsory domains, and can be selected based on the organisation's AI risks, context, and objectives:
+In this library, the Annex A controls are grouped into four teaching domains. These domains are the author's own groupings, not official ISO groupings. Organisations still select controls based on their AI risks, context, and objectives:
 
 - **Governance** - Establishing AI policies, leadership accountability, and the overall direction for responsible AI within the organisation.
-- **Organisation** - Defining internal roles and responsibilities, ensuring the right people, skills, and resources are in place to manage AI effectively.
-- **Operation** - Managing the full AI system lifecycle: from design and data management through deployment, monitoring, and decommissioning.
+- **Organisation** - Providing resources and assessing the impacts of AI systems, so the organisation has the capability and early awareness needed to manage AI responsibly.
+- **Operation** - Managing the AI system life cycle and the data used by AI systems, from design and data management through deployment, monitoring, and decommissioning.
 - **Relationships** - Governing how the organisation works with third parties, customers, and other stakeholders who develop, supply, or are affected by AI systems.
 
 <p align="center">
@@ -248,7 +260,7 @@ These controls are grouped into four non-compulsory domains, and can be selected
   <sub><a href="cards/annex-a/overview/iso-42001-annex-a-overview-humorous-infographic.png">Humorous version ↗</a></sub>
 </p>
 
-ISO 42001 Annex A groups controls across four domains: Governance, Organisation, Operation, and Relationships.
+These cards present Annex A through four teaching domains: Governance, Organisation, Operation, and Relationships. Organisation covers A.4 and A.5. Operation covers A.6 and A.7.
 
 <table>
   <thead>
@@ -263,7 +275,7 @@ ISO 42001 Annex A groups controls across four domains: Governance, Organisation,
       <td width="55%"><a href="cards/annex-a/domain/professional/iso-42001-annex-a-governance-domain-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-governance-domain-professional-infographic.webp" alt="ISO 42001 Annex A Governance - Professional Domain Infographic" width="100%"></a></td>
     </tr>
     <tr>
-      <td width="45%">Organisation<br><a href="cards/annex-a/reference/domain/organisation.md">Reference ↗</a> · <a href="cards/annex-a/domain/funny/iso-42001-annex-a-organisation-domain-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Ensures the right people, skills and resources are in place to manage AI responsibly. The Organisation domain translates Governance-level policy into operational capability: who does what, with what competence, and supported by what resources. It is the bridge between stated intent and the ability to act on it. Organisations frequently write a strong AI policy and then fall down here, leaving controls formally assigned but unresourced — a pattern that shows up quickly once an auditor asks who actually performs them.</sub></td>
+      <td width="45%">Organisation<br><a href="cards/annex-a/reference/domain/organisation.md">Reference ↗</a> · <a href="cards/annex-a/domain/funny/iso-42001-annex-a-organisation-domain-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Ensures the organisation has the resources and early impact awareness needed to manage AI responsibly. In this library, Organisation covers A.4 and A.5. It is the bridge between stated intent and the ability to act on it. Organisations frequently write a strong AI policy and then fall down here, leaving controls formally assigned but unresourced. That pattern shows up quickly once an auditor asks who actually performs them.</sub></td>
       <td width="55%"><a href="cards/annex-a/domain/professional/iso-42001-annex-a-organisation-domain-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-organisation-domain-professional-infographic.webp" alt="ISO 42001 Annex A Organisation - Professional Domain Infographic" width="100%"></a></td>
     </tr>
     <tr>
@@ -281,7 +293,7 @@ Domain-level cards for ISO 42001 Annex A, covering governance, organisation, ope
 
 ### ISO 42001 Annex A Control Cards
 
-Annex A controls are recommended governance measures that help organisations manage AI systems responsibly across the areas mentioned below.
+Annex A controls are reference measures that organisations consider when treating AI risks. Organisations must consider Annex A, select the controls needed to treat those risks, and justify inclusions and exclusions in the Statement of Applicability. Selected controls then become mandatory for that organisation.
 
 <table>
   <thead>
@@ -300,7 +312,7 @@ Annex A controls are recommended governance measures that help organisations man
       <td width="55%"><a href="cards/annex-a/control/professional/iso-42001-annex-a-03-internal-organisation-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-03-internal-organisation-professional-infographic.webp" alt="ISO 42001 Annex A.3 Internal Organisation - Professional Control Card" width="100%"></a></td>
     </tr>
     <tr>
-      <td width="45%"><strong>A.4</strong> Resources for AI Systems<br><a href="cards/annex-a/reference/control/a-04-resources-for-ai-systems.md">Reference ↗</a> · <a href="cards/annex-a/control/funny/iso-42001-annex-a-04-resources-for-ai-systems-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Requires the organisation to ensure sufficient and appropriate resources support the development, deployment, operation and governance of AI systems — data, tooling, computing resources, human resources and system components. Responsible AI management cannot happen without the people, tools and investment to make it real. Documenting these dependencies serves a second purpose too: understanding what an AI system actually relies on is the necessary basis for assessing what can go wrong with it and where.</sub></td>
+      <td width="45%"><strong>A.4</strong> Resources for AI Systems<br><a href="cards/annex-a/reference/control/a-04-resources-for-ai-systems.md">Reference ↗</a> · <a href="cards/annex-a/control/funny/iso-42001-annex-a-04-resources-for-ai-systems-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Requires the organisation to ensure sufficient and appropriate resources support the development, deployment, operation and governance of AI systems, including data, tooling, computing resources, human resources and system components. Responsible AI management cannot happen without the people, tools and investment to make it real. Documenting these dependencies serves a second purpose too: understanding what an AI system actually relies on is the necessary basis for assessing what can go wrong with it and where.</sub></td>
       <td width="55%"><a href="cards/annex-a/control/professional/iso-42001-annex-a-04-resources-for-ai-systems-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-04-resources-for-ai-systems-professional-infographic.webp" alt="ISO 42001 Annex A.4 Resources for AI Systems - Professional Control Card" width="100%"></a></td>
     </tr>
     <tr>
@@ -308,7 +320,7 @@ Annex A controls are recommended governance measures that help organisations man
       <td width="55%"><a href="cards/annex-a/control/professional/iso-42001-annex-a-05-assessing-impacts-of-ai-systems-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-05-assessing-impacts-of-ai-systems-professional-infographic.webp" alt="ISO 42001 Annex A.5 Assessing Impacts of AI Systems - Professional Control Card" width="100%"></a></td>
     </tr>
     <tr>
-      <td width="45%"><strong>A.6</strong> AI System Life Cycle<br><a href="cards/annex-a/reference/control/a-06-ai-system-life-cycle.md">Reference ↗</a> · <a href="cards/annex-a/control/funny/iso-42001-annex-a-06-ai-system-life-cycle-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Requires the organisation to manage AI systems across their full lifecycle — from initial concept and design through development, testing, deployment, operation, monitoring and eventual decommissioning. Each stage carries distinct risks needing specific controls, so governance has to be built into how systems are made rather than bolted on shortly before launch. Decommissioning is the stage most often overlooked, yet retired models and their training data frequently remain accessible long after anyone is actively maintaining them.</sub></td>
+      <td width="45%"><strong>A.6</strong> AI System Life Cycle<br><a href="cards/annex-a/reference/control/a-06-ai-system-life-cycle.md">Reference ↗</a> · <a href="cards/annex-a/control/funny/iso-42001-annex-a-06-ai-system-life-cycle-humorous-infographic.png">Humorous version ↗</a><br><br><sub>Requires the organisation to manage AI systems across their full lifecycle, from initial concept and design through development, testing, deployment, operation, monitoring and eventual decommissioning. Each stage carries distinct risks needing specific controls, so governance has to be built into how systems are made rather than bolted on shortly before launch. Decommissioning is the stage most often overlooked, yet retired models and their training data frequently remain accessible long after anyone is actively maintaining them.</sub></td>
       <td width="55%"><a href="cards/annex-a/control/professional/iso-42001-annex-a-06-ai-system-life-cycle-professional-infographic.png"><img src="cards/thumbnails/iso-42001-annex-a-06-ai-system-life-cycle-professional-infographic.webp" alt="ISO 42001 Annex A.6 AI System Life Cycle - Professional Control Card" width="100%"></a></td>
     </tr>
     <tr>
@@ -332,7 +344,7 @@ Annex A controls are recommended governance measures that help organisations man
 
 Control-level cards covering ISO 42001 Annex A controls A.2 through A.10, from AI policies and internal organisation to third-party and customer relationships.
 
-## ISO 42001 Audit Readiness Cards
+### ISO 42001 Audit Readiness Cards
 
 These five cards help you prepare for ISO 42001 audits. They cover what auditors actually look for, the difference between strong and weak evidence, common failure patterns across Annex A, and how to talk about controls confidently.
 
@@ -420,7 +432,7 @@ AI principles cards covering the core responsible AI concepts that underpin ISO/
 
 These are earlier infographic cards that have since been superseded by the current card designs, but the content remains accurate. Feel free to use any of these if you prefer the format.
 
-Browse them in [`cards/archive/`](cards/archive/) or in the [online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive). They include an all-in-one "manage AI like a boss" overview, earlier designs for Clauses 5, 7, 8, 9 and 10, and earlier versions of the Annex A Operation domain, A.5 and A.10 cards.
+The repository holds 16 archive variants in [`cards/archive/`](cards/archive/), including three earlier audit card variants that were previously unlisted. There are also 7 expanded humorous clause cards in [`cards/funny/expanded/`](cards/funny/expanded/). Browse both sets in the [online gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/#archive).
 
 ## Community Recognition
 
@@ -436,11 +448,13 @@ This repository has been included in the following curated AI governance and res
 
 This work is released under the MIT Licence. See [LICENSE.md](LICENSE.md) for the full terms.
 
-You are free to use, copy, modify, and distribute these cards for any purpose, personal or commercial. Attribution is not required, but is always appreciated:
+You are free to use, copy, modify, and distribute these cards for any purpose, personal or commercial. The MIT Licence requires that the copyright notice and permission notice stay with copies or substantial portions of the work. A public credit line is appreciated, but it is not required beyond that MIT condition:
 
 ```text
-ISO 42001 Visual Library by Nelson Ambrose — https://github.com/nelsambrose/ISO-42001-Visual-Library
+ISO 42001 Visual Library by Nelson Ambrose, https://github.com/nelsambrose/ISO-42001-Visual-Library
 ```
+
+ISO/IEC 42001 text, clause titles, and control wording remain copyright of ISO. This library is an independent learning aid and is not a substitute for the official standard.
 
 Creator: [Nelson Ambrose](https://www.linkedin.com/in/nelson-ambrose/)
 
