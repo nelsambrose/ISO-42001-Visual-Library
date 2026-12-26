@@ -2626,6 +2626,33 @@
       let zoom = 1;
       let lastFocus = null;
 
+      function lightboxFocusable() {
+        return Array.from(lightbox.querySelectorAll("a[href], button:not([disabled])")).filter((el) => {
+          return !el.hidden && el.getAttribute("aria-hidden") !== "true";
+        });
+      }
+
+      function trapLightboxFocus(event) {
+        if (event.key !== "Tab" || !lightbox.classList.contains("open")) return;
+        const focusable = lightboxFocusable();
+        if (!focusable.length) {
+          event.preventDefault();
+          return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        const active = document.activeElement;
+        if (event.shiftKey) {
+          if (active === first || !lightbox.contains(active)) {
+            event.preventDefault();
+            last.focus();
+          }
+        } else if (active === last || !lightbox.contains(active)) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+
       function visibleCards() {
         return cards.filter((card) => !card.classList.contains("hidden") && card.offsetParent !== null);
       }
@@ -2669,7 +2696,7 @@
       function openLightbox(card, updateHash) {
         const list = visibleCards();
         currentIndex = Math.max(0, list.indexOf(card));
-        lastFocus = document.activeElement;
+        lastFocus = card.querySelector(".card-open") || document.activeElement;
         lightbox.hidden = false;
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
@@ -2695,7 +2722,7 @@
         document.body.style.overflow = "";
         lightboxImage.removeAttribute("src");
         if (location.hash.startsWith("#card-")) history.replaceState(null, "", location.pathname + location.search);
-        if (lastFocus && lastFocus.focus) lastFocus.focus();
+        if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
       }
 
       function move(step) {
@@ -2718,7 +2745,12 @@
       });
       document.addEventListener("keydown", (event) => {
         if (!lightbox.classList.contains("open")) return;
-        if (event.key === "Escape") closeLightbox();
+        if (event.key === "Escape") {
+          event.preventDefault();
+          closeLightbox();
+          return;
+        }
+        trapLightboxFocus(event);
         if (event.key === "ArrowRight") move(1);
         if (event.key === "ArrowLeft") move(-1);
         if (event.key === "+" || event.key === "=") setZoom(zoom + 0.2);

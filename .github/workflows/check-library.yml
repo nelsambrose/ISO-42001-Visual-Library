@@ -1,0 +1,248 @@
+# Lightweight checks for the ISO 42001 Visual Library.
+# This workflow confirms that local links, anchors, and image paths resolve,
+# and that every gallery card PNG has a matching WebP preview.
+
+name: Check library
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check-library:
+    name: Validate links and previews
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Validate local links, anchors, and WebP previews
+        # Uses only the Python standard library, so the job stays fast.
+        run: |
+          python3 - <<'PY'
+          """Check local links, anchors, image paths, and gallery WebP previews."""
+
+          from __future__ import annotations
+
+          import html.parser
+          import re
+          import sys
+          from pathlib import Path
+          from urllib.parse import unquote, urlparse
+
+          ROOT = Path.cwd()
+          INDEX = ROOT / "index.html"
+          README = ROOT / "README.md"
+
+          MD_LINK_RE = re.compile(r"!?\[(?:[^\]]*?)\]\(([^)]+)\)")
+          MD_HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*$", re.MULTILINE)
+          HTML_ATTR_RE = re.compile(
+              r"""(?is)\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))"""
+          )
+          HTML_ID_RE = re.compile(
+              r"""(?is)\bid\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))"""
+          )
+          DATA_PNG_RE = re.compile(r"""(?is)\bdata-png\s*=\s*(?:"([^"]*)"|'([^']*)')""")
+          SKIP_SCHEMES = {"http", "https", "mailto", "tel", "data", "javascript"}
+
+
+          class HtmlCollector(html.parser.HTMLParser):
+              """Collect ids plus href and src values from HTML markup only."""
+
+              def __init__(self) -> None:
+                  super().__init__()
+                  self.ids: set[str] = set()
+                  self.targets: list[str] = []
+                  self._skip_depth = 0
+
+              def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+                  if tag in {"script", "style"}:
+                      self._skip_depth += 1
+                      return
+                  if self._skip_depth:
+                      return
+                  for name, value in attrs:
+                      if not value:
+                          continue
+                      if name == "id":
+                          self.ids.add(value)
+                      elif name in {"href", "src"}:
+                          self.targets.append(value.strip())
+
+              def handle_endtag(self, tag: str) -> None:
+                  if tag in {"script", "style"} and self._skip_depth:
+                      self._skip_depth -= 1
+
+
+          def html_unescape(value: str) -> str:
+              return (
+                  value.replace("&amp;", "&")
+                  .replace("&lt;", "<")
+                  .replace("&gt;", ">")
+                  .replace("&quot;", '"')
+                  .replace("&#39;", "'")
+              )
+
+
+          def github_heading_slug(text: str) -> str:
+              """Build a GitHub-style heading anchor from visible heading text."""
+              text = re.sub(r"<[^>]+>", "", text)
+              text = html_unescape(text).strip().lower()
+              kept = [char for char in text if char.isalnum() or char in {" ", "-", "_"}]
+              slug = re.sub(r"\s+", "-", "".join(kept).strip())
+              return re.sub(r"-{2,}", "-", slug)
+
+
+          def unique_slugs(headings: list[str]) -> set[str]:
+              seen: dict[str, int] = {}
+              slugs: set[str] = set()
+              for heading in headings:
+                  base = github_heading_slug(heading)
+                  if not base:
+                      continue
+                  count = seen.get(base, 0)
+                  slug = base if count == 0 else f"{base}-{count}"
+                  seen[base] = count + 1
+                  slugs.add(slug)
+              return slugs
+
+
+          def parse_html(path: Path) -> HtmlCollector:
+              parser = HtmlCollector()
+              parser.feed(path.read_text(encoding="utf-8"))
+              return parser
+
+
+          def collect_markdown_anchors(path: Path) -> set[str]:
+              text = path.read_text(encoding="utf-8")
+              headings = [match.group(2) for match in MD_HEADING_RE.finditer(text)]
+              ids = {
+                  html_unescape(value)
+                  for groups in HTML_ID_RE.findall(text)
+                  for value in groups
+                  if value
+              }
+              return unique_slugs(headings) | ids
+
+
+          def extract_markdown_targets(path: Path) -> list[str]:
+              text = path.read_text(encoding="utf-8")
+              targets: list[str] = []
+              for match in MD_LINK_RE.finditer(text):
+                  raw = match.group(1).strip()
+                  if raw.startswith("<") and raw.endswith(">"):
+                      raw = raw[1:-1]
+                  # Drop an optional Markdown title after the URL.
+                  if " " in raw and not raw.startswith("#"):
+                      raw = raw.split(" ", 1)[0]
+                  targets.append(html_unescape(raw))
+              for groups in HTML_ATTR_RE.findall(text):
+                  target = next((item for item in groups if item), "")
+                  if target:
+                      targets.append(html_unescape(target.strip()))
+              return targets
+
+
+          def is_external(target: str) -> bool:
+              parsed = urlparse(target)
+              return parsed.scheme.lower() in SKIP_SCHEMES or target.startswith("//")
+
+
+          def resolve_local(source: Path, target: str) -> tuple[Path, str]:
+              parsed = urlparse(target)
+              fragment = unquote(parsed.fragment)
+              path_part = unquote(parsed.path)
+              if not path_part:
+                  return source, fragment
+              return (source.parent / path_part).resolve(), fragment
+
+
+          def anchors_for(path: Path) -> set[str] | None:
+              if not path.exists() or path.is_dir():
+                  return None
+              suffix = path.suffix.lower()
+              if suffix in {".html", ".htm"}:
+                  return parse_html(path).ids
+              if suffix in {".md", ".markdown"}:
+                  return collect_markdown_anchors(path)
+              return None
+
+
+          def check_file(path: Path, errors: list[str]) -> None:
+              if path.suffix.lower() in {".html", ".htm"}:
+                  parsed = parse_html(path)
+                  targets = parsed.targets
+                  source_anchors = parsed.ids
+              else:
+                  targets = extract_markdown_targets(path)
+                  source_anchors = collect_markdown_anchors(path)
+
+              for target in targets:
+                  if not target or target == "#" or is_external(target):
+                      continue
+                  resolved, fragment = resolve_local(path, target)
+                  try:
+                      resolved.relative_to(ROOT)
+                  except ValueError:
+                      errors.append(f"{path.name}: local path escapes the repository: {target}")
+                      continue
+                  if not resolved.exists():
+                      errors.append(f"{path.name}: missing local path '{target}'")
+                      continue
+                  if not fragment:
+                      continue
+                  anchors = source_anchors if resolved == path else anchors_for(resolved)
+                  if anchors is None:
+                      continue
+                  if fragment not in anchors:
+                      errors.append(f"{path.name}: missing anchor '#{fragment}' for '{target}'")
+
+
+          def check_gallery_webp(errors: list[str]) -> None:
+              text = INDEX.read_text(encoding="utf-8")
+              pngs = [next((item for item in groups if item), "") for groups in DATA_PNG_RE.findall(text)]
+              pngs = [png for png in pngs if png]
+              if not pngs:
+                  errors.append("index.html: no gallery card PNG paths found in data-png attributes")
+                  return
+              for png in pngs:
+                  png_path = (ROOT / png).resolve()
+                  if not png_path.exists():
+                      errors.append(f"index.html: gallery PNG does not exist: {png}")
+                      continue
+                  webp = ROOT / "cards" / "thumbnails" / (Path(png).stem + ".webp")
+                  if not webp.exists():
+                      errors.append(
+                          "index.html: missing WebP preview for "
+                          f"'{png}' (expected cards/thumbnails/{Path(png).stem}.webp)"
+                      )
+
+
+          def main() -> int:
+              errors: list[str] = []
+              for path in (INDEX, README):
+                  if not path.exists():
+                      errors.append(f"Required file is missing: {path.name}")
+                      continue
+                  check_file(path, errors)
+              if INDEX.exists():
+                  check_gallery_webp(errors)
+              if errors:
+                  print("Library validation failed:")
+                  for item in errors:
+                      print(f"  - {item}")
+                  return 1
+              print(
+                  "Library validation passed: local links, anchors, "
+                  "image paths, and WebP previews are present."
+              )
+              return 0
+
+
+          if __name__ == "__main__":
+              sys.exit(main())
+          PY
