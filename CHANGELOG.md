@@ -38,6 +38,7 @@ Cards in development:
 - Rebuilt the professional overview with separate entries for Clauses 4 to 10, Annex A control selection and the author’s teaching themes.
 - Clarified policy review timing (A.2), reporting concerns (A.3) and resource documentation (both A.4 cards and the professional Organisation domain card).
 - Corrected the professional A.6 lifecycle signs, the humorous Clause 5 and 6 footer puzzles and the Clause 6 lettering. Refreshed all nine WebP previews.
+- Fixed two spelling mistakes: “unmanaged” on the professional Relationships domain card and “definitions” on the humorous A.9 card. Refreshed both WebP previews.
 - Enlarged cards can be scrolled to every edge in the viewer. Added Fit width and Fit card controls.
 - Gallery section links now clear filters when the destination is hidden. Added a Clear filters button.
 - Filtered results show each memory card once while keeping both browsing paths.
