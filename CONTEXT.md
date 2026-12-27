@@ -123,9 +123,15 @@ Reference catalogue entries: neutral, factual and reusable.
 They should contain source facts, definitions, key messages and
 any notes needed to generate matching visual versions.
 
-Funny infographic cards: visual, engaging and humorous. They may
-include cartoon characters or playful framing. Content must remain
-accurate regardless of tone.
+Humorous cards use satire, exaggeration, fictional roles and visual
+metaphors to make a governance concept memorable. Playful titles and
+selective coverage are intentional. Ask whether someone remembering
+the joke would remember the right concept. Check factual explanations,
+official numbers and memory hooks for misleading claims. Preserve the
+joke and leave detailed qualifications to the professional card and notes.
+
+Memory cards emphasise recall. Check that the visual cue evokes the
+right clause without requiring a complete list of subclauses.
 
 Professional infographic cards: polished, restrained and suitable
 for sharing with colleagues, auditors and senior stakeholders.
@@ -140,9 +146,9 @@ must be verified before committing.
 
 Key accuracy principles:
 - Sub-clause numbers must be correct
-- Bullet point content must reflect the actual standard
+- Check factual claims against the standard and distinguish examples from requirements
 - No invented requirements or controls
-- Humorous framing is acceptable, inaccurate content is not
+- Distinguish deliberate exaggeration from a factual claim about an ISO requirement
 - Annex A is normative. Organisations must consider it, select controls needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability
 - A.2 to A.10 are nine control groups covering 38 individual controls
 

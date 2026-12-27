@@ -14,6 +14,7 @@ Cards in development:
 
 ### Changed
 
+- Explained how professional, humorous and memory cards support different kinds of learning in the README, gallery and contributor guidance.
 - Separated control summaries from implementation suggestions and evidence examples across all nine Annex A control groups. Updated the four teaching domains to match.
 - Identified the six AI principles as the author’s teaching themes and added illustrative links to Annex C objectives and Annex A controls.
 - Clarified the definition of risk in 3.7 and the harmonised structure in the overview and gallery.
@@ -34,6 +35,9 @@ Cards in development:
 
 ### Fixed
 
+- Rebuilt the professional overview with separate entries for Clauses 4 to 10, Annex A control selection and the author’s teaching themes.
+- Clarified policy review timing (A.2), reporting concerns (A.3) and resource documentation (both A.4 cards and the professional Organisation domain card).
+- Corrected the professional A.6 lifecycle signs, the humorous Clause 5 and 6 footer puzzles and the Clause 6 lettering. Refreshed all nine WebP previews.
 - Enlarged cards can be scrolled to every edge in the viewer. Added Fit width and Fit card controls.
 - Gallery section links now clear filters when the destination is hidden. Added a Clear filters button.
 - Filtered results show each memory card once while keeping both browsing paths.

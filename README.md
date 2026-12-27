@@ -77,9 +77,13 @@ Most ISO 42001 material is dense or assumes prior knowledge. This library turns 
 
 ## How the library works
 
-Each topic includes a professional card for clear explanation and sharing, and a funny card for memory and engagement. Some topics also include minimal memory cards focused on clause number and keyword recall.
+**Professional cards** provide structured explanations of ISO/IEC 42001 concepts for learning and reference.
 
-These assets are learning aids and are not a replacement for the full ISO/IEC 42001:2023 standard.
+**Humorous cards** use satire, exaggeration, fictional characters and absurd situations to make governance concepts memorable. Creative licence is intentional. If you remember the joke, you should remember the lesson behind it.
+
+**Memory cards** use keywords and visual associations to help you recall the central idea of each clause.
+
+For further detail, see the professional cards and written reference notes. For exact wording, numbering and requirements, consult the official ISO/IEC 42001 standard.
 
 Project structure and naming conventions are documented in [CONTEXT.md](CONTEXT.md).
 
