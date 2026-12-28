@@ -20,6 +20,11 @@ jobs:
       - name: Check out the repository
         uses: actions/checkout@v4
 
+      - name: Check that generated files are up to date
+        run: |
+          python3 scripts/build_search_index.py --check
+          python3 scripts/build_topic_pages.py --check
+
       - name: Validate local links, anchors, and WebP previews
         # Uses only the Python standard library, so the job stays fast.
         run: |
@@ -224,7 +229,7 @@ jobs:
 
           def main() -> int:
               errors: list[str] = []
-              for path in (INDEX, README):
+              for path in (INDEX, README, *sorted((ROOT / "topics").glob("*.html"))):
                   if not path.exists():
                       errors.append(f"Required file is missing: {path.name}")
                       continue
