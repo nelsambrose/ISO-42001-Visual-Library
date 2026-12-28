@@ -14,6 +14,7 @@ Cards in development:
 
 ### Changed
 
+- Expanded humorous cards now sit two to a row on wider screens.
 - Redesigned the gallery header, menu and footer. The explanation of the three kinds of card now sits above the footer. The questions fold open, with the author card beside them.
 - Explained how professional, humorous and memory cards support different kinds of learning in the README, gallery and contributor guidance.
 - Separated control summaries from implementation suggestions and evidence examples across all nine Annex A control groups. Updated the four teaching domains to match.
