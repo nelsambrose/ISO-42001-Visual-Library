@@ -14,6 +14,7 @@ Cards in development:
 
 ### Changed
 
+- Topic pages now give search engines the creator and licence of each card, and pages allow large image previews. The README opens with a clearer summary and links to the topic guides, and the sitemap no longer holds image tags that Google ignores.
 - Clauses 4 to 10 now sit in one row that you swipe sideways, with a button for each clause.
 - Expanded humorous cards now sit two to a row on wider screens.
 - Redesigned the gallery header, menu and footer. The explanation of the three kinds of card now sits above the footer. The questions fold open, with the author card beside them.

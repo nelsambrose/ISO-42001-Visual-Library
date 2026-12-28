@@ -1,13 +1,13 @@
 # ISO 42001 Visual Library
 
+**A free visual study guide to ISO/IEC 42001:2023, the AI Management System standard: professional and humorous infographics and cheat sheets for Clauses 4 to 10, all 38 Annex A controls and audit readiness. MIT licensed, ready for slides and training.**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
 ![Cards](https://img.shields.io/badge/cards-80%20current-1565c0)
 ![Status](https://img.shields.io/badge/status-actively%20maintained-brightgreen)
 ![Last commit](https://img.shields.io/github/last-commit/nelsambrose/ISO-42001-Visual-Library)
 
 ![ISO/IEC 42001 Visual Library by Nelson Ambrose, featuring the Clause 5 and Clause 8 cards](cards/banner/iso-42001-visual-library-banner.jpg)
-
-**Understand ISO/IEC 42001 in visual cards: free, MIT-licensed, ready for slides and training.**
 
 <table>
   <tr>
@@ -20,10 +20,12 @@
 <p align="center">
   <a href="https://nelsambrose.github.io/ISO-42001-Visual-Library/"><b>🖼️ View gallery</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/"><b>📖 Topic guides</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-controls.html"><b>✅ All 38 Annex A controls</b></a>
+  <br>
   <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/archive/refs/heads/main.zip"><b>⬇️ Download the library, including the archive (ZIP)</b></a> <sub>(~220 MB)</sub>
 </p>
-
-A collection of professional and humorous infographic cards to help you understand, remember, and explain **ISO/IEC 42001.**
 
 > [!TIP]
 > ### View the full gallery
@@ -84,8 +86,6 @@ Most ISO 42001 material is dense or assumes prior knowledge. This library turns 
 **Memory cards** use keywords and visual associations to help you recall the central idea of each clause.
 
 For further detail, see the professional cards and written reference notes. For exact wording, numbering and requirements, consult the official ISO/IEC 42001 standard.
-
-Each topic also has its own web page with the cards and the full written guide. Start from the [topic index](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/) or the [list of all 38 Annex A controls](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-controls.html).
 
 Project structure and naming conventions are documented in [CONTEXT.md](CONTEXT.md).
 
