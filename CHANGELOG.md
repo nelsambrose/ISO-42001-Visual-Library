@@ -29,6 +29,7 @@ Cards in development:
 
 ### Added
 
+- A web page for each of the 32 reference notes, a full list of the 38 Annex A controls and a topic index in `topics/`, with matching cards, sharing images and sitemap entries. The gallery links to each guide.
 - Full-text search across the reference notes, with matching excerpts, exact control and subclause lookups, and suggestions when a search has no results.
 - WebP preview thumbnails for humorous, archive, expanded, and author cards in `cards/thumbnails/`.
 - The 38 individual Annex A control numbers and titles in the Annex A reference notes.

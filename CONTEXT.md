@@ -74,6 +74,7 @@ ISO-42001-Visual-Library/
 ├── CONTEXT.md
 ├── index.html
 ├── sitemap.xml
+├── topics/ (generated web page per topic, plus social/ preview images)
 │
 └── cards/
     ├── annex-a/
@@ -195,6 +196,17 @@ After editing a note, run `python3 scripts/build_search_index.py` from the
 repository root and include the updated `search-index.js` with the note.
 Run `python3 scripts/build_search_index.py --check` to check for stale
 content or unlinked notes. The script uses the Python standard library.
+
+## Topic pages
+
+`topics/*.html` and the topic entries in `sitemap.xml` are generated from the
+Markdown reference notes and the gallery cards. Do not edit them by hand.
+After editing a note, or a card entry in `index.html`, run
+`python3 scripts/build_topic_pages.py` and include the updated pages.
+Page titles and descriptions are listed at the top of that script. Update its
+`UPDATED` date when the content changes. Every note needs an entry there.
+`python3 scripts/build_social_images.py` rebuilds the sharing images. It needs
+Pillow and the Inter font, and is only needed when a title or its cards change.
 
 ## Working with this repo
 
