@@ -414,19 +414,25 @@
       .kinds-grid > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 1rem; }
       .kinds img { grid-row: 1 / 3; height: 138px; margin: 0; }
     }
-    .questions .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 3rem; padding-block: clamp(2rem, 4vw, 3.25rem); }
+    .questions .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); grid-template-areas: "faq author" "credits author"; grid-template-rows: auto 1fr; gap: 1.5rem 3rem; padding-block: clamp(2rem, 4vw, 3.25rem); }
+    .questions .faq { grid-area: faq; }
+    .questions #about-author { grid-area: author; }
+    .questions .credits { grid-area: credits; }
+    .credits p { max-width: 60ch; }
+    .credits p:last-child { margin-bottom: 0; }
+    .nowrap { white-space: nowrap; }
     .questions section { margin: 0; }
     .questions h2 { margin-bottom: 0.5rem; }
     .faq details { border-bottom: 1px solid var(--line); }
     .faq summary { font-weight: 600; padding: 0.85rem 0; cursor: pointer; }
     .faq details p { max-width: 68ch; margin-bottom: 1rem; }
-    #about-author .topic { background: none; border: 0; padding: 0; margin: 0.75rem 0 1rem; }
-    #about-author .topic-cards { grid-template-columns: minmax(0, 190px); }
+    #about-author .topic { background: none; border: 0; padding: 0; margin: 0.75rem 0 0; }
+    #about-author .topic-cards { grid-template-columns: minmax(0, 1fr); }
     #about-author .card { padding: 0; background: none; box-shadow: none; }
     #about-author .card img { border-radius: 10px; }
     #about-author figcaption { color: var(--muted); }
     #about-author figcaption > span:first-child { display: none; }
-    @media (max-width: 760px) { .questions .wrap { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; } }
+    @media (max-width: 760px) { .questions .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "faq" "author" "credits"; grid-template-rows: none; gap: 1.75rem; } }
     .site-footer { background: #10233f; color: #dce7f1; padding-block: 1.6rem 1.8rem; font-size: 0.94rem; }
     .site-footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 0.5rem; }
     .site-footer li a { display: block; padding: 0.55rem 0; }
@@ -2603,7 +2609,7 @@
         </details>
       </section>
       <section id="about-author" class="gallery-section" data-category="about">
-        <h2>Made by Nelson Ambrose</h2>
+        <h2>Made by <span class="nowrap">Nelson Ambrose</span></h2>
       <article class="topic" aria-label="Author overview" id="topic-author" data-category="about" data-search="author nelson ambrose about overview author overview about nelson ambrose and this library" data-active-style="about">
         <div class="topic-cards">
           <figure class="card" id="card-author-overview" data-card-id="card-author-overview" data-style="about" data-category="about" data-search="author nelson ambrose" data-png="cards/about/iso-42001-visual-library-author-overview.png" data-alt="ISO 42001 Visual Library author overview card" data-caption="Author overview">
@@ -2620,9 +2626,11 @@
           </figure>
         </div>
       </article>
+      </section>
+      <div class="credits">
         <p><a href="https://www.linkedin.com/in/nelson-ambrose/" rel="noopener noreferrer">Connect on LinkedIn</a>. If the cards are useful, a star on <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library">GitHub</a> helps other people find them.</p>
         <p>Free to use, share or adapt, including at work, under the <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer">MIT Licence</a>. Keep the copyright notice and <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md" rel="noopener noreferrer">licence text</a> with copies.</p>
-      </section>
+      </div>
     </div>
   </div>
 
