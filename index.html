@@ -528,6 +528,10 @@
       }
     }
     @media (min-width: 801px) {
+      /* Each expanded topic has one card, so show two topics per row and centre the last. */
+      #expanded-cards .topic-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .topic[data-category="expanded"] .topic-cards { grid-template-columns: minmax(0, 1fr); }
+      #expanded-cards .topic:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 0.55rem); }
       .topic[data-category="archive"] .topic-cards {
         grid-template-columns: repeat(4, minmax(0, 1fr));
       }
