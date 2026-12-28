@@ -14,6 +14,7 @@ Cards in development:
 
 ### Changed
 
+- Clauses 4 to 10 now sit in one row that you swipe sideways, with a button for each clause.
 - Expanded humorous cards now sit two to a row on wider screens.
 - Redesigned the gallery header, menu and footer. The explanation of the three kinds of card now sits above the footer. The questions fold open, with the author card beside them.
 - Explained how professional, humorous and memory cards support different kinds of learning in the README, gallery and contributor guidance.

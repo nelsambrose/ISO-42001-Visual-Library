@@ -320,6 +320,44 @@
     }
     .topic-head p { margin-bottom: 0.35rem; }
     .topic-links { font-size: 0.9rem; }
+    /* A swipe row shows one topic at a time. Its buttons are added by the page script. */
+    .swipe-row .topic-list {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 1.25rem;
+      margin-inline: -1.25rem;
+      padding: 0.2rem 1.25rem 0.9rem;
+      overscroll-behavior-x: contain;
+      scrollbar-width: thin;
+    }
+    .swipe-row .topic { flex: 0 0 93%; min-width: 0; scroll-snap-align: start; }
+    .row-controls { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.8rem; }
+    .row-controls button {
+      font: inherit;
+      font-weight: 600;
+      min-width: 2.75rem;
+      min-height: 2.75rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .row-controls button[aria-current="true"] { background: #10233f; border-color: #10233f; color: #fff; }
+    html[data-theme="dark"] .row-controls button[aria-current="true"] { background: #ffc62e; border-color: #ffc62e; color: #10233f; }
+    .row-controls .row-arrow { font-size: 1.2rem; border: 2px solid currentColor; }
+    .row-controls .row-arrow:first-of-type { margin-left: auto; }
+    .row-controls .row-arrow:disabled { opacity: 0.35; cursor: default; }
+    .row-jumps { display: flex; gap: 0.5rem; min-width: 0; overflow-x: auto; padding: 3px; scrollbar-width: none; }
+    .row-jumps button { flex: none; }
+    @media (max-width: 800px) { .row-controls .row-arrow { display: none; } }
+    @media (max-width: 480px) { .row-jumps { gap: 0.25rem; } }
+    @media (min-width: 801px) {
+      /* The memory pair already has its own section, so leave it out unless filtering. */
+      .swipe-row:not(.filtering) .card[data-style="memory"] { display: none; }
+    }
     .style-toggle {
       display: none;
       gap: 0.4rem;
@@ -910,7 +948,7 @@
       </article>
       </div>
     </section>
-    <section id="clause-cards" class="gallery-section" data-category="clauses">
+    <section id="clause-cards" class="gallery-section swipe-row" data-category="clauses">
       <h2>ISO 42001 Clause Cards</h2>
       <p>Clauses 4 to 10 are the mandatory requirements of ISO 42001. Every organisation seeking certification must implement them. Each clause builds on the previous one and forms a Plan-Do-Check-Act cycle.</p>
       
@@ -2717,6 +2755,79 @@
         }
       }
 
+      // Add jump buttons and arrows to each swipe row.
+      const rows = Array.from(document.querySelectorAll(".swipe-row")).map((section) => {
+        const rail = section.querySelector(".topic-list");
+        const slides = Array.from(rail.children);
+        const controls = document.createElement("div");
+        const jumps = document.createElement("div");
+        controls.className = "row-controls";
+        jumps.className = "row-jumps";
+        controls.append(jumps);
+        const name = section.querySelector("h2").textContent;
+        rail.tabIndex = 0;
+        rail.setAttribute("role", "region");
+        rail.setAttribute("aria-label", name + ", scroll sideways");
+
+        const button = (label, text, action) => {
+          const element = document.createElement("button");
+          element.type = "button";
+          element.textContent = text;
+          element.setAttribute("aria-label", label);
+          element.addEventListener("click", action);
+          return element;
+        };
+        const left = (slide) => slide.offsetLeft - rail.offsetLeft - parseFloat(getComputedStyle(rail).paddingLeft);
+        const shown = () => slides.filter((slide) => !slide.classList.contains("hidden"));
+        const atEnd = () => rail.scrollLeft >= rail.scrollWidth - rail.clientWidth - 4;
+        const goTo = (slide) => {
+          const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+          rail.scrollTo({ left: left(slide), behavior: still ? "auto" : "smooth" });
+        };
+        const current = () => {
+          const list = shown();
+          if (rail.scrollLeft > 4 && atEnd()) return list[list.length - 1];
+          return list.filter((slide) => left(slide) <= rail.scrollLeft + 60).pop() || list[0];
+        };
+        const step = (amount) => {
+          const list = shown();
+          const next = list[list.indexOf(current()) + amount];
+          if (next) goTo(next);
+        };
+        const jumpButtons = slides.map((slide) => {
+          const title = slide.querySelector("h3").textContent;
+          return button(title, title.replace(/^Clause (\d+).*/, "$1"), () => goTo(slide));
+        });
+        jumps.append(...jumpButtons);
+        const previous = button("Previous in " + name, "\u2190", () => step(-1));
+        const next = button("Next in " + name, "\u2192", () => step(1));
+        previous.className = next.className = "row-arrow";
+        controls.append(previous, next);
+        rail.before(controls);
+
+        const update = () => {
+          const active = current();
+          slides.forEach((slide, index) => {
+            jumpButtons[index].classList.toggle("hidden", slide.classList.contains("hidden"));
+            jumpButtons[index].setAttribute("aria-current", String(slide === active));
+          });
+          previous.disabled = rail.scrollLeft < 4;
+          next.disabled = atEnd();
+        };
+        rail.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        rail.addEventListener("keydown", (event) => {
+          if (event.target !== rail || !["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+          event.preventDefault();
+          step(event.key === "ArrowRight" ? 1 : -1);
+        });
+        const reset = () => {
+          rail.scrollLeft = 0;
+          update();
+        };
+        return { section, reset };
+      });
+
       function visibleCards() {
         return cards.filter((card) => !card.classList.contains("hidden") && card.offsetParent !== null);
       }
@@ -2854,6 +2965,10 @@
           const any = section.querySelector(".topic:not(.hidden)");
           section.classList.toggle("hidden", !any);
         });
+        rows.forEach((row) => {
+          row.section.classList.toggle("filtering", filtering);
+          row.reset();
+        });
         suggestions.hidden = shownTopics !== 0;
         resultCount.textContent = shownTopics === topics.length ? "Showing all topics." : "Showing " + shownTopics + (shownTopics === 1 ? " matching topic." : " matching topics.");
         if (archiveSelected) {
@@ -2916,12 +3031,13 @@
 
       function openLightbox(card, updateHash) {
         const list = visibleCards();
-        currentIndex = Math.max(0, list.indexOf(card));
+        const position = list.indexOf(card);
+        currentIndex = Math.max(0, position);
         lastFocus = card.querySelector(".card-open") || document.activeElement;
         lightbox.hidden = false;
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
-        showCard(list[currentIndex] || card, updateHash);
+        showCard(position < 0 ? card : list[position], updateHash);
         document.getElementById("lightbox-close").focus();
       }
 
