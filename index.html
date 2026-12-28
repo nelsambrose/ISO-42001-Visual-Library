@@ -169,7 +169,7 @@
       font-display: swap;
     }
     .wrap { width: min(1240px, 100%); margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
-    .site-header h1, .site-nav .brand, .kinds h2, .kinds h3 {
+    .site-header h1, .site-nav .brand, .kinds h2, .kinds h3, .questions h2 {
       font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
       font-weight: 700;
       line-height: 1.05;
@@ -402,32 +402,36 @@
     .archive-panel summary h2 { margin-bottom: 0; }
     .archive-panel[open] summary { margin-bottom: 0.8rem; }
     .hidden { display: none !important; }
-    .faq h3 { margin-top: 1.1rem; }
-    .closing-note {
-      margin: 2rem 0 0;
-      padding-top: 1.2rem;
-      border-top: 1px solid var(--line);
-      font-size: 0.9rem;
-      color: var(--muted);
-      text-align: center;
-    }
     .kinds { background: #eef1f5; padding-block: clamp(1.75rem, 3vw, 2.5rem); }
     html[data-theme="dark"] .kinds { background: #17283d; }
-    .kinds h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); border: 0; padding: 0; margin-bottom: 1.1rem; }
+    .kinds h2, .questions h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); border: 0; padding: 0; margin-bottom: 1.1rem; }
     .kinds h3 { font-size: 1.5rem; color: var(--text); }
     .kinds p { margin: 0.35rem 0 0; }
-    .kinds-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-bottom: 1.4rem; }
+    .kinds-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
     .kinds img { display: block; width: 100%; height: 230px; object-fit: cover; object-position: top; border-radius: 10px; margin-bottom: 0.9rem; }
     @media (max-width: 700px) {
       .kinds-grid { grid-template-columns: minmax(0, 1fr); }
       .kinds-grid > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 1rem; }
       .kinds img { grid-row: 1 / 3; height: 138px; margin: 0; }
     }
-    .site-footer { background: #10233f; color: #dce7f1; padding-block: 2rem 4.5rem; font-size: 0.94rem; }
-    .site-footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 0.9rem; }
-    .site-footer li a { display: block; padding: 0.55rem 0; font-weight: 600; }
+    .questions .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 3rem; padding-block: clamp(2rem, 4vw, 3.25rem); }
+    .questions section { margin: 0; }
+    .questions h2 { margin-bottom: 0.5rem; }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq summary { font-weight: 600; padding: 0.85rem 0; cursor: pointer; }
+    .faq details p { max-width: 68ch; margin-bottom: 1rem; }
+    #about-author .topic { background: none; border: 0; padding: 0; margin: 0.75rem 0 1rem; }
+    #about-author .topic-cards { grid-template-columns: minmax(0, 190px); }
+    #about-author .card { padding: 0; background: none; box-shadow: none; }
+    #about-author .card img { border-radius: 10px; }
+    #about-author figcaption { color: var(--muted); }
+    #about-author figcaption > span:first-child { display: none; }
+    @media (max-width: 760px) { .questions .wrap { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; } }
+    .site-footer { background: #10233f; color: #dce7f1; padding-block: 1.6rem 1.8rem; font-size: 0.94rem; }
+    .site-footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 0.5rem; }
+    .site-footer li a { display: block; padding: 0.55rem 0; }
     .site-footer a { color: #a3c6ff; }
-    .site-footer p { color: #dce7f1; margin-bottom: 0.6rem; max-width: 80ch; }
+    .site-footer p { color: #dce7f1; margin-bottom: 0.4rem; padding-right: 3rem; }
     .back-to-top {
       position: fixed;
       right: 1rem;
@@ -2540,67 +2544,11 @@
         </div>
       </details>
     </section>
-    <section id="about-author" class="gallery-section" data-category="about">
-      <h2>About the author</h2>
-      <p>A personal visual overview of the author's AI governance focus and role in building the library.</p>
-      
-      <div class="topic-list">
-      <article class="topic" id="topic-author" data-category="about" data-search="author nelson ambrose about overview author overview about nelson ambrose and this library" data-active-style="about">
-        <header class="topic-head">
-          <h3>Author overview</h3>
-          <p>About Nelson Ambrose and this library</p>
-          <p class="topic-links"><a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/tree/main/cards/about">View the author card folder on GitHub</a></p>
-        </header>
-        
-        <div class="topic-cards">
-          <figure class="card" id="card-author-overview" data-card-id="card-author-overview" data-style="about" data-category="about" data-search="author nelson ambrose" data-png="cards/about/iso-42001-visual-library-author-overview.png" data-alt="ISO 42001 Visual Library author overview card" data-caption="Author overview">
-            <button type="button" class="card-open" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open ISO 42001 Visual Library author overview card in the image viewer">
-              <img src="cards/thumbnails/iso-42001-visual-library-author-overview.webp" alt="ISO 42001 Visual Library author overview card" width="600" height="900" loading="lazy" decoding="async">
-            </button>
-            <figcaption>
-              <span>Author overview</span>
-              <span class="card-actions">
-                <a href="cards/about/iso-42001-visual-library-author-overview.png" download="iso-42001-visual-library-author-overview.png">Download PNG</a>
-                <a href="#card-author-overview">Share link</a>
-              </span>
-            </figcaption>
-          </figure>
-        </div>
-      </article>
-      </div>
-    </section>
-
-    <section id="faq" class="faq gallery-section">
-      <h2>ISO 42001 Frequently Asked Questions</h2>
-      <h3>What is ISO/IEC 42001?</h3>
-      <p>ISO/IEC 42001:2023 is the international standard for establishing, implementing, maintaining, and continually improving an AI Management System (AIMS). Published in December 2023, it is the world's first certifiable standard specifically for AI governance. It is a governance standard, not a technical one. It does not tell you how to build AI systems. It tells you how to govern them responsibly.</p>
-      <h3>Who is ISO 42001 for?</h3>
-      <p>Any organisation that develops, deploys, or uses AI systems, of any size and in any sector. Proportionality is built into the standard's design: controls and obligations are calibrated to the nature, scale, and context of the organisation's AI activities, so a small team using third-party AI tools can apply it as meaningfully as a large AI developer.</p>
-      <h3>What are Clauses 4 to 10?</h3>
-      <p>Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO harmonised structure also used by ISO 27001 and ISO 9001.</p>
-      <h3>What is Annex A?</h3>
-      <p>Annex A is normative. It contains 38 controls in nine groups, A.2 to A.10. Organisations must consider Annex A, select the controls needed to treat their AI risks, and justify inclusions and exclusions in a Statement of Applicability. Once selected, a control becomes mandatory for that organisation. The four domains used in this library are teaching groupings created by the author. They are not official ISO groupings.</p>
-      <h3>Can an organisation get certified against ISO 42001?</h3>
-      <p>Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. The shared harmonised structure helps organisations integrate their existing management systems.</p>
-      <h3>Are these cards free to use?</h3>
-      <p>Yes. Every card in the ISO 42001 Visual Library is released under the MIT Licence, free to use, share, adapt, or include in commercial work, for study, training, presentations, or audit preparation. The MIT Licence asks you to keep the copyright notice and licence text with copies. A public credit is appreciated but not required beyond that. ISO/IEC 42001 text remains copyright of ISO. This is an independent learning resource and is not a replacement for the official ISO/IEC 42001 standard text.</p>
-    </section>
-
-    <section id="recent" class="gallery-section">
-      <h2>Recent updates</h2>
-      <p>The professional overview now shows Clauses 4 to 10 separately. Eight other cards have updated explanations, lifecycle labels or memory cues. See the <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/CHANGELOG.md" rel="noopener noreferrer">full changelog on GitHub</a>.</p>
-    </section>
-
-    <p class="closing-note">
-      If these cards were useful, the library lives on
-      <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library" target="_blank" rel="noopener noreferrer">GitHub</a>,
-      where a star helps other people find it.
-    </p>
   </main>
 
   <section class="kinds" id="how-the-library-works">
     <div class="wrap">
-      <h2>How the library works</h2>
+      <h2>Three kinds of card</h2>
       <div class="kinds-grid">
         <div>
           <img src="cards/thumbnails/iso-42001-clause-06-planning-professional-infographic.webp" alt="" width="600" height="900" loading="lazy" decoding="async">
@@ -2618,24 +2566,73 @@
           <p>Keywords and visual associations to help you recall the central idea of each clause.</p>
         </div>
       </div>
-      <p>The library has <strong>80 current cards</strong>, plus 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, with 32 written reference notes. For exact wording, numbering and requirements, consult the official ISO/IEC 42001 standard.</p>
     </div>
   </section>
+
+  <div class="questions">
+    <div class="wrap">
+      <section id="faq" class="faq gallery-section">
+        <h2>Common questions</h2>
+        <details>
+          <summary>What is ISO/IEC 42001?</summary>
+          <p>ISO/IEC 42001:2023 is the international standard for establishing, implementing, maintaining, and continually improving an AI Management System (AIMS). Published in December 2023, it is the world's first certifiable standard specifically for AI governance. It is a governance standard, not a technical one. It does not tell you how to build AI systems. It tells you how to govern them responsibly.</p>
+        </details>
+        <details>
+          <summary>Who is ISO 42001 for?</summary>
+          <p>Any organisation that develops, deploys, or uses AI systems, of any size and in any sector. Proportionality is built into the standard's design: controls and obligations are calibrated to the nature, scale, and context of the organisation's AI activities, so a small team using third-party AI tools can apply it as meaningfully as a large AI developer.</p>
+        </details>
+        <details>
+          <summary>What are Clauses 4 to 10?</summary>
+          <p>Clauses 4 to 10 are the mandatory requirements of ISO 42001: Context of the Organisation, Leadership, Planning, Support, Operation, Performance Evaluation, and Improvement. Together they form a Plan-Do-Check-Act cycle, and every organisation seeking certification must implement all of them. They follow the ISO harmonised structure also used by ISO 27001 and ISO 9001.</p>
+        </details>
+        <details>
+          <summary>What is Annex A?</summary>
+          <p>Annex A is normative. It contains 38 controls in nine groups, A.2 to A.10. Organisations must consider Annex A, select the controls needed to treat their AI risks, and justify inclusions and exclusions in a Statement of Applicability. Once selected, a control becomes mandatory for that organisation. The four domains used in this library are teaching groupings created by the author. They are not official ISO groupings.</p>
+        </details>
+        <details>
+          <summary>Can an organisation get certified against ISO 42001?</summary>
+          <p>Yes. ISO/IEC 42001 is a certifiable management system standard, meaning accredited certification bodies can audit an organisation's AI Management System and issue a certificate, the same model used for ISO 27001 and ISO 9001. The shared harmonised structure helps organisations integrate their existing management systems.</p>
+        </details>
+        <details>
+          <summary>Are these cards free to use?</summary>
+          <p>Yes. Every card in the ISO 42001 Visual Library is released under the MIT Licence, free to use, share, adapt, or include in commercial work, for study, training, presentations, or audit preparation. The MIT Licence asks you to keep the copyright notice and licence text with copies. A public credit is appreciated but not required beyond that. ISO/IEC 42001 text remains copyright of ISO. This is an independent learning resource and is not a replacement for the official ISO/IEC 42001 standard text.</p>
+        </details>
+      </section>
+      <section id="about-author" class="gallery-section" data-category="about">
+        <h2>Made by Nelson Ambrose</h2>
+      <article class="topic" aria-label="Author overview" id="topic-author" data-category="about" data-search="author nelson ambrose about overview author overview about nelson ambrose and this library" data-active-style="about">
+        <div class="topic-cards">
+          <figure class="card" id="card-author-overview" data-card-id="card-author-overview" data-style="about" data-category="about" data-search="author nelson ambrose" data-png="cards/about/iso-42001-visual-library-author-overview.png" data-alt="ISO 42001 Visual Library author overview card" data-caption="Author overview">
+            <button type="button" class="card-open" aria-haspopup="dialog" aria-controls="lightbox" aria-label="Open ISO 42001 Visual Library author overview card in the image viewer">
+              <img src="cards/thumbnails/iso-42001-visual-library-author-overview.webp" alt="ISO 42001 Visual Library author overview card" width="600" height="900" loading="lazy" decoding="async">
+            </button>
+            <figcaption>
+              <span>Author overview</span>
+              <span class="card-actions">
+                <a href="cards/about/iso-42001-visual-library-author-overview.png" download="iso-42001-visual-library-author-overview.png">Download PNG</a>
+                <a href="#card-author-overview">Share link</a>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+        <p><a href="https://www.linkedin.com/in/nelson-ambrose/" rel="noopener noreferrer">Connect on LinkedIn</a>. If the cards are useful, a star on <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library">GitHub</a> helps other people find them.</p>
+        <p>Free to use, share or adapt, including at work, under the <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer">MIT Licence</a>. Keep the copyright notice and <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md" rel="noopener noreferrer">licence text</a> with copies.</p>
+      </section>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="wrap">
       <ul>
-        <li><a href="topics/index.html">All topic guides</a></li>
-        <li><a href="#overview">Overview</a></li>
+        <li><a href="topics/index.html">Topic guides</a></li>
         <li><a href="#memory-cards">Memory cards</a></li>
         <li><a href="#annex-a-domains">Annex A domains</a></li>
-        <li><a href="#expanded-cards">Expanded humorous cards</a></li>
+        <li><a href="#expanded-cards">Expanded cards</a></li>
         <li><a href="#archive">Archive</a></li>
-        <li><a href="#recent">Recent updates</a></li>
-        <li><a href="https://github.com/nelsambrose/ISO-42001-Visual-Library">GitHub</a></li>
+        <li id="recent"><a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/CHANGELOG.md">Recent updates</a></li>
       </ul>
-      <p>Made by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="noopener noreferrer">Nelson Ambrose</a>. Free to use, share, or adapt, including commercially, under the <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer">MIT Licence</a>. Keep the copyright notice and <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md" rel="noopener noreferrer">licence text</a> with copies. ISO/IEC 42001 text remains copyright of ISO.</p>
-      <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
+      <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body. ISO/IEC 42001 text remains copyright of ISO. For exact wording and requirements, use the official standard.</p>
       <p>Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
     </div>
   </footer>
