@@ -54,7 +54,7 @@
     },
     "license": "https://opensource.org/licenses/MIT",
     "keywords": "ISO 42001, AI management system, AIMS, infographic, AI governance, audit readiness",
-    "dateModified": "2026-12-27"
+    "dateModified": "2026-12-28"
   }
   </script>
 
@@ -162,50 +162,47 @@
       outline: 3px solid var(--focus);
       outline-offset: 2px;
     }
-    .site-header {
-      background: var(--header);
-      color: #fff;
-      padding: 1.25rem 1.25rem 1.1rem;
-      text-align: center;
+    @font-face {
+      font-family: "Barlow Condensed";
+      src: url("fonts/barlow-condensed-700.woff2") format("woff2");
+      font-weight: 700;
+      font-display: swap;
     }
-    .banner {
-      display: block;
-      max-width: 900px;
-      width: 100%;
-      height: auto;
-      height: auto;
-      border-radius: 8px;
-      margin: 0 auto 0.9rem;
+    .wrap { width: min(1240px, 100%); margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+    .site-header h1, .site-nav .brand, .kinds h2, .kinds h3 {
+      font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+      font-weight: 700;
+      line-height: 1.05;
+      text-wrap: balance;
     }
-    .site-header h1 { font-size: 1.7rem; font-weight: 700; margin-bottom: 0.45rem; }
-    .site-header .lede {
-      font-size: 1rem;
-      color: #c9d1d9;
-      max-width: 740px;
-      margin: 0 auto 0.85rem;
+    .site-header { background: #10233f; color: #fff; overflow: hidden; overflow: clip; }
+    .site-header .wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 2rem;
+      align-items: center;
+      padding-block: clamp(1.25rem, 3vw, 2.5rem) clamp(1.75rem, 4vw, 3.5rem);
     }
-    .site-header .formats { max-width: 740px; margin: 0 auto 0.85rem; }
-    .formats summary { cursor: pointer; font-weight: 600; }
-    .formats p { text-align: left; margin-top: 0.5rem; color: #e4ecf5; }
-    .badges {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-bottom: 0.9rem;
-    }
-    .badges img {
-      width: auto;
-      height: 20px;
-      max-width: none;
-      border-radius: 0;
-      margin: 0;
-    }
-    .header-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      justify-content: center;
+    .site-header h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
+    .site-header .lede { font-size: 1.12rem; color: #fff; max-width: 34em; margin: 1rem 0 1.5rem; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .site-header .btn { background: #ffc62e; color: #10233f; padding: 0.7rem 1.25rem; min-height: 3rem; border-radius: 8px; font-size: 1rem; font-weight: 700; }
+    .site-header .btn.secondary { background: none; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
+    .site-nav :focus-visible, .site-header :focus-visible { border-radius: 6px; }
+    .fan { display: flex; justify-content: center; padding: 1.6rem 0 1.4rem; }
+    .fan a { flex: 0 0 26%; margin-inline: -4.6%; transform-origin: 50% 130%; transition: transform 0.2s; }
+    .fan img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 14px 30px rgba(0,0,0,0.4); }
+    .fan a:nth-child(1) { transform: rotate(-12deg); }
+    .fan a:nth-child(2) { transform: rotate(-6deg); z-index: 1; }
+    .fan a:nth-child(3) { transform: scale(1.1); z-index: 3; }
+    .fan a:nth-child(4) { transform: rotate(6deg); z-index: 2; }
+    .fan a:nth-child(5) { transform: rotate(12deg); z-index: 1; }
+    @media (hover: hover) { .fan a:hover { transform: translateY(-10px) scale(1.12); z-index: 4; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .fan a { transition: none; } }
+    @media (max-width: 860px) {
+      .site-header .wrap { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+      .site-header .lede { margin: 0.75rem 0 1.1rem; }
+      .fan { padding: 2.75rem 0 0.9rem; }
     }
     .btn, .style-btn, .icon-btn, .back-to-top {
       display: inline-flex;
@@ -231,35 +228,33 @@
       color: #fff;
       border: 1px solid #8b9cb8;
       padding: 0.45rem 0.8rem;
+      min-height: 2.75rem;
       border-radius: 6px;
       cursor: pointer;
       font: inherit;
-    }
-    .site-nav {
-      background: var(--nav);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      padding: 0.55rem 0.75rem;
-    }
-    .site-nav ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: nowrap;
-      gap: 0.35rem 1rem;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: thin;
-      padding-bottom: 0.15rem;
-    }
-    .site-nav a {
-      color: #8b9cb8;
-      text-decoration: none;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       white-space: nowrap;
     }
-    .site-nav a:hover { color: #fff; }
-    .nav-star { color: #f9a825 !important; font-weight: 600; }
+    .site-nav { background: #10233f; position: sticky; top: 0; z-index: 100; }
+    .site-nav .wrap { display: flex; align-items: center; gap: 0 1.4rem; min-height: 3.75rem; }
+    .site-nav ul { list-style: none; display: flex; gap: 1.4rem; }
+    .site-nav a { display: block; padding: 0.7rem 0; color: #fff; text-decoration: none; font-size: 0.95rem; font-weight: 600; white-space: nowrap; }
+    .site-nav a:hover { text-decoration: underline; }
+    .site-nav .brand { font-size: 1.45rem; margin-right: auto; }
+    @media (max-width: 860px) {
+      .site-nav .wrap { flex-wrap: wrap; justify-content: space-between; padding-block: 0.4rem 0.1rem; }
+      .site-nav ul { order: 3; width: 100%; gap: 1.1rem; }
+      .site-nav a { font-size: 0.9rem; }
+      .site-nav .brand { font-size: 1.35rem; }
+      .nav-github { margin-left: auto; }
+    }
+    @media (max-width: 460px) { .nav-github { display: none; } }
+    @media (max-width: 375px) {
+      .site-nav .brand { font-size: 1.15rem; }
+      .site-nav ul { gap: 0; justify-content: space-between; }
+      .site-nav a, .site-nav .theme-toggle { font-size: 0.82rem; }
+      .theme-toggle { padding-inline: 0.55rem; }
+    }
     .toolbar {
       max-width: 1100px;
       margin: 0 auto;
@@ -301,7 +296,8 @@
     .clear-filters { background: none; border: 0; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
     .result-count { font-size: 0.88rem; color: var(--muted); }
     main { max-width: 1100px; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
-    section, .topic, h2, h3 { scroll-margin-top: 4.5rem; }
+    section, .topic, h2, h3, .toolbar { scroll-margin-top: 4.5rem; }
+    @media (max-width: 860px) { section, .topic, h2, h3, .toolbar { scroll-margin-top: 6.75rem; } }
     .gallery-section { margin-bottom: 2.6rem; }
     h2 {
       font-size: 1.45rem;
@@ -415,15 +411,23 @@
       color: var(--muted);
       text-align: center;
     }
-    footer {
-      background: var(--header);
-      color: #8b9cb8;
-      text-align: center;
-      padding: 2rem 1.25rem;
-      font-size: 0.85rem;
+    .kinds { background: #eef1f5; padding-block: clamp(1.75rem, 3vw, 2.5rem); }
+    html[data-theme="dark"] .kinds { background: #17283d; }
+    .kinds h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); border: 0; padding: 0; margin-bottom: 1.1rem; }
+    .kinds h3 { font-size: 1.5rem; color: var(--text); }
+    .kinds p { margin: 0.35rem 0 0; }
+    .kinds-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-bottom: 1.4rem; }
+    .kinds img { display: block; width: 100%; height: 230px; object-fit: cover; object-position: top; border-radius: 10px; margin-bottom: 0.9rem; }
+    @media (max-width: 700px) {
+      .kinds-grid { grid-template-columns: minmax(0, 1fr); }
+      .kinds-grid > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 0 1rem; }
+      .kinds img { grid-row: 1 / 3; height: 138px; margin: 0; }
     }
-    footer a { color: #90caf9; }
-    footer p { margin-bottom: 0.5rem; color: #8b9cb8; }
+    .site-footer { background: #10233f; color: #dce7f1; padding-block: 2rem 4.5rem; font-size: 0.94rem; }
+    .site-footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 0.9rem; }
+    .site-footer li a { display: block; padding: 0.55rem 0; font-weight: 600; }
+    .site-footer a { color: #a3c6ff; }
+    .site-footer p { color: #dce7f1; margin-bottom: 0.6rem; max-width: 80ch; }
     .back-to-top {
       position: fixed;
       right: 1rem;
@@ -499,8 +503,6 @@
     }
     @media (max-width: 800px) {
       .toolbar-row { grid-template-columns: 1fr; }
-      .site-header h1 { font-size: 1.4rem; }
-      .banner { max-height: none; }
       .style-toggle { display: flex; }
       .topic-cards,
       .topic[data-category="clauses"] .topic-cards,
@@ -531,47 +533,40 @@
 <body>
   <a class="skip-link" href="#main">Skip to gallery</a>
 
-  <header class="site-header">
-    <img class="banner" src="cards/banner/iso-42001-visual-library-banner.jpg" alt="ISO/IEC 42001 Visual Library by Nelson Ambrose, featuring the Clause 5 and Clause 8 cards" width="1500" height="680" fetchpriority="high">
-    <h1>ISO 42001 Visual Library</h1>
-    <p class="lede">Free infographic cards for learning and explaining ISO/IEC 42001:2023, the international standard for AI Management Systems. The library has <strong>80 current cards</strong>, plus 14 archive variants, 7 expanded humorous clause cards, and 1 author overview. That is 102 card images in total, with 32 written reference notes.</p>
-    <details class="formats" id="how-the-library-works">
-      <summary>How the library works</summary>
-      <p><strong>Professional cards</strong> provide structured explanations of ISO/IEC 42001 concepts for learning and reference.</p>
-      <p><strong>Humorous cards</strong> use satire, exaggeration, fictional characters and absurd situations to make governance concepts memorable. Creative licence is intentional. If you remember the joke, you should remember the lesson behind it.</p>
-      <p><strong>Memory cards</strong> use keywords and visual associations to help you recall the central idea of each clause.</p>
-      <p>For further detail, see the professional cards and written reference notes. For exact wording, numbering and requirements, consult the official ISO/IEC 42001 standard.</p>
-    </details>
-    <div class="badges">
-      <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT Licence" width="80" height="20">
-      <img src="https://img.shields.io/badge/cards-80%20current-1565c0" alt="80 current cards" width="118" height="20">
-      <img src="https://img.shields.io/badge/status-actively%20maintained-brightgreen" alt="Actively maintained" width="140" height="20">
-      <img src="https://img.shields.io/github/last-commit/nelsambrose/ISO-42001-Visual-Library" alt="Last commit" width="120" height="20">
-    </div>
-    <div class="header-actions">
-      <a class="btn" href="#overview">Start with the overview</a>
-      <a class="btn secondary" href="#clause-cards">Browse clauses</a>
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="brand" href="#top">ISO 42001 Visual Library</a>
+      <ul>
+        <li><a href="#clause-cards">Clauses</a></li>
+        <li><a href="#annex-a-controls">Annex A</a></li>
+        <li><a href="#audit-readiness">Audit</a></li>
+        <li><a href="#ai-principles">AI themes</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="nav-github"><a href="https://github.com/nelsambrose/ISO-42001-Visual-Library">GitHub</a></li>
+      </ul>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Dark mode</button>
     </div>
-  </header>
-
-  <nav class="site-nav" aria-label="Page sections">
-    <ul>
-      <li><a href="topics/index.html">Topic guides</a></li>
-      <li><a href="#overview">Overview</a></li>
-      <li><a href="#memory-cards">Memory Cards</a></li>
-      <li><a href="#clause-cards">Clause Cards</a></li>
-      <li><a href="#annex-a-domains">Annex A Domains</a></li>
-      <li><a href="#annex-a-controls">Annex A Controls</a></li>
-      <li><a href="#audit-readiness">Audit Readiness</a></li>
-      <li><a href="#ai-principles">AI Principles</a></li>
-      <li><a href="#expanded-cards">Expanded</a></li>
-      <li><a href="#archive">Archive</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#recent">Recent updates</a></li>
-      <li><a class="nav-star" href="https://github.com/nelsambrose/ISO-42001-Visual-Library" target="_blank" rel="noopener noreferrer">Star on GitHub</a></li>
-    </ul>
   </nav>
+
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <div>
+        <h1>ISO 42001, explained in pictures</h1>
+        <p class="lede">Free cards and plain-English guides to the AI management system standard. Some are professional. Some have an octopus.</p>
+        <div class="header-actions">
+          <a class="btn" href="topics/iso-42001-overview.html">Start with the overview</a>
+          <a class="btn secondary" href="#gallery-filters">Browse the cards</a>
+        </div>
+      </div>
+      <div class="fan">
+        <a href="topics/clause-05-leadership.html"><img src="cards/thumbnails/iso-42001-clause-05-leadership-professional-simple-memory-card.webp" alt="Clause 5: Leadership, professional memory card" width="600" height="800"></a>
+        <a href="topics/clause-09-performance-evaluation.html"><img src="cards/thumbnails/iso-42001-clause-09-performance-evaluation-humorous-simple-memory-card.webp" alt="Clause 9: Performance Evaluation, humorous memory card" width="600" height="800"></a>
+        <a href="topics/clause-07-support.html"><img src="cards/thumbnails/iso-42001-clause-07-support-humorous-simple-memory-card.webp" alt="Clause 7: Support, humorous memory card" width="600" height="800"></a>
+        <a href="topics/clause-08-operation.html"><img src="cards/thumbnails/iso-42001-clause-08-operation-humorous-simple-memory-card.webp" alt="Clause 8: Operation, humorous memory card" width="600" height="800"></a>
+        <a href="topics/clause-06-planning.html"><img src="cards/thumbnails/iso-42001-clause-06-planning-professional-simple-memory-card.webp" alt="Clause 6: Planning, professional memory card" width="600" height="849"></a>
+      </div>
+    </div>
+  </header>
 
   <form class="toolbar" id="gallery-filters" role="search" aria-label="Search and filter cards">
     <div class="toolbar-row">
@@ -2603,15 +2598,46 @@
     </p>
   </main>
 
-  <footer>
-    <p>ISO 42001 Visual Library by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="noopener noreferrer">Nelson Ambrose</a></p>
-    <p>Licensed under the <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer">MIT Licence</a>. Free to use, share, or adapt, including commercially. Keep the copyright notice and licence text with copies. ISO/IEC 42001 text remains copyright of ISO.</p>
-    <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
-    <p>Last updated: <time datetime="2026-12-27">27 December 2026</time></p>
-    <p style="margin-top: 1rem">
-      <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library" rel="noopener noreferrer">View on GitHub</a> ·
-      <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md" rel="noopener noreferrer">Licence</a>
-    </p>
+  <section class="kinds" id="how-the-library-works">
+    <div class="wrap">
+      <h2>How the library works</h2>
+      <div class="kinds-grid">
+        <div>
+          <img src="cards/thumbnails/iso-42001-clause-06-planning-professional-infographic.webp" alt="" width="600" height="900" loading="lazy" decoding="async">
+          <h3>Professional cards</h3>
+          <p>Structured explanations of ISO/IEC 42001 concepts for learning and reference.</p>
+        </div>
+        <div>
+          <img src="cards/thumbnails/iso-42001-clause-06-planning-humorous-infographic.webp" alt="" width="600" height="900" loading="lazy" decoding="async">
+          <h3>Humorous cards</h3>
+          <p>Satire, exaggeration, fictional characters and absurd situations make governance concepts memorable. Creative licence is intentional. If you remember the joke, you should remember the lesson behind it.</p>
+        </div>
+        <div>
+          <img src="cards/thumbnails/iso-42001-clause-06-planning-humorous-simple-memory-card.webp" alt="" width="600" height="800" loading="lazy" decoding="async">
+          <h3>Memory cards</h3>
+          <p>Keywords and visual associations to help you recall the central idea of each clause.</p>
+        </div>
+      </div>
+      <p>The library has <strong>80 current cards</strong>, plus 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, with 32 written reference notes. For exact wording, numbering and requirements, consult the official ISO/IEC 42001 standard.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="topics/index.html">All topic guides</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#memory-cards">Memory cards</a></li>
+        <li><a href="#annex-a-domains">Annex A domains</a></li>
+        <li><a href="#expanded-cards">Expanded humorous cards</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#recent">Recent updates</a></li>
+        <li><a href="https://github.com/nelsambrose/ISO-42001-Visual-Library">GitHub</a></li>
+      </ul>
+      <p>Made by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="noopener noreferrer">Nelson Ambrose</a>. Free to use, share, or adapt, including commercially, under the <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer">MIT Licence</a>. Keep the copyright notice and <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md" rel="noopener noreferrer">licence text</a> with copies. ISO/IEC 42001 text remains copyright of ISO.</p>
+      <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
+      <p>Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+    </div>
   </footer>
 
   <button type="button" class="back-to-top hidden" id="back-to-top" aria-label="Back to top">Top</button>

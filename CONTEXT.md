@@ -74,6 +74,7 @@ ISO-42001-Visual-Library/
 ├── CONTEXT.md
 ├── index.html
 ├── sitemap.xml
+├── fonts/ (headline font for the gallery, with its licence)
 ├── topics/ (generated web page per topic, plus social/ preview images)
 │
 └── cards/
