@@ -315,7 +315,7 @@ label();b.addEventListener("click",function(){d.dataset.theme=d.dataset.theme===
 </script>"""
 
 
-def shell(slug, title, heading, description, crumbs, content, schema, image):
+def shell(slug, title, heading, description, crumbs, content, schema, image, size=(1200, 630)):
     url = SITE + "topics/" + ("" if slug == "index" else slug + ".html")
     social = SITE + image
     trail = [("Gallery", "../index.html", SITE)] + crumbs
@@ -344,8 +344,8 @@ def shell(slug, title, heading, description, crumbs, content, schema, image):
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{social}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{size[0]}">
+<meta property="og:image:height" content="{size[1]}">
 <meta property="og:site_name" content="ISO 42001 Visual Library">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
@@ -439,7 +439,7 @@ def hub_page():
         items = "".join(f'<li><a href="{p[0]}.html">{esc(p[3])}</a></li>' for p in pages)
         parts.append(f'<section class="more"><h2>{esc(section)}</h2><ul>{items}</ul></section>')
     content = f'<h1>ISO 42001 Topics</h1>\n<p class="lede">{esc(HUB_DESCRIPTION)}</p>\n' + "\n".join(parts)
-    return shell("index", "ISO 42001 Topics: Clauses, Controls and Audit Guides", "ISO 42001 Topics", HUB_DESCRIPTION, [], content, None, "cards/banner/iso-42001-visual-library-banner.jpg")
+    return shell("index", "ISO 42001 Topics: Clauses, Controls and Audit Guides", "ISO 42001 Topics", HUB_DESCRIPTION, [], content, None, "cards/banner/iso-42001-visual-library-banner.jpg", (1500, 680))
 
 
 def sitemap(entries):

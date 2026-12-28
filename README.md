@@ -113,33 +113,33 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
 
 ### 🧭 Start here
 
-1. **[ISO 42001 Overview](#iso-42001-overview)**: start with the main ideas, then read the [overview note](cards/reference/overview.md) for the Plan–Do–Check–Act cycle, Clauses 4 to 10 and Annex A.
+1. **[ISO 42001 Overview](#iso-42001-overview)**: start with the main ideas, then read the [overview guide](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-overview.html) for the Plan–Do–Check–Act cycle, Clauses 4 to 10 and Annex A.
 2. **[Clause memory cards](#iso-42001-clause-memory-cards)**: lock in the clause numbers and their keywords before going deeper. Five minutes here saves a lot of confusion later.
 
 ### 📋 The mandatory clauses (4–10)
 
-3. [Clause 4: Context of the Organisation](cards/reference/clause-04-context-of-the-organisation.md): who is affected by your AI, what pressures shape it, and where the AIMS boundary sits.
-4. [Clause 5: Leadership](cards/reference/clause-05-leadership.md): the AI policy, assigned accountability, and top management commitment.
-5. [Clause 6: Planning](cards/reference/clause-06-planning.md): AI risk assessment, AI system impact assessment, and measurable objectives.
-6. [Clause 7: Support](cards/reference/clause-07-support.md): competence, awareness, communication, and documented information.
-7. [Clause 8: Operation](cards/reference/clause-08-operation.md): running the processes and retaining the evidence that they ran.
-8. [Clause 9: Performance Evaluation](cards/reference/clause-09-performance-evaluation.md): monitoring, internal audit, and management review.
-9. [Clause 10: Improvement](cards/reference/clause-10-improvement.md): nonconformities, corrective action, and continual improvement.
+3. [Clause 4: Context of the Organisation](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-04-context-of-the-organisation.html): who is affected by your AI, what pressures shape it, and where the AIMS boundary sits.
+4. [Clause 5: Leadership](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-05-leadership.html): the AI policy, assigned accountability, and top management commitment.
+5. [Clause 6: Planning](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-06-planning.html): AI risk assessment, AI system impact assessment, and measurable objectives.
+6. [Clause 7: Support](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-07-support.html): competence, awareness, communication, and documented information.
+7. [Clause 8: Operation](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-08-operation.html): running the processes and retaining the evidence that they ran.
+8. [Clause 9: Performance Evaluation](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-09-performance-evaluation.html): monitoring, internal audit, and management review.
+9. [Clause 10: Improvement](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-10-improvement.html): nonconformities, corrective action, and continual improvement.
 
 ### 🗂️ Annex A controls
 
 10. [Annex A domain overview](#iso-42001-annex-a-domain-cards): how Governance, Organisation, Operation, and Relationships divide the control set.
-11. [A.2 Policies Related to AI](cards/annex-a/reference/control/a-02-policies-related-to-ai.md): the anchor document auditors ask for first.
-12. [A.5 Assessing Impacts of AI Systems](cards/annex-a/reference/control/a-05-assessing-impacts-of-ai-systems.md): impact assessment, and why it is not the same as risk assessment.
-13. [A.6 AI System Life Cycle](cards/annex-a/reference/control/a-06-ai-system-life-cycle.md): governance built into how systems are made.
-14. [A.7 Data for AI Systems](cards/annex-a/reference/control/a-07-data-for-ai-systems.md): quality and provenance, a frequent focus of audit attention.
+11. [A.2 Policies Related to AI](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-02-policies-related-to-ai.html): the anchor document auditors ask for first.
+12. [A.5 Assessing Impacts of AI Systems](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-05-assessing-impacts-of-ai-systems.html): impact assessment, and why it is not the same as risk assessment.
+13. [A.6 AI System Life Cycle](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-06-ai-system-life-cycle.html): governance built into how systems are made.
+14. [A.7 Data for AI Systems](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-07-data-for-ai-systems.html): quality and provenance, a frequent focus of audit attention.
 15. [The nine Annex A control groups, A.2 to A.10](#iso-42001-annex-a-control-cards), covering all 38 individual controls, with cards and reference notes.
 
 ### 🎓 Getting audit-ready
 
-16. [What an auditor actually looks for](cards/audit/reference/audit-01-what-an-auditor-actually-looks-for.md): what gets verified, and how.
-17. [Evidence vs good intentions](cards/audit/reference/audit-02-evidence-vs-good-intentions.md): the single largest source of audit findings.
-18. [Common audit failure modes across Annex A](cards/audit/reference/audit-04-common-audit-failure-modes-across-annex-a.md): the patterns that repeat across organisations.
+16. [What an auditor actually looks for](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-01-what-an-auditor-looks-for.html): what gets verified, and how.
+17. [Evidence vs good intentions](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-02-evidence-vs-good-intentions.html): the single largest source of audit findings.
+18. [Common audit failure modes across Annex A](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-04-common-failure-modes.html): the patterns that repeat across organisations.
 
 ### 🧠 Six teaching themes
 
@@ -181,7 +181,7 @@ New to ISO 42001? Work through the library in this order. Each step assumes the 
   <sub><a href="cards/funny/iso-42001-ai-management-system-overview-humorous-infographic.png">Humorous version ↗</a></sub>
 </p>
 
-These cards introduce the AI management system. The [overview note](cards/reference/overview.md) explains how Clauses 4 to 10 and Annex A fit together. Annex A is normative. Organisations must consider its controls, select those needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability.
+These cards introduce the AI management system. The [overview guide](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-overview.html) explains how Clauses 4 to 10 and Annex A fit together. Annex A is normative. Organisations must consider its controls, select those needed to treat AI risks, and justify inclusions and exclusions in the Statement of Applicability.
 
 ### ISO 42001 Clause Memory Cards
 

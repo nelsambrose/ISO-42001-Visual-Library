@@ -14,6 +14,7 @@ Cards in development:
 
 ### Changed
 
+- Gallery links to the topic guides now name each topic, and the README learning path opens the web guides.
 - Topic pages now give search engines the creator and licence of each card, and pages allow large image previews. The README opens with a clearer summary and links to the topic guides, and the sitemap no longer holds image tags that Google ignores.
 - Clauses 4 to 10 now sit in one row that you swipe sideways, with a button for each clause.
 - Expanded humorous cards now sit two to a row on wider screens.
