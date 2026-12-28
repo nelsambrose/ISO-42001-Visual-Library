@@ -3031,13 +3031,18 @@
 
       function openLightbox(card, updateHash) {
         const list = visibleCards();
-        const position = list.indexOf(card);
+        let position = list.indexOf(card);
+        if (position < 0) {
+          // A swipe row can hide a card that is also shown in another section.
+          position = list.findIndex((item) => item.dataset.png === card.dataset.png);
+          card = list[position] || card;
+        }
         currentIndex = Math.max(0, position);
         lastFocus = card.querySelector(".card-open") || document.activeElement;
         lightbox.hidden = false;
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
-        showCard(position < 0 ? card : list[position], updateHash);
+        showCard(card, updateHash);
         document.getElementById("lightbox-close").focus();
       }
 
