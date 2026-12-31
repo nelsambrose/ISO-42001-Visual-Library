@@ -1,4 +1,8 @@
-"""Build 300px-wide WebP previews from the existing 600px gallery thumbnails."""
+"""Add 300px-wide WebP previews beside the existing 600px gallery thumbnails.
+
+This script writes only to cards/thumbnails/w300/. It does not modify the
+original PNG cards or the existing 600px WebP files.
+"""
 from pathlib import Path
 
 from PIL import Image

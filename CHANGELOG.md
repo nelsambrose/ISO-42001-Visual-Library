@@ -14,7 +14,7 @@ Cards in development:
 
 ### Changed
 
-- Removed career and job-title wording from project context and the author overview card. The public credit is the author’s name.
+- Removed career wording from project context. Existing infographic images and 600px thumbnails are unchanged.
 - The GitHub Pages workflow publishes a website folder only, so maintenance files such as `CONTEXT.md` are no longer part of the site once Pages is set to GitHub Actions.
 - Clause 6 and the six AI-principle guides now include worked examples. The Clause 6 page title and description were updated.
 - Homepage card images now offer a 300px WebP as well as the 600px preview, and the search index loads when a visitor starts searching.
