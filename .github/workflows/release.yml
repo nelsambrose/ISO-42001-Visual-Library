@@ -1,0 +1,39 @@
+# Build the 1.0 download ZIPs and attach them to the GitHub release.
+# After this workflow is on main, create and push the tag:
+#   git tag v1.0
+#   git push origin v1.0
+name: Release downloads
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and attach release ZIPs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Build the release ZIP files
+        run: python3 scripts/build_release_zips.py
+
+      - name: Create or update the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          TITLE="ISO 42001 Visual Library 1.0 - 80 infographics and cheat sheets"
+          if [ "$TAG" != "v1.0" ]; then
+            TITLE="ISO 42001 Visual Library ${TAG#v}"
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.zip --clobber
+          else
+            gh release create "$TAG" dist/*.zip --title "$TITLE" --notes "Current cards, plus a smaller Clause and Annex A pack. MIT licensed."
+          fi

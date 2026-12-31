@@ -60,7 +60,7 @@
       "inLanguage": "en-GB",
       "isAccessibleForFree": true,
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-31",
       "license": "https://opensource.org/licenses/MIT",
       "about": "ISO/IEC 42001:2023",
       "image": [
@@ -191,9 +191,18 @@ footer a{color:#90caf9}
 <ul><li>Privacy impact assessments completed for AI systems handling personal data</li><li>Data governance policies referencing AI-specific privacy requirements</li><li>Records of data minimisation decisions during AI system design</li><li>Evidence of anonymisation or pseudonymisation techniques applied</li><li>Supplier data processing agreements covering AI use of personal data</li></ul>
 <h2 id="how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</h2>
 <p>This illustrative mapping connects C.2.7 (privacy) in informative Annex C with Annex A controls A.5.4 and A.7.3. Consider the impact of using personal information and record how the data was obtained and selected. Select controls through the organisation’s risk treatment process.</p>
+<h2 id="example-ai-privacy-in-a-lending-decision">Example: AI privacy in a lending decision</h2>
+<p>A lender wants to improve a loan model by adding open-banking transaction feeds and notes from previous customer calls. The project brief says the extra data will “make decisions more accurate”. It does not say which fields are needed, how long they will be kept, or whether call notes contain health information that applicants never expected to be used for credit scoring.</p>
+<p>The privacy review starts with purpose. The lending decision needs income stability, existing commitments and signs of repayment difficulty. It does not need merchant names from grocery shops, location traces, or free-text notes about a customer’s family circumstances. The data set is cut back to derived features, such as income regularity, rather than raw transaction descriptions. Call notes are excluded unless a separate, documented purpose and a lawful basis are agreed. The impact assessment records the risk that detailed spending data could reveal health, religion or relationships.</p>
+<p>Access is limited to the model team and the underwriters who need a summary, not the raw feed. The supplier contract bars the vendor from reusing the bank’s customer data to train a general model. Retention is tied to the lending purpose and the complaint window, not to an open-ended “keep it in case the model needs retraining” rule. A deletion job is tested on a sample of closed applications.</p>
+<p>After launch, a customer asks what data was used. Staff can show the categories, the source, and the fact that raw transactions are not displayed to branch staff. A later check finds that a test environment still holds a full extract of live feeds. That copy is deleted, the test process is changed, and the incident is logged. Privacy for this system is the set of choices about collection, use, sharing and deletion, supported by records. A privacy notice on the website is only the public face of those choices.</p>
+<p>The same limits apply when the model is retrained. Only the approved features are exported, the extract is logged, and the copy is deleted when the training run ends. Staff cannot download a wider feed “just for analysis” without a new review. If a customer asks for access or deletion, the owner can find the derived features and the decision record without searching personal drives. Privacy then survives contact with everyday operations, including testing, retraining and customer requests.</p>
+<p>This example is a teaching illustration. It is not a required ISO 42001 method and not legal advice on data protection.</p>
+<h2 id="audit-questions">Audit questions</h2>
+<ul><li>Which personal data does this AI system use, and why is each category needed for the stated purpose?</li><li>Where could sensitive information be inferred, and what limits stop that data from being collected or reused?</li><li>How are supplier use, retention, access and deletion evidenced for live data and test copies?</li></ul>
 <p class="source">This guide explains ISO/IEC 42001:2023 in the author's own words. For exact wording and requirements, consult the official standard. The humorous cards exaggerate on purpose, to help you remember the idea. The <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/cards/ai-principles/reference/iso-42001-ai-principles-principle-05-privacy.md">source note</a> is on GitHub.</p>
 </article>
-<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li><li><a href="#example-ai-privacy-in-a-lending-decision">Example: AI privacy in a lending decision</a></li><li><a href="#audit-questions">Audit questions</a></li></ul></nav>
 </div>
 <nav class="pager" aria-label="Previous and next topic"><a class="prev" href="ai-theme-human-oversight.html"><span>Previous</span>Human oversight</a><a class="next" href="ai-theme-safety-and-reliability.html"><span>Next</span>Safety and reliability</a></nav>
 <nav class="more" aria-labelledby="more-title"><h2 id="more-title">More: Responsible AI themes</h2><ul><li><a href="ai-theme-fairness.html">Fairness</a></li><li><a href="ai-theme-transparency.html">Transparency</a></li><li><a href="ai-theme-accountability.html">Accountability</a></li><li><a href="ai-theme-human-oversight.html">Human oversight</a></li><li><a href="ai-theme-safety-and-reliability.html">Safety and reliability</a></li></ul></nav>
@@ -201,7 +210,7 @@ footer a{color:#90caf9}
 <footer>
 <p>ISO 42001 Visual Library by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="author">Nelson Ambrose</a>. <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md">MIT Licence</a>. ISO/IEC 42001 text remains copyright of ISO.</p>
 <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
-<p>Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+<p>Last updated: <time datetime="2026-12-31">31 December 2026</time></p>
 </footer>
 <script>
 (function(){var b=document.getElementById("theme-toggle"),d=document.documentElement;

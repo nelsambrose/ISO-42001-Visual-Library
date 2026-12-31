@@ -153,6 +153,14 @@ AI governance changes can introduce new risks if they are rushed, unclear or poo
 
 ---
 
+## Example: planning AI risk treatment for a loan-decision tool
+
+A lender plans to use a model to recommend personal-loan decisions. Clause 6 work starts before the tool is switched on. The team records the intended use, the people who could be harmed by a wrong decline, and the opportunities, such as more consistent files for underwriters. The AI risk assessment looks at risks to the organisation’s objectives: unfair outcomes, weak supplier evidence, staff treating the score as final, and a data feed that can fail quietly. The AI system impact assessment looks outward, at applicants who may lose access to credit or wait longer for a human review.
+
+Risk treatment then selects controls. The Statement of Applicability includes data quality, human oversight of adverse recommendations, supplier duties and incident logging, and it explains why a control that does not fit this use is excluded. An AI objective is set in measurable form: every in-scope loan product has a current risk assessment and a named owner before the next release. Planning of changes covers the later decision to add open-banking data, because that change alters both privacy risk and the impact on applicants.
+
+This example is a teaching illustration, not a required method and not legal or certification advice.
+
 ## Common audit questions
 
 - How does the organisation identify and assess AI-related risks and opportunities?

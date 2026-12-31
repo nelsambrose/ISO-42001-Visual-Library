@@ -1,0 +1,51 @@
+# Publish only the website files. After this workflow is on main, set
+# Settings → Pages → Build and deployment → Source to GitHub Actions.
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Build and deploy the website
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Build the website folder
+        run: python3 scripts/build_site.py
+
+      - name: Confirm maintenance files are not published
+        run: |
+          test ! -e _site/CONTEXT.md
+          test ! -e _site/CHANGELOG.md
+          test ! -e _site/README.md
+          test -e _site/index.html
+          test -e _site/sitemap.xml
+          test -e _site/google8905d2884f092bf4.html
+          test -e _site/topics/index.html
+
+      - name: Upload the Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

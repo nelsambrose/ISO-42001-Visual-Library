@@ -60,7 +60,7 @@
       "inLanguage": "en-GB",
       "isAccessibleForFree": true,
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-31",
       "license": "https://opensource.org/licenses/MIT",
       "about": "ISO/IEC 42001:2023",
       "image": [
@@ -191,9 +191,18 @@ footer a{color:#90caf9}
 <ul><li>Test plans and results covering safety and reliability scenarios</li><li>Production monitoring reports with performance metrics</li><li>Incident records for AI system failures and corrective actions taken</li><li>AI system specifications including defined safety thresholds</li><li>Management review records addressing AI system reliability</li></ul>
 <h2 id="how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</h2>
 <p>This illustrative mapping connects C.2.9 (safety) and C.2.8 (robustness) in informative Annex C with Annex A controls A.6.2.4 and A.6.2.6. Test performance under changing conditions and monitor the system in use. Robustness is one aspect of reliability. Select controls through the organisation’s risk treatment process.</p>
+<h2 id="example-ai-safety-and-reliability-in-a-lending-decision">Example: AI safety and reliability in a lending decision</h2>
+<p>A lender deploys a model that recommends loan affordability. In testing, the model performed well on last year’s applications. Two months after launch, a change in how overtime pay is recorded in the HR feed causes many applicants to appear to have lower income. The model does not crash. It keeps producing scores, and the origination system keeps declining people. A silent failure is more dangerous here than an outage, because staff trust a number that is no longer based on the intended input.</p>
+<p>The reliability plan treats that risk as a design issue. Before release, testers check ordinary cases, missing fields, extreme incomes, and a sudden change in the format of the income feed. They record the expected behaviour: if a required field is missing or outside the trained range, the case must leave the automated path and go to a person. The acceptance criteria include a maximum decline rate change after a known data incident. Production monitoring then watches input completeness, score distribution, decline rate and complaint volume, not only server uptime.</p>
+<p>When the overtime defect appears, the decline rate jumps within a day. The duty manager follows the incident procedure, switches off automated declines, and restores the previous rule set. Affected applications are reopened. The root-cause review finds that the interface test used a frozen sample and never checked the live HR feed after a payroll change. The corrective action adds a contract test on that feed and a daily comparison between expected and received fields.</p>
+<p>Reliability also covers recovery. The team rehearses the fallback once a quarter: who notices, who stops the model, how customers are told, and how decisions made during the fault are reviewed. A system that is accurate on a quiet test set but cannot fail safely in production is not reliable enough for lending. Safety here means preventing avoidable harm when the world, the data or the model behaves differently from the day of approval.</p>
+<p>Change control is part of the same reliability picture. A vendor patch, a new product threshold or a payroll-system upgrade is treated as a reason to re-check the model, not as routine maintenance that can skip testing. The release record names the version, the tests run, the person who accepted the residual risk, and the monitoring that will watch the first days in production. If those first days show an unexpected shift, the fallback is already agreed, so staff do not invent a response while applications are still being declined.</p>
+<p>This example is a teaching illustration. It is not a required ISO 42001 method and not legal advice on creditworthiness assessments.</p>
+<h2 id="audit-questions">Audit questions</h2>
+<ul><li>What happens when inputs are missing, late or outside the range used in testing?</li><li>Which production measures would reveal a silent failure, and who reviews them?</li><li>When was the fallback or stop procedure last tested, and were affected decisions identified and corrected?</li></ul>
 <p class="source">This guide explains ISO/IEC 42001:2023 in the author's own words. For exact wording and requirements, consult the official standard. The humorous cards exaggerate on purpose, to help you remember the idea. The <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/cards/ai-principles/reference/iso-42001-ai-principles-principle-06-safety-and-reliability.md">source note</a> is on GitHub.</p>
 </article>
-<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li><li><a href="#example-ai-safety-and-reliability-in-a-lending-decision">Example: AI safety and reliability in a lending decision</a></li><li><a href="#audit-questions">Audit questions</a></li></ul></nav>
 </div>
 <nav class="pager" aria-label="Previous and next topic"><a class="prev" href="ai-theme-privacy.html"><span>Previous</span>Privacy</a></nav>
 <nav class="more" aria-labelledby="more-title"><h2 id="more-title">More: Responsible AI themes</h2><ul><li><a href="ai-theme-fairness.html">Fairness</a></li><li><a href="ai-theme-transparency.html">Transparency</a></li><li><a href="ai-theme-accountability.html">Accountability</a></li><li><a href="ai-theme-human-oversight.html">Human oversight</a></li><li><a href="ai-theme-privacy.html">Privacy</a></li></ul></nav>
@@ -201,7 +210,7 @@ footer a{color:#90caf9}
 <footer>
 <p>ISO 42001 Visual Library by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="author">Nelson Ambrose</a>. <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md">MIT Licence</a>. ISO/IEC 42001 text remains copyright of ISO.</p>
 <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
-<p>Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+<p>Last updated: <time datetime="2026-12-31">31 December 2026</time></p>
 </footer>
 <script>
 (function(){var b=document.getElementById("theme-toggle"),d=document.documentElement;

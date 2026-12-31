@@ -10,12 +10,21 @@ from PIL import Image, ImageDraw, ImageFont
 
 import build_topic_pages as pages
 
-FONTS = Path("/usr/share/fonts/opentype/inter")
+FONT_DIRS = [
+    Path("/usr/share/fonts/opentype/inter"),
+    Path("/usr/share/fonts/truetype/macos"),
+]
 WIDTH, HEIGHT, MARGIN = 1200, 630, 48
 
 
 def font(name, size):
-    return ImageFont.truetype(str(FONTS / f"Inter-{name}.otf"), size)
+    candidates = [directory / f"Inter-{name}.otf" for directory in FONT_DIRS] + [
+        directory / f"Inter-{name}.ttf" for directory in FONT_DIRS
+    ]
+    for path in candidates:
+        if path.exists():
+            return ImageFont.truetype(str(path), size)
+    raise SystemExit("Inter font not found")
 
 
 def wrap(draw, text, face, width):
@@ -71,4 +80,12 @@ if __name__ == "__main__":
     cards = pages.gallery_cards()
     for _, slug, note, heading, _, _ in pages.PAGES:
         if len(sys.argv) == 1 or slug in sys.argv[1:]:
-            build(slug, heading, cards[note] if note else cards["annex-overview"])
+            images = cards.get(note, []) if note else cards["annex-overview"]
+            if not images and slug in pages.RELATED_NOTES:
+                seen = set()
+                for related in pages.RELATED_NOTES[slug]:
+                    for card in cards.get(related, []):
+                        if card["png"] not in seen:
+                            images.append(card)
+                            seen.add(card["png"])
+            build(slug, heading, images)

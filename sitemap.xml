@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
 
@@ -279,40 +279,41 @@
   </url>
 
   <!-- Topic pages: start -->
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-overview.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-controls.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-04-context-of-the-organisation.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-05-leadership.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-06-planning.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-07-support.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-08-operation.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-09-performance-evaluation.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-10-improvement.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-02-policies-related-to-ai.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-03-internal-organisation.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-04-resources-for-ai-systems.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-05-assessing-impacts-of-ai-systems.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-06-ai-system-life-cycle.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-07-data-for-ai-systems.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-08-information-for-interested-parties.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-09-use-of-ai-systems.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-10-third-party-and-customer-relationships.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-governance-domain.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-organisation-domain.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-operation-domain.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-relationships-domain.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-01-what-an-auditor-looks-for.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-02-evidence-vs-good-intentions.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-03-strong-vs-weak-evidence.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-04-common-failure-modes.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-05-talking-about-controls.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-fairness.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-transparency.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-accountability.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-human-oversight.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-privacy.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-safety-and-reliability.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-overview.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-controls.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-and-the-eu-ai-act.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-04-context-of-the-organisation.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-05-leadership.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-06-planning.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-07-support.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-08-operation.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-09-performance-evaluation.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/clause-10-improvement.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-02-policies-related-to-ai.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-03-internal-organisation.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-04-resources-for-ai-systems.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-05-assessing-impacts-of-ai-systems.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-06-ai-system-life-cycle.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-07-data-for-ai-systems.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-08-information-for-interested-parties.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-09-use-of-ai-systems.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-10-third-party-and-customer-relationships.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-governance-domain.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-organisation-domain.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-operation-domain.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-relationships-domain.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-01-what-an-auditor-looks-for.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-02-evidence-vs-good-intentions.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-03-strong-vs-weak-evidence.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-04-common-failure-modes.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/audit-05-talking-about-controls.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-fairness.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-transparency.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-accountability.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-human-oversight.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-privacy.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/ai-theme-safety-and-reliability.html</loc><lastmod>2026-12-31</lastmod></url>
   <!-- Topic pages: end -->
 
 </urlset>
