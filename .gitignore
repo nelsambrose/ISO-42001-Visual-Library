@@ -1,2 +1,6 @@
 .claude/
 CLAUDE.md
+_site/
+dist/
+__pycache__/
+*.pyc

@@ -15,8 +15,8 @@ OUT = ROOT / "topics"
 SITE = "https://nelsambrose.github.io/ISO-42001-Visual-Library/"
 REPO = "https://github.com/nelsambrose/ISO-42001-Visual-Library"
 PUBLISHED = "2026-12-28"
-UPDATED = "2026-12-28"  # Change when topic page content changes.
-UPDATED_TEXT = "28 December 2026"
+UPDATED = "2026-12-31"  # Change when topic page content changes.
+UPDATED_TEXT = "31 December 2026"
 START, END = "<!-- Topic pages: start -->", "<!-- Topic pages: end -->"
 
 R, C, D = "cards/reference/", "cards/annex-a/reference/control/", "cards/annex-a/reference/domain/"
@@ -29,14 +29,16 @@ SECTIONS = [
          "What ISO/IEC 42001 is, who it is for, how Clauses 4 to 10 and Annex A fit together, and what an AI management system does. With free infographics."),
         ("annex-a-controls", None, "ISO 42001 Annex A Controls: The Full List", "All 38 Annex A controls",
          "All 38 ISO 42001 Annex A controls in nine groups, A.2 to A.10, with a plain-English guide and a free infographic for each group."),
+        ("iso-42001-and-the-eu-ai-act", R + "iso-42001-and-the-eu-ai-act.md", "ISO 42001 and the EU AI Act", "ISO 42001 and the EU AI Act",
+         "How ISO/IEC 42001 relates to the EU AI Act: a visual guide to AI governance, risk management, human oversight and documentation requirements."),
     ]),
     ("Clauses 4 to 10", [
         ("clause-04-context-of-the-organisation", R + "clause-04-context-of-the-organisation.md", "ISO 42001 Clause 4: Context of the Organisation", "Clause 4: Context of the Organisation",
          "ISO 42001 Clause 4 in plain English: internal and external issues, interested parties and the scope of your AI management system. With audit questions."),
         ("clause-05-leadership", R + "clause-05-leadership.md", "ISO 42001 Clause 5: Leadership", "Clause 5: Leadership",
          "ISO 42001 Clause 5 in plain English: leadership commitment, the AI policy, and roles and responsibilities. With audit questions and free infographics."),
-        ("clause-06-planning", R + "clause-06-planning.md", "ISO 42001 Clause 6: Planning", "Clause 6: Planning",
-         "ISO 42001 Clause 6 in plain English: AI risk assessment, risk treatment, the Statement of Applicability, impact assessment and AI objectives."),
+        ("clause-06-planning", R + "clause-06-planning.md", "ISO 42001 Clause 6: Planning and AI Risk Guide", "Clause 6: Planning",
+         "ISO 42001 Clause 6 explained in plain English: AI risk assessment, risk treatment, the Statement of Applicability and AI objectives, with examples for auditors."),
         ("clause-07-support", R + "clause-07-support.md", "ISO 42001 Clause 7: Support", "Clause 7: Support",
          "ISO 42001 Clause 7 in plain English: resources, competence, awareness, communication and documented information. With audit questions."),
         ("clause-08-operation", R + "clause-08-operation.md", "ISO 42001 Clause 8: Operation", "Clause 8: Operation",
@@ -105,6 +107,20 @@ SECTIONS = [
 ]
 PAGES = [(section, *page) for section, pages in SECTIONS for page in pages]
 HUB_DESCRIPTION = "Plain-English guides to ISO/IEC 42001: Clauses 4 to 10, all nine Annex A control groups, audit readiness and responsible AI themes. Free, with infographics."
+# HTML titles that should not use the default "heading | Visual Guide" pattern.
+TITLES = {
+    "clause-06-planning": "ISO 42001 Clause 6: Planning and AI Risk Guide",
+    "iso-42001-and-the-eu-ai-act": "ISO 42001 and the EU AI Act: Visual Guide",
+}
+# Pages without their own gallery cards reuse cards from related notes.
+RELATED_NOTES = {
+    "iso-42001-and-the-eu-ai-act": [
+        R + "clause-06-planning.md",
+        C + "a-05-assessing-impacts-of-ai-systems.md",
+        C + "a-08-information-for-interested-parties.md",
+        P + "04-human-oversight.md",
+    ],
+}
 
 # Sections written for people making cards, not for readers.
 DROP = {"Notes for visual treatment"}
@@ -317,6 +333,7 @@ label();b.addEventListener("click",function(){d.dataset.theme=d.dataset.theme===
 
 def shell(slug, title, heading, description, crumbs, content, schema, image, size=(1200, 630)):
     url = SITE + "topics/" + ("" if slug == "index" else slug + ".html")
+    page_title = title
     social = SITE + image
     trail = [("Gallery", "../index.html", SITE)] + crumbs
     nav = "".join(f'<li><a href="{href}">{esc(name)}</a></li>' for name, href, _ in trail)
@@ -333,7 +350,7 @@ def shell(slug, title, heading, description, crumbs, content, schema, image, siz
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{esc(title)}</title>
+<title>{esc(page_title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="author" content="Nelson Ambrose">
 <meta name="robots" content="max-image-preview:large">
@@ -385,6 +402,13 @@ def topic_page(index, cards):
     section, slug, note, heading, short, description = PAGES[index]
     body, toc = render(note_lines(note)) if note else controls_body()
     images = cards.get(note, []) if note else cards["annex-overview"]
+    if not images and slug in RELATED_NOTES:
+        seen = set()
+        for related in RELATED_NOTES[slug]:
+            for card in cards.get(related, []):
+                if card["png"] not in seen:
+                    images.append(card)
+                    seen.add(card["png"])
     images = sorted(images, key=lambda card: "/simple/" in card["png"])  # Full infographics first.
     if not images:
         raise SystemExit(f"No gallery cards found for {slug}")
@@ -407,7 +431,7 @@ def topic_page(index, cards):
 <div class="layout">
 <article>
 {body}
-<p class="source">This guide explains ISO/IEC 42001:2023 in the author's own words. For exact wording and requirements, consult the official standard. The humorous cards exaggerate on purpose, to help you remember the idea.{source}</p>
+<p class="source">{("This guide is a study aid. It is not legal advice, and it is not a substitute for the official ISO/IEC 42001 standard or the official EU AI Act text." if slug == "iso-42001-and-the-eu-ai-act" else "This guide explains ISO/IEC 42001:2023 in the author's own words. For exact wording and requirements, consult the official standard. The humorous cards exaggerate on purpose, to help you remember the idea.")}{source}</p>
 </article>
 <nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul>{contents}</ul></nav>
 </div>
@@ -418,7 +442,7 @@ def topic_page(index, cards):
     schema = [{
         "@type": ["Article", "LearningResource"], "headline": heading, "description": description,
         "url": url, "mainEntityOfPage": url, "inLanguage": "en-GB", "isAccessibleForFree": True,
-        "datePublished": PUBLISHED, "dateModified": UPDATED, "license": "https://opensource.org/licenses/MIT",
+        "datePublished": UPDATED if slug == "iso-42001-and-the-eu-ai-act" else PUBLISHED, "dateModified": UPDATED, "license": "https://opensource.org/licenses/MIT",
         "about": "ISO/IEC 42001:2023", "image": [SITE + c["png"] for c in images],
         "author": author,
     }]
@@ -430,7 +454,7 @@ def topic_page(index, cards):
         "copyrightNotice": "Copyright (c) 2026 Nelson Ambrose",
     } for c in images]
     crumbs = [("Topics", "index.html", SITE + "topics/")]
-    return shell(slug, f"{heading} | Visual Guide", heading, description, crumbs, content, schema, f"topics/social/{slug}.jpg"), images
+    return shell(slug, TITLES.get(slug, f"{heading} | Visual Guide"), heading, description, crumbs, content, schema, f"topics/social/{slug}.jpg"), images
 
 
 def hub_page():

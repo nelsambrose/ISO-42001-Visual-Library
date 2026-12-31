@@ -24,7 +24,11 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/annex-a-controls.html"><b>✅ All 38 Annex A controls</b></a>
   <br>
-  <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/archive/refs/heads/main.zip"><b>⬇️ Download the library, including the archive (ZIP)</b></a> <sub>(~220 MB)</sub>
+  <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/releases/download/v1.0/iso-42001-visual-library-1.0-current-cards.zip"><b>⬇️ Download the 80 current cards (ZIP)</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/releases/download/v1.0/iso-42001-visual-library-1.0-clause-and-annex-a.zip"><b>⬇️ Clause and Annex A cards (ZIP)</b></a>
+  <br>
+  <sub>These files are attached to the <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/releases/tag/v1.0">v1.0 release</a>. The current-cards pack leaves out the archive, expanded variants and author card.</sub>
 </p>
 
 > [!TIP]
@@ -38,7 +42,7 @@
 >
 > If you find them useful, consider leaving a ⭐. It helps others find the library too.
 >
-> **80 current cards and 32 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, and the six AI Principles. The repository also holds 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 102 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
+> **80 current cards and 33 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, the six AI Principles, and ISO 42001 and the EU AI Act. The repository also holds 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 102 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
 <br>
 
 <details>
@@ -101,8 +105,9 @@ For Audit Readiness reference material, see the [Audit Readiness reference index
 - Certification preparation
 - People impact and human oversight
 - ISO 42001 and ISO 27001 comparison
-- EU AI Act alignment
 - AI policy templates
+
+The [ISO 42001 and the EU AI Act visual guide](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-and-the-eu-ai-act.html) is now published.
 
 ## Recommended learning path
 
@@ -457,7 +462,7 @@ This work is released under the MIT Licence. See [LICENSE.md](LICENSE.md) for th
 You are free to use, copy, modify, and distribute these cards for any purpose, personal or commercial. The MIT Licence requires that the copyright notice and permission notice stay with copies or substantial portions of the work. A public credit line is appreciated, but it is not required beyond that MIT condition:
 
 ```text
-ISO 42001 Visual Library by Nelson Ambrose, https://github.com/nelsambrose/ISO-42001-Visual-Library
+ISO 42001 Visual Library by Nelson Ambrose, https://nelsambrose.github.io/ISO-42001-Visual-Library/
 ```
 
 ISO/IEC 42001 text, clause titles, and control wording remain copyright of ISO. This library is an independent learning aid and is not a substitute for the official standard.
@@ -474,6 +479,6 @@ The materials are intended as learning aids and should not be treated as a repla
 
 ## About the Author
 
-A personal visual overview of the author's AI governance focus and role in building the library.
+Nelson Ambrose created this library.
 
 [View the author overview card ↗](cards/about/iso-42001-visual-library-author-overview.png)

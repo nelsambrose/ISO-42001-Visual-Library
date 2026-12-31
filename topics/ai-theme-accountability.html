@@ -60,7 +60,7 @@
       "inLanguage": "en-GB",
       "isAccessibleForFree": true,
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-31",
       "license": "https://opensource.org/licenses/MIT",
       "about": "ISO/IEC 42001:2023",
       "image": [
@@ -191,9 +191,18 @@ footer a{color:#90caf9}
 <ul><li>AI system ownership register with named responsible parties</li><li>Role descriptions or policies defining AI accountability</li><li>Incident records showing how responsibility was exercised when issues arose</li><li>Meeting minutes or governance records showing accountability in practice</li><li>Supplier contracts with defined AI accountability clauses</li></ul>
 <h2 id="how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</h2>
 <p>This illustrative mapping connects C.2.1 (accountability) in informative Annex C with Annex A controls A.3.2 and A.10.2. Name the decision owner and agree who acts when a supplier is involved. Select controls through the organisation’s risk treatment process.</p>
+<h2 id="example-ai-accountability-in-a-lending-decision">Example: AI accountability in a lending decision</h2>
+<p>A lender buys a credit-scoring service and connects it to the loan origination system. When a customer complains that a decline was unfair, three teams answer. The vendor says the bank configured the threshold. The data team says it only maintains the interface. The retail credit manager says underwriters “follow the system”. Nobody can name the person who owns the decision.</p>
+<p>The organisation then writes a one-page ownership record for this system. The retail credit manager is accountable for lending outcomes. The model-risk lead owns validation and the decision to keep the model in use. The supplier manager owns the contract, service levels and the duty to obtain logs and incident notices. Underwriters remain accountable for the cases they approve or overturn. The record also says who can suspend automated declines if the complaint rate jumps.</p>
+<p>A later incident tests the arrangement. The vendor changes a feature without a clear release note. Several self-employed applicants are scored as if they had no income. The model-risk lead suspends automated declines the same day, the supplier manager demands the change record, and the retail credit manager writes to affected applicants. The incident log shows times, decisions and owners. A vague statement that “the AI team is looking into it” would not have shown accountability.</p>
+<p>Accountability also covers the end of the system. When the lender later replaces the vendor, the same owners decide how scores, explanations and complaint files will be retained, and who confirms that the old interface can no longer decline an application. An auditor can interview the named people and compare their answers with the ownership record. If the answers diverge, the control is not operating, even if a RACI chart exists in a slide deck.</p>
+<p>Accountability is also tested in ordinary weeks, not only in incidents. The monthly governance pack lists overdue reviews, open complaints and supplier changes, each with an owner and a date. If an item has no owner, it is treated as a gap rather than as shared work. New joiners who can affect lending decisions are told which system they own or support before they are given access. That routine is what makes the named owners real when something later goes wrong.</p>
+<p>This example is a teaching illustration. It is not a required ISO 42001 method and not legal advice on outsourcing or consumer credit.</p>
+<h2 id="audit-questions">Audit questions</h2>
+<ul><li>Who is accountable for outcomes from this AI system, and can that person describe the decision path?</li><li>When a supplier changes the model or data feed, who must act, and where is that duty written down?</li><li>Can a recent incident be traced to named owners, actions and retained evidence?</li></ul>
 <p class="source">This guide explains ISO/IEC 42001:2023 in the author's own words. For exact wording and requirements, consult the official standard. The humorous cards exaggerate on purpose, to help you remember the idea. The <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/cards/ai-principles/reference/iso-42001-ai-principles-principle-03-accountability.md">source note</a> is on GitHub.</p>
 </article>
-<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li></ul></nav>
+<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">On this page</h2><ul><li><a href="#brief-explanation">Brief explanation</a></li><li><a href="#where-it-fits">Where it fits</a></li><li><a href="#practical-use">Practical use</a></li><li><a href="#evidence-examples">Evidence examples</a></li><li><a href="#how-this-relates-to-iso-iec-42001">How this relates to ISO/IEC 42001</a></li><li><a href="#example-ai-accountability-in-a-lending-decision">Example: AI accountability in a lending decision</a></li><li><a href="#audit-questions">Audit questions</a></li></ul></nav>
 </div>
 <nav class="pager" aria-label="Previous and next topic"><a class="prev" href="ai-theme-transparency.html"><span>Previous</span>Transparency</a><a class="next" href="ai-theme-human-oversight.html"><span>Next</span>Human oversight</a></nav>
 <nav class="more" aria-labelledby="more-title"><h2 id="more-title">More: Responsible AI themes</h2><ul><li><a href="ai-theme-fairness.html">Fairness</a></li><li><a href="ai-theme-transparency.html">Transparency</a></li><li><a href="ai-theme-human-oversight.html">Human oversight</a></li><li><a href="ai-theme-privacy.html">Privacy</a></li><li><a href="ai-theme-safety-and-reliability.html">Safety and reliability</a></li></ul></nav>
@@ -201,7 +210,7 @@ footer a{color:#90caf9}
 <footer>
 <p>ISO 42001 Visual Library by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="author">Nelson Ambrose</a>. <a href="https://github.com/nelsambrose/ISO-42001-Visual-Library/blob/main/LICENSE.md">MIT Licence</a>. ISO/IEC 42001 text remains copyright of ISO.</p>
 <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
-<p>Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+<p>Last updated: <time datetime="2026-12-31">31 December 2026</time></p>
 </footer>
 <script>
 (function(){var b=document.getElementById("theme-toggle"),d=document.documentElement;

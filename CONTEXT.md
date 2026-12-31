@@ -19,9 +19,7 @@ supporting documentation.
 
 ## Who built it and why
 
-Built by Nelson Ambrose, who is building deep expertise in
-AI governance frameworks as part of a career trajectory
-toward Chief AI Officer roles.
+Built by Nelson Ambrose.
 
 The library was built because high quality visual resources
 for ISO 42001 do not exist publicly. Most available materials
@@ -76,6 +74,7 @@ ISO-42001-Visual-Library/
 ├── sitemap.xml
 ├── fonts/ (headline font for the gallery, with its licence)
 ├── topics/ (generated web page per topic, plus social/ preview images)
+├── scripts/ (search index, topic pages, thumbnails, website folder and release ZIPs)
 │
 └── cards/
     ├── annex-a/
@@ -183,7 +182,7 @@ Card counts:
 - 7 expanded humorous clause cards
 - 1 author overview
 - 102 PNG card images in total
-- 32 written reference notes
+- 33 written reference notes
 
 The repo is actively maintained and growing.
 See CHANGELOG.md for current contents and planned additions.

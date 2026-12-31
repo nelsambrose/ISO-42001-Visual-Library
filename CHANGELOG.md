@@ -10,7 +10,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com).
 ## [Unreleased]
 
 Cards in development:
-- Additional reference topics: certification, people impact, ISO 42001 vs ISO 27001, EU AI Act alignment, common failure modes, and AI policy templates
+- Additional reference topics: certification, people impact, ISO 42001 vs ISO 27001, common failure modes, and AI policy templates
+
+### Changed
+
+- Removed career and job-title wording from project context and the author overview card. The public credit is the author’s name.
+- The GitHub Pages workflow publishes a website folder only, so maintenance files such as `CONTEXT.md` are no longer part of the site once Pages is set to GitHub Actions.
+- Clause 6 and the six AI-principle guides now include worked examples. The Clause 6 page title and description were updated.
+- Homepage card images now offer a 300px WebP as well as the 600px preview, and the search index loads when a visitor starts searching.
+- README download links now point to the v1.0 release packs, and the reusable credit line points to the website.
+
+### Added
+
+- A study guide, [ISO 42001 and the EU AI Act](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-and-the-eu-ai-act.html), with a matching reference note.
+- Scripts and workflows that build the website folder and the v1.0 release ZIP files.
 
 ### Changed
 
