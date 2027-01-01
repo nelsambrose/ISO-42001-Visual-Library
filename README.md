@@ -1,6 +1,10 @@
 # ISO 42001 Visual Library
 
-**A free visual study guide to ISO/IEC 42001:2023, the AI Management System standard: professional and humorous infographics and cheat sheets for Clauses 4 to 10, all 38 Annex A controls and audit readiness. MIT licensed, ready for slides and training.**
+**A free visual study guide to ISO/IEC 42001:2023, the AI Management System (AIMS) standard.** Explore 80 professional and humorous infographics, cheat sheets and memory cards, plus 33 plain-English notes on AI governance, all 38 Annex A controls and audit readiness.
+
+[Clauses 4 to 10](#iso-42001-clause-cards) · [Annex A controls](#iso-42001-annex-a-control-cards) · [Audit evidence](#iso-42001-audit-readiness-cards) · [ISO 42001 and the EU AI Act](cards/reference/iso-42001-and-the-eu-ai-act.md)
+
+If you find the library useful, **star this repository** to save it for your next study session or workshop.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.md)
 ![Cards](https://img.shields.io/badge/cards-80%20current-1565c0)
@@ -40,9 +44,7 @@
 > <b>Free to use, share, or remix these cards in presentations, training, or anything else you wish to use them for.</b>
 > All cards in this repository were created by me and are released under the [MIT Licence](LICENSE.md), free for any purpose, personal or commercial. The MIT Licence asks you to keep the copyright notice and licence text with copies. A public credit is appreciated, but it is not required beyond that condition. ISO/IEC 42001 text remains copyright of ISO.
 >
-> If you find them useful, consider leaving a ⭐. It helps others find the library too.
->
-> **80 current cards and 33 written reference notes**, covering Clauses 4 to 10 in full, all four Annex A teaching domains, control groups A.2 to A.10, the Audit Readiness mini-deck, the six AI Principles, and ISO 42001 and the EU AI Act. The repository also holds 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 102 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
+> In addition to the 80 current cards, the repository holds 14 archive variants, 7 expanded humorous clause cards, and 1 author overview, for 102 card images in total. Actively maintained and still growing. See [planned additions](#planned-additions).
 <br>
 
 <details>
@@ -95,7 +97,7 @@ Project structure and naming conventions are documented in [CONTEXT.md](CONTEXT.
 
 ## Current coverage
 
-The library currently covers the ISO 42001 overview, Domain cards, Control cards, Clauses 4 to 10, Annex A, the Audit Readiness, and AI Principles.
+The library covers Clauses 4 to 10, all 38 Annex A controls, audit readiness and 6 responsible AI themes. The [ISO 42001 and EU AI Act guide](cards/reference/iso-42001-and-the-eu-ai-act.md) compares a CV screening tool with a meeting notes tool.
 
 For Audit Readiness reference material, see the [Audit Readiness reference index](cards/audit/reference/README.md).
 
@@ -106,8 +108,6 @@ For Audit Readiness reference material, see the [Audit Readiness reference index
 - People impact and human oversight
 - ISO 42001 and ISO 27001 comparison
 - AI policy templates
-
-The [ISO 42001 and the EU AI Act visual guide](https://nelsambrose.github.io/ISO-42001-Visual-Library/topics/iso-42001-and-the-eu-ai-act.html) is now published.
 
 ## Recommended learning path
 
@@ -462,14 +462,12 @@ This work is released under the MIT Licence. See [LICENSE.md](LICENSE.md) for th
 You are free to use, copy, modify, and distribute these cards for any purpose, personal or commercial. The MIT Licence requires that the copyright notice and permission notice stay with copies or substantial portions of the work. A public credit line is appreciated, but it is not required beyond that MIT condition:
 
 ```text
-ISO 42001 Visual Library by Nelson Ambrose, https://nelsambrose.github.io/ISO-42001-Visual-Library/
+ISO 42001 Visual Library by Nelson Ambrose, https://github.com/nelsambrose/ISO-42001-Visual-Library
 ```
 
 ISO/IEC 42001 text, clause titles, and control wording remain copyright of ISO. This library is an independent learning aid and is not a substitute for the official standard.
 
 Creator: [Nelson Ambrose](https://www.linkedin.com/in/nelson-ambrose/)
-
-If you find these useful, please leave a ⭐
 
 ## Disclaimer
 

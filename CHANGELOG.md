@@ -14,6 +14,10 @@ Cards in development:
 
 ### Changed
 
+- Added direct links to the repository's study material in the README and made the GitHub star link easier to find on mobile and in the guides.
+- Gallery search now returns the EU AI Act guide and checks that every reference note has a search entry.
+- Added gallery image credits and licences, associated cards with their guides in the sitemap, and aligned navigation with canonical URLs. Guide dates can now be updated individually.
+
 - Removed career wording from project context and the author overview card. Other existing infographic images and 600px thumbnails are unchanged.
 - The GitHub Pages workflow publishes a website folder only, so maintenance files such as `CONTEXT.md` are no longer part of the site once Pages is set to GitHub Actions.
 - Clause 6 and the six AI-principle guides now include worked examples. The Clause 6 page title and description were updated.
