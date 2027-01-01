@@ -1,6 +1,6 @@
 """Build one web page per topic from the published Markdown notes and gallery cards.
 
-Writes topics/*.html and the topic entries in sitemap.xml. Edit the notes, or the
+Writes topics/*.html, topic sitemap entries and the gallery licence block. Edit the notes, or the
 titles and descriptions below, then run this script. Do not edit topics/*.html by hand.
 Uses only the Python standard library.
 """
@@ -8,15 +8,26 @@ import argparse
 import html
 import json
 import re
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "topics"
 SITE = "https://nelsambrose.github.io/ISO-42001-Visual-Library/"
 REPO = "https://github.com/nelsambrose/ISO-42001-Visual-Library"
-PUBLISHED = "2026-12-28"
-UPDATED = "2026-12-31"  # Change when topic page content changes.
-UPDATED_TEXT = "31 December 2026"
+# Keep the original batch dates fixed. Record later changes by slug only.
+PUBLISHED = {"iso-42001-and-the-eu-ai-act": "2026-12-31"}
+MODIFIED = {}  # Use "index" for the topic directory.
+
+
+def page_dates(slug):
+    published = PUBLISHED.get(slug, "2026-12-28")
+    modified = MODIFIED.get(slug, max("2026-12-31", published))
+    if date.fromisoformat(modified) < date.fromisoformat(published):
+        raise ValueError(f"{slug} modified before publication")
+    return published, modified
+
+
 START, END = "<!-- Topic pages: start -->", "<!-- Topic pages: end -->"
 
 R, C, D = "cards/reference/", "cards/annex-a/reference/control/", "cards/annex-a/reference/domain/"
@@ -333,9 +344,12 @@ label();b.addEventListener("click",function(){d.dataset.theme=d.dataset.theme===
 
 def shell(slug, title, heading, description, crumbs, content, schema, image, size=(1200, 630)):
     url = SITE + "topics/" + ("" if slug == "index" else slug + ".html")
+    _, updated = page_dates(slug)
+    day = date.fromisoformat(updated)
+    updated_text = f"{day.day} {day:%B %Y}"
     page_title = title
     social = SITE + image
-    trail = [("Gallery", "../index.html", SITE)] + crumbs
+    trail = [("Gallery", "../", SITE)] + crumbs
     nav = "".join(f'<li><a href="{href}">{esc(name)}</a></li>' for name, href, _ in trail)
     nav += f'<li aria-current="page">{esc(heading)}</li>'
     items = [(name, full) for name, _, full in trail] + [(heading, url)]
@@ -377,10 +391,10 @@ def shell(slug, title, heading, description, crumbs, content, schema, image, siz
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-bar"><div>
-<a class="brand" href="../index.html">ISO 42001 Visual Library</a>
-<a href="../index.html">Card gallery</a>
-<a href="index.html">All topics</a>
-<a href="{REPO}">GitHub</a>
+<a class="brand" href="../">ISO 42001 Visual Library</a>
+<a href="../">Card gallery</a>
+<a href="./">All topics</a>
+<a href="{REPO}">Star on GitHub</a>
 <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
 </div></header>
 <main id="main">
@@ -390,7 +404,7 @@ def shell(slug, title, heading, description, crumbs, content, schema, image, siz
 <footer>
 <p>ISO 42001 Visual Library by <a href="https://www.linkedin.com/in/nelson-ambrose/" rel="author">Nelson Ambrose</a>. <a href="{REPO}/blob/main/LICENSE.md">MIT Licence</a>. ISO/IEC 42001 text remains copyright of ISO.</p>
 <p>Independent learning resource. Not affiliated with or endorsed by ISO, IEC, or any certification body.</p>
-<p>Last updated: <time datetime="{UPDATED}">{UPDATED_TEXT}</time></p>
+<p>Last updated: <time datetime="{updated}">{updated_text}</time></p>
 </footer>
 {THEME_FOOT}
 </body>
@@ -439,22 +453,41 @@ def topic_page(index, cards):
 <nav class="more" aria-labelledby="more-title"><h2 id="more-title">More: {esc(section)}</h2><ul>{siblings}</ul></nav>"""
     url = f"{SITE}topics/{slug}.html"
     author = {"@type": "Person", "name": "Nelson Ambrose", "url": "https://www.linkedin.com/in/nelson-ambrose/"}
+    published, modified = page_dates(slug)
     schema = [{
         "@type": ["Article", "LearningResource"], "headline": heading, "description": description,
         "url": url, "mainEntityOfPage": url, "inLanguage": "en-GB", "isAccessibleForFree": True,
-        "datePublished": UPDATED if slug == "iso-42001-and-the-eu-ai-act" else PUBLISHED, "dateModified": UPDATED, "license": "https://opensource.org/licenses/MIT",
+        "datePublished": published, "dateModified": modified, "license": "https://opensource.org/licenses/MIT",
         "about": "ISO/IEC 42001:2023", "image": [SITE + c["png"] for c in images],
         "author": author,
     }]
     # Google matches licence details by image address, so use the WebP files the page shows.
-    schema += [{
+    schema += [image_metadata(c) for c in images]
+    crumbs = [("Topics", "./", SITE + "topics/")]
+    return shell(slug, TITLES.get(slug, f"{heading} | Visual Guide"), heading, description, crumbs, content, schema, f"topics/social/{slug}.jpg"), images
+
+
+def image_metadata(c):
+    return {
         "@type": "ImageObject", "contentUrl": SITE + c["thumb"], "name": c["alt"],
         "license": "https://opensource.org/licenses/MIT", "acquireLicensePage": f"{REPO}/blob/main/LICENSE.md",
         "creator": {"@type": "Person", "name": "Nelson Ambrose"}, "creditText": "Nelson Ambrose, ISO 42001 Visual Library",
         "copyrightNotice": "Copyright (c) 2026 Nelson Ambrose",
-    } for c in images]
-    crumbs = [("Topics", "index.html", SITE + "topics/")]
-    return shell(slug, TITLES.get(slug, f"{heading} | Visual Guide"), heading, description, crumbs, content, schema, f"topics/social/{slug}.jpg"), images
+    }
+
+
+def gallery_licences(cards):
+    """Emit one licence per current card, even when several guides use it."""
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    start, end = "<!-- Card licences: start -->", "<!-- Card licences: end -->"
+    if page.count(start) != 1 or page.count(end) != 1 or page.index(start) >= page.index(end):
+        raise SystemExit("Check card licence markers in index.html")
+    graph = {"@context": "https://schema.org", "@graph": [
+        image_metadata(card) for card in cards.values()
+    ]}
+    data = json.dumps(graph, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    block = f'\n  <script type="application/ld+json">\n  {data}\n  </script>\n  '
+    return page.split(start)[0] + start + block + end + page.split(end)[1]
 
 
 def hub_page():
@@ -469,15 +502,29 @@ def hub_page():
 def sitemap(entries):
     text = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     text = re.sub(r"\n*  " + re.escape(START) + ".*?" + re.escape(END), "", text, flags=re.S)
-    urls = "\n".join(f"  <url><loc>{SITE}topics/{name}</loc><lastmod>{UPDATED}</lastmod></url>" for name in entries)
+    urls = []
+    for slug, images in entries.items():
+        name = "" if slug == "index" else slug + ".html"
+        urls.extend(["  <url>", f"    <loc>{SITE}topics/{name}</loc>",
+                     f"    <lastmod>{page_dates(slug)[1]}</lastmod>"])
+        for card in images:
+            urls.append(f'    <image:image><image:loc>{SITE}{esc(card["png"])}</image:loc></image:image>')
+        urls.append("  </url>")
+    urls = "\n".join(urls)
     return re.sub(r"\s*</urlset>\s*$", lambda _: f"\n\n  {START}\n{urls}\n  {END}\n\n</urlset>\n", text)
 
 
 def build():
-    cards, files, used = gallery_cards(), {}, set()
+    cards, files, used = gallery_cards(), {}, {}
+    entries = {"index": []}
+    unknown = (PUBLISHED.keys() | MODIFIED.keys()) - {"index"} - {p[1] for p in PAGES}
+    if unknown:
+        raise SystemExit(f"Unknown topic dates: {unknown}")
     for index, page in enumerate(PAGES):
         files[OUT / f"{page[1]}.html"], images = topic_page(index, cards)
-        used.update(card["png"] for card in images)
+        entries[page[1]] = images
+        for card in images:
+            used.setdefault(card["png"], card)
         if len(page[5]) > 160:
             raise SystemExit(f"Description too long ({len(page[5])}): {page[1]}")
     notes = {page[2] for page in PAGES if page[2]}
@@ -485,7 +532,8 @@ def build():
     if notes != published:
         raise SystemExit(f"Notes without a topic page, or the reverse: {notes ^ published}")
     files[OUT / "index.html"] = hub_page()
-    files[ROOT / "sitemap.xml"] = sitemap([""] + [page[1] + ".html" for page in PAGES])
+    files[ROOT / "sitemap.xml"] = sitemap(entries)
+    files[ROOT / "index.html"] = gallery_licences(used)
     return files, used
 
 
@@ -508,4 +556,4 @@ if __name__ == "__main__":
             path.write_text(text, encoding="utf-8")
         if missing:
             print("Social images missing. Run python3 scripts/build_social_images.py for:", ", ".join(missing))
-    print(f"{len(files) - 1} topic pages use {len(used)} cards.")
+    print(f"{len(PAGES) + 1} topic pages use {len(used)} cards.")

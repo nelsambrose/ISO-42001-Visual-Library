@@ -6,8 +6,8 @@ Created and maintained by Nelson Ambrose. Independent learning resource. Not aff
 
 ## Main content
 
+- [ISO 42001 Visual Library on GitHub](https://github.com/nelsambrose/ISO-42001-Visual-Library): Source repository with all card images and written reference material
 - [Card gallery](https://nelsambrose.github.io/ISO-42001-Visual-Library/): 80 current infographic cards on one searchable page, plus archive, expanded humorous, and author cards. Overview, clause cards, memory cards, Annex A domains and controls, audit readiness, and AI principles
-- [GitHub repository](https://github.com/nelsambrose/ISO-42001-Visual-Library): Source repository with all card images and written reference material
 
 ## Topic guides (web pages)
 

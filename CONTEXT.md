@@ -195,16 +195,21 @@ The Markdown reference notes are the source for full-text search.
 After editing a note, run `python3 scripts/build_search_index.py` from the
 repository root and include the updated `search-index.js` with the note.
 Run `python3 scripts/build_search_index.py --check` to check for stale
-content or unlinked notes. The script uses the Python standard library.
+content or unlinked notes. For a guide without a card, add its note path as
+`data-guide-note` on its gallery link so it can appear in the results.
+The script uses the Python standard library.
 
 ## Topic pages
 
-`topics/*.html` and the topic entries in `sitemap.xml` are generated from the
+`topics/*.html` and the topic entries in `sitemap.xml`, plus the card licence
+block in `index.html`, are generated from the
 Markdown reference notes and the gallery cards. Do not edit them by hand.
 After editing a note, or a card entry in `index.html`, run
 `python3 scripts/build_topic_pages.py` and include the updated pages.
-Page titles and descriptions are listed at the top of that script. Update its
-`UPDATED` date when the content changes. Every note needs an entry there.
+Page titles and descriptions are listed at the top of that script. For substantive changes, set
+`MODIFIED` for the affected slugs only (`index` for the topic directory).
+Set `PUBLISHED` for each new guide. Use YYYY-MM-DD and keep the original
+batch dates fixed. Include the regenerated sitemap and gallery when changed.
 `python3 scripts/build_social_images.py` rebuilds the sharing images. It needs
 Pillow and the Inter font, and is only needed when a title or its cards change.
 
